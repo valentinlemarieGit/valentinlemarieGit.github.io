@@ -1,0 +1,61 @@
+# Compétences par domaine.
+# "sources" indique où la compétence a été pratiquée :
+#   pro       = utilisée en poste
+#   formation = acquise en formation ou en diplôme
+#   perso     = pratiquée dans des projets personnels
+# Une compétence peut avoir plusieurs sources.
+
+sources:
+  pro: { libelle: Pro, description: Utilisée en poste }
+  formation: { libelle: Formation, description: Acquise en formation }
+  perso: { libelle: Perso, description: Pratiquée en projet personnel }
+
+groupes:
+  - titre: Administration applicative
+    icone: shield
+    items:
+      - { nom: "Gestion des habilitations", sources: [pro] }
+      - { nom: "Administration d'applications métiers", sources: [pro] }
+      - { nom: "Administration d'outils (Infocentre, Salesforce)", sources: [pro] }
+      - { nom: "Support utilisateurs N2", sources: [pro] }
+      - { nom: "Traitement des demandes de service", sources: [pro] }
+      - { nom: "Ticketing et gestion des incidents", sources: [pro] }
+      - { nom: "Suivi de production", sources: [pro] }
+      - { nom: "Échanges avec la MOA sur les applications métiers", sources: [pro] }
+      - { nom: "Pilotage et coordination", sources: [pro] }
+
+  - titre: Systèmes et outils
+    icone: server
+    items:
+      - { nom: "Active Directory (version graphique Orange)", sources: [pro] }
+      - { nom: "Gestion des postes de travail", sources: [pro] }
+      - { nom: "Contrôle de conformité du SI", sources: [pro] }
+      - { nom: "Automatisation Excel / JSON", sources: [pro] }
+      - { nom: "Windows Server", sources: [formation] }
+      - { nom: "GPO, DHCP, WSUS", sources: [formation] }
+      - { nom: "PowerShell (bases)", sources: [formation] }
+      - { nom: "UNIX", sources: [formation] }
+
+  - titre: Réseaux et télécoms
+    icone: network
+    items:
+      - { nom: "Gestion des incidents réseau", sources: [pro] }
+      - { nom: "Réseaux cuivre et fibre (boucle locale)", sources: [pro] }
+      - { nom: "Suivi des GTR et de l'impact client", sources: [pro] }
+      - { nom: "Analyse des dysfonctionnements", sources: [pro] }
+      - { nom: "Configuration d'équipements réseau", sources: [pro, formation] }
+      - { nom: "TCP/IP", sources: [pro, formation] }
+      - { nom: "Préparation CCNA", sources: [formation] }
+      - { nom: "Notions de cybersécurité", sources: [formation] }
+
+  - titre: Développement
+    icone: code
+    items:
+      - { nom: "Java (certification Java 8)", sources: [formation, perso] }
+      - { nom: "Java EE / JEE", sources: [formation] }
+      - { nom: "Spring Boot", sources: [perso] }
+      - { nom: "Thymeleaf", sources: [perso] }
+      - { nom: "HTML / CSS / JavaScript", sources: [formation, perso] }
+      - { nom: "SQL", sources: [formation, perso] }
+      - { nom: "Maven", sources: [perso] }
+      - { nom: "Git / GitHub", sources: [perso] }

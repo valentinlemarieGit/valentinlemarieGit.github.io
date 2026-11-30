@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="fr">
+<head>
+{% include head.html %}
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  {% include header.html %}
+  <main id="contenu" tabindex="-1">
+{{ content }}
+  </main>
+  {% include footer.html %}
+</body>
+</html>

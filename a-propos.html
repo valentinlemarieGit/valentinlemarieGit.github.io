@@ -1,0 +1,113 @@
+---
+title: À propos
+permalink: /a-propos/
+kicker: // parcours
+intro: Une formation de développeur, une spécialisation systèmes et réseaux, et quatre postes opérationnels au sein du Groupe Orange.
+description: Parcours professionnel et formations de Valentin Le Marie, technicien support et pilotage d'activité réseaux.
+---
+{%- assign profil = site.data.profil -%}
+<section class="section" aria-labelledby="presentation-titre">
+  <div class="container split">
+    <header class="section__head">
+      <p class="section__num">01 — Présentation</p>
+      <h2 id="presentation-titre">En quelques mots</h2>
+    </header>
+    <div class="prose">
+      {%- for paragraphe in profil.presentation %}
+      <p>{{ paragraphe }}</p>
+      {%- endfor %}
+      <p><a class="link-arrow" href="{{ site.cv.fichier | relative_url }}" target="_blank" rel="noopener">Consulter mon CV (PDF) {% include icon.html name="arrow-right" %}</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" aria-labelledby="experiences-titre">
+  <div class="container">
+    <header class="section__head">
+      <p class="section__num">02 — Expériences</p>
+      <h2 id="experiences-titre">Expériences professionnelles</h2>
+    </header>
+    <ol class="timeline">
+      {%- for e in site.data.experiences %}
+      <li class="timeline__item reveal">
+        <div class="timeline__meta">
+          <span class="timeline__date">{{ e.periode }}</span>
+          <span class="badge">{{ e.contrat }}</span>
+        </div>
+        <div class="timeline__body">
+          <h3>{{ e.poste }}</h3>
+          <p class="timeline__org">{{ e.entreprise }}{% if e.entite != "" %} · {{ e.entite }}{% endif %} <span class="timeline__lieu">— {{ e.lieu }}</span></p>
+          <ul class="timeline__missions">
+            {%- for m in e.missions %}
+            <li>{{ m }}</li>
+            {%- endfor %}
+          </ul>
+        </div>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="formations-titre">
+  <div class="container">
+    <header class="section__head">
+      <p class="section__num">03 — Formations</p>
+      <h2 id="formations-titre">Diplômes et formations</h2>
+    </header>
+    <ul class="cards-grid">
+      {%- for f in site.data.formations %}
+      <li class="card reveal">
+        <p class="card__date">{{ f.periode }}</p>
+        <h3>{{ f.intitule }}</h3>
+        <p class="card__org">{{ f.etablissement }}, {{ f.lieu }}</p>
+        {%- if f.modalite != "" %}
+        <p class="card__note">{{ f.modalite }}</p>
+        {%- endif %}
+        {%- if f.details.size > 0 %}
+        <ul class="card__list">
+          {%- for d in f.details %}
+          <li>{{ d }}</li>
+          {%- endfor %}
+        </ul>
+        {%- endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section section--alt" aria-labelledby="autres-titre">
+  <div class="container">
+    <header class="section__head">
+      <p class="section__num">04 — En complément</p>
+      <h2 id="autres-titre">Langues, qualités et centres d'intérêt</h2>
+    </header>
+    <div class="cards-grid cards-grid--3">
+      <div class="card">
+        <h3>Langues</h3>
+        <ul class="card__list">
+          {%- for l in profil.langues %}
+          <li><strong>{{ l.langue }}</strong> : {{ l.niveau }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Qualités</h3>
+        <ul class="chips">
+          {%- for q in profil.qualites %}
+          <li>{{ q }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Centres d'intérêt</h3>
+        <ul class="chips">
+          {%- for i in profil.interets %}
+          <li>{{ i }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

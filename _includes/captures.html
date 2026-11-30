@@ -1,0 +1,12 @@
+{%- comment -%}
+  Galerie de captures d'écran, construite à partir du champ "captures" de la fiche projet.
+  Utilisation dans un projet : {% include captures.html %}
+{%- endcomment -%}
+<div class="gallery">
+{%- for c in page.captures %}
+<figure class="gallery__item">
+<a href="{{ c.src | relative_url }}" target="_blank" rel="noopener"><img src="{{ c.src | relative_url }}" alt="{{ c.legende }}" width="1200" height="750" loading="lazy" decoding="async"></a>
+<figcaption>{{ c.legende }}</figcaption>
+</figure>
+{%- endfor %}
+</div>

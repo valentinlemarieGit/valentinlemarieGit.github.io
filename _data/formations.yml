@@ -1,0 +1,34 @@
+# Diplômes et formations, du plus récent au plus ancien.
+
+- intitule: Technicien Systèmes Réseaux et Sécurité
+  modalite: Contrat d'apprentissage, 2 ans
+  etablissement: CFA Orange (Centre de formation pour adultes)
+  lieu: Toulouse
+  periode: Oct. 2020 – oct. 2022
+  details:
+    - Préparation CCNA
+    - "Administration Windows Server (AD en version graphique Orange, GPO, DHCP, WSUS)"
+    - UNIX, PowerShell
+    - Cybersécurité et programmation
+
+- intitule: Développeur Fullstack JEE
+  modalite: POEI, 57 jours
+  etablissement: Diginamic
+  lieu: Nantes
+  periode: Mars – juin 2018
+  details:
+    - Certification Java 8 obtenue
+
+- intitule: Master 1 Développement Logiciel (niveau)
+  modalite: ""
+  etablissement: Université Paul Sabatier
+  lieu: Toulouse
+  periode: 2014 – 2017
+  details: []
+
+- intitule: Licence Développement Informatique Générale
+  modalite: ""
+  etablissement: Université Champollion
+  lieu: Albi
+  periode: 2011 – 2014
+  details: []

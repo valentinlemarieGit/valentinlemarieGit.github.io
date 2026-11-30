@@ -1,0 +1,94 @@
+---
+layout: default
+---
+{%- assign profil = site.data.profil -%}
+<section class="hero">
+  <div class="container hero__grid">
+    <div class="hero__text">
+      <p class="kicker">// support · administration · réseaux · dev</p>
+      <h1>
+        <span class="hero__name">Valentin Le Marie</span>
+        {{ site.tagline }}
+      </h1>
+      <p class="hero__lead">{{ profil.accroche }}</p>
+      <div class="actions">
+        <a class="btn btn--accent" href="{{ '/projets/' | relative_url }}"><span>Voir mes projets</span>{% include icon.html name="arrow-right" %}</a>
+        <a class="btn btn--ghost-dark" href="{{ site.cv.fichier | relative_url }}" target="_blank" rel="noopener">{% include icon.html name="download" %}<span>CV (PDF)</span></a>
+      </div>
+    </div>
+    <div class="hero__card" role="group" aria-label="En bref">
+      <p class="hero__card-title" aria-hidden="true">en_bref.conf</p>
+      <dl class="conf">
+        {%- for ligne in profil.en_bref %}
+        <div><dt>{{ ligne.cle }}</dt><dd>"{{ ligne.valeur }}"</dd></div>
+        {%- endfor %}
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="domaines-titre">
+  <div class="container">
+    <header class="section__head">
+      <p class="section__num">01 — Domaines</p>
+      <h2 id="domaines-titre">Un profil polyvalent</h2>
+    </header>
+    <ul class="domains">
+      {%- for d in profil.domaines %}
+      <li class="domain reveal">
+        {% include icon.html name=d.icone %}
+        <h3>{{ d.titre }}</h3>
+        <p>{{ d.texte }}</p>
+      </li>
+      {%- endfor %}
+    </ul>
+    <a class="link-arrow" href="{{ '/competences/' | relative_url }}">Détail des compétences {% include icon.html name="arrow-right" %}</a>
+  </div>
+</section>
+
+<section class="section section--alt" aria-labelledby="projets-titre">
+  <div class="container">
+    <header class="section__head">
+      <p class="section__num">02 — Projets</p>
+      <h2 id="projets-titre">Projet en cours</h2>
+    </header>
+    {%- assign vedettes = site.projets | where: "vedette", true | sort: "ordre" %}
+    <div class="project-list">
+      {%- for p in vedettes %}
+      {% include projet-card.html projet=p %}
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="parcours-titre">
+  <div class="container">
+    <header class="section__head">
+      <p class="section__num">03 — Parcours</p>
+      <h2 id="parcours-titre">Quatre postes au sein du Groupe Orange</h2>
+    </header>
+    <ol class="timeline-compact">
+      {%- for e in site.data.experiences %}
+      <li class="reveal">
+        <span class="timeline-compact__date">{{ e.annees }}</span>
+        <span class="timeline-compact__poste">{{ e.poste }}</span>
+        <span class="timeline-compact__org">{{ e.entreprise }}{% if e.entite != "" %} · {{ e.entite }}{% endif %}</span>
+      </li>
+      {%- endfor %}
+    </ol>
+    <a class="link-arrow" href="{{ '/a-propos/' | relative_url }}">Parcours et formations {% include icon.html name="arrow-right" %}</a>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container cta-band__inner">
+    <div>
+      <p class="kicker">// contact</p>
+      <h2>Vous recrutez en support, administration ou exploitation ?</h2>
+    </div>
+    <div class="actions">
+      <a class="btn btn--accent" href="{{ '/contact/' | relative_url }}">{% include icon.html name="mail" %}<span>Me contacter</span></a>
+      <a class="btn btn--ghost-dark" href="{{ site.cv.fichier | relative_url }}" target="_blank" rel="noopener">{% include icon.html name="file" %}<span>Consulter mon CV</span></a>
+    </div>
+  </div>
+</section>

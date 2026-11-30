@@ -1,0 +1,42 @@
+---
+title: Contact
+permalink: /contact/
+kicker: // contact
+intro: Pour un poste, un échange ou une question sur mon parcours, l'e-mail reste le moyen le plus simple de me joindre.
+description: Contacter Valentin Le Marie, technicien support et pilotage d'activité réseaux. E-mail, GitHub et CV.
+---
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="card card--main">
+        <p class="card__date">E-mail</p>
+        <a class="contact-mail" href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a>
+        <div class="actions">
+          <a class="btn btn--primary" href="mailto:{{ site.contact.email }}">{% include icon.html name="mail" %}<span>Écrire un e-mail</span></a>
+          <button class="btn btn--outline js-copy" type="button" data-copy="{{ site.contact.email }}" hidden>{% include icon.html name="copy" %}<span class="js-copy__label">Copier l'adresse</span></button>
+        </div>
+        <p class="card__note">{% include icon.html name="map-pin" %} {{ site.contact.localisation }}</p>
+      </div>
+
+      <div class="card">
+        <p class="card__date">Curriculum vitæ</p>
+        <h2 class="card__h">CV au format PDF</h2>
+        <p class="card__org">Mis à jour en {{ site.cv.mis_a_jour }}</p>
+        <div class="actions">
+          <a class="btn btn--outline" href="{{ site.cv.fichier | relative_url }}" target="_blank" rel="noopener">{% include icon.html name="file" %}<span>Consulter</span></a>
+          <a class="btn btn--outline" href="{{ site.cv.fichier | relative_url }}" download>{% include icon.html name="download" %}<span>Télécharger</span></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <p class="card__date">Profils en ligne</p>
+        <ul class="link-list">
+          <li><a href="https://github.com/{{ site.contact.github }}" rel="me">{% include icon.html name="github" %}<span>github.com/{{ site.contact.github }}</span></a></li>
+          {%- if site.contact.linkedin != "" %}
+          <li><a href="https://www.linkedin.com/in/{{ site.contact.linkedin }}/" rel="me">{% include icon.html name="linkedin" %}<span>LinkedIn</span></a></li>
+          {%- endif %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

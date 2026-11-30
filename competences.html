@@ -1,0 +1,48 @@
+---
+title: Compétences
+permalink: /competences/
+kicker: // compétences
+intro: Chaque compétence indique où elle a été pratiquée, en poste, en formation ou en projet personnel, plutôt qu'un niveau arbitraire.
+description: Compétences de Valentin Le Marie en administration applicative, systèmes, réseaux et développement.
+---
+{%- assign comp = site.data.competences -%}
+<section class="section">
+  <div class="container">
+    <div class="skills-toolbar">
+      <dl class="legend" aria-label="Légende">
+        {%- for s in comp.sources %}
+        <div class="legend__item"><dt><span class="src src--{{ s[0] }}">{{ s[1].libelle }}</span></dt><dd>{{ s[1].description }}</dd></div>
+        {%- endfor %}
+      </dl>
+      <div class="filter" role="group" aria-label="Filtrer par source" hidden>
+        <button type="button" class="filter__btn" data-filter="tout" aria-pressed="true">Tout</button>
+        {%- for s in comp.sources %}
+        <button type="button" class="filter__btn" data-filter="{{ s[0] }}" aria-pressed="false">{{ s[1].libelle }}</button>
+        {%- endfor %}
+      </div>
+    </div>
+
+    <div class="skills">
+      {%- for g in comp.groupes %}
+      <section class="skill-group reveal" aria-labelledby="groupe-{{ forloop.index }}">
+        <header class="skill-group__head">
+          {% include icon.html name=g.icone %}
+          <h2 id="groupe-{{ forloop.index }}">{{ g.titre }}</h2>
+        </header>
+        <ul class="skill-list">
+          {%- for item in g.items %}
+          <li class="skill" data-sources="{{ item.sources | join: ' ' }}">
+            <span class="skill__name">{{ item.nom }}</span>
+            <span class="skill__src">
+              {%- for s in item.sources -%}
+              <span class="src src--{{ s }}">{{ comp.sources[s].libelle }}</span>
+              {%- endfor -%}
+            </span>
+          </li>
+          {%- endfor %}
+        </ul>
+      </section>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

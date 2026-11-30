@@ -1,0 +1,13 @@
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p class="site-footer__copy">© {{ site.time | date: "%Y" }} {{ site.title }}<span class="site-footer__sep" aria-hidden="true"> · </span><span>Site statique hébergé sur GitHub Pages</span></p>
+    <ul class="site-footer__links">
+      <li><a href="mailto:{{ site.contact.email }}">{% include icon.html name="mail" %}<span>E-mail</span></a></li>
+      <li><a href="https://github.com/{{ site.contact.github }}" rel="me">{% include icon.html name="github" %}<span>GitHub</span></a></li>
+      {%- if site.contact.linkedin != "" %}
+      <li><a href="https://www.linkedin.com/in/{{ site.contact.linkedin }}/" rel="me">{% include icon.html name="linkedin" %}<span>LinkedIn</span></a></li>
+      {%- endif %}
+      <li><a href="{{ site.cv.fichier | relative_url }}" target="_blank" rel="noopener">{% include icon.html name="file" %}<span>CV</span></a></li>
+    </ul>
+  </div>
+</footer>

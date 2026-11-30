@@ -1,0 +1,11 @@
+# Menu principal (ordre d'affichage)
+- titre: Accueil
+  url: /
+- titre: À propos
+  url: /a-propos/
+- titre: Compétences
+  url: /competences/
+- titre: Projets
+  url: /projets/
+- titre: Contact
+  url: /contact/

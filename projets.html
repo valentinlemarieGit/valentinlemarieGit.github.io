@@ -1,0 +1,18 @@
+---
+title: Projets
+permalink: /projets/
+kicker: // réalisations personnelles
+intro: Des projets menés sur mon temps personnel pour pratiquer le développement sur des cas concrets. Chacun est présenté avec son besoin, son architecture et son état d'avancement.
+description: Projets personnels de développement de Valentin Le Marie, dont La Payralade, application de réservation en Java et Spring Boot.
+---
+{%- assign projets = site.projets | sort: "ordre" -%}
+<section class="section">
+  <div class="container">
+    <div class="project-list">
+      {%- for p in projets %}
+      {% include projet-card.html projet=p %}
+      {%- endfor %}
+    </div>
+    <p class="note">D'autres projets viendront compléter cette page au fil de mes réalisations.</p>
+  </div>
+</section>

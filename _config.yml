@@ -1,0 +1,63 @@
+# =============================================================
+#  Configuration générale du site
+#  Après une modification de ce fichier, relancer `bundle exec jekyll serve`
+#  (les autres fichiers sont rechargés automatiquement).
+# =============================================================
+
+title: Valentin Le Marie
+tagline: Technicien support et pilotage d'activité réseaux
+description: >-
+  Portfolio de Valentin Le Marie, technicien support et pilotage d'activité réseaux :
+  support informatique, administration applicative, systèmes, réseaux et développement.
+
+# Adresse publique du site (GitHub Pages met l'identifiant en minuscules)
+url: "https://valentinlemariegit.github.io"
+baseurl: ""
+lang: fr_FR
+
+# Coordonnées affichées publiquement (pas d'adresse, pas de téléphone)
+contact:
+  email: valentin.lemarie@wanadoo.fr
+  github: valentinlemarieGit
+  linkedin: ""          # identifiant LinkedIn, ex. "valentin-le-marie" ; vide = non affiché
+  localisation: Occitanie (Toulouse, Albi)
+
+# CV public : déposer le PDF à ce chemin (version SANS adresse, téléphone ni âge)
+cv:
+  fichier: /assets/cv/CV-Valentin-Le-Marie.pdf
+  mis_a_jour: novembre 2026
+
+# Les projets : un fichier Markdown par projet dans le dossier _projets/
+collections:
+  projets:
+    output: true
+    permalink: /projets/:name/
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+      # Image affichée lors du partage d'un lien (LinkedIn, Teams, etc.)
+      image: /assets/img/og-image.png
+  - scope:
+      path: ""
+      type: projets
+    values:
+      layout: projet
+
+# Plugins pris en charge nativement par GitHub Pages
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+markdown: kramdown
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .jekyll-cache
+  - .claude
+  - cv-source

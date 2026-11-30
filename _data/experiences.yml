@@ -1,0 +1,57 @@
+# Expériences professionnelles, de la plus récente à la plus ancienne.
+# Pour en ajouter une : copier un bloc complet (du tiret "- poste" jusqu'aux missions)
+# et le coller en haut de la liste.
+
+- poste: Pilote d'activité Boucle Locale
+  contrat: CDD 1 an
+  entreprise: Orange
+  entite: Unité d'Intervention Occitanie
+  lieu: Albi
+  periode: Janv. 2025 – déc. 2025
+  annees: "2025"
+  missions:
+    - Pilotage et suivi des incidents réseau cuivre et fibre dans un environnement critique.
+    - Coordination des intervenants Orange et des sous-traitants.
+    - Suivi des GTR (garanties de temps de rétablissement) et de l'impact des incidents.
+    - Fédération et priorisation des incidents selon l'impact client et la criticité du réseau.
+
+- poste: Correspondant de production des habilitations
+  contrat: CDD 1 an et 6 mois
+  entreprise: Orange
+  entite: DISU
+  lieu: Balma
+  periode: Févr. 2023 – juil. 2024
+  annees: 2023 – 2024
+  missions:
+    - Administration des habilitations pour les applications métiers.
+    - Gestion des incidents et traitement des demandes d'accès utilisateur.
+    - Analyse des anomalies et vérification de la conformité des accès.
+    - Automatisation de traitements Excel via liaison de fichiers JSON.
+    - Support utilisateurs et collaboration avec les équipes métiers.
+
+- poste: Technicien service client DATA
+  contrat: Alternance 2 ans
+  entreprise: Orange Business Services
+  entite: ""
+  lieu: Balma – Toulouse
+  periode: Oct. 2020 – oct. 2022
+  annees: 2020 – 2022
+  missions:
+    - Traitement des incidents clients.
+    - Analyse des dysfonctionnements.
+    - Configuration d'équipements réseau.
+    - Suivi des tickets jusqu'à leur résolution.
+    - Assistance technique.
+
+- poste: Responsable système numérique Occitanie
+  contrat: CDD 6 mois
+  entreprise: Orange
+  entite: Unité d'Intervention Occitanie
+  lieu: Toulouse
+  periode: Avr. 2019 – oct. 2019
+  annees: "2019"
+  missions:
+    - Gestion des postes de travail.
+    - Administration Active Directory (version graphique Orange).
+    - Support utilisateurs.
+    - Contrôle de conformité du SI.

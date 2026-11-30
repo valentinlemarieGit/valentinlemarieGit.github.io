@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>CV - Valentin Le Marie</title>
+<!--
+  Source du CV public (sans adresse, téléphone ni âge).
+  Pour régénérer le PDF : voir la section « Mettre à jour le CV » du README.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --night: #0E1A2B; --on-night: #E6EDF5; --on-night-muted: #9FB0C3;
+    --text: #0E1A2B; --muted: #52606F; --line: #D7DEE7;
+    --primary: #14467A; --accent: #3FB8C9; --accent-text: #0B6E7A;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    width: 210mm; height: 297mm; overflow: hidden;
+    font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+    font-size: 8.5pt; line-height: 1.38; color: var(--text);
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    display: grid; grid-template-columns: 64mm 1fr;
+  }
+  .mono { font-family: "IBM Plex Mono", Consolas, monospace; }
+  h1, h2, h3, p, ul { margin: 0; padding: 0; }
+  ul { list-style: none; }
+
+  /* Colonne latérale */
+  aside {
+    background: var(--night); color: var(--on-night);
+    padding: 11mm 7mm 9mm 8.5mm;
+  }
+  .side-block { margin-top: 5mm; }
+  .side-title {
+    font-family: "IBM Plex Mono", monospace; font-size: 7.6pt; font-weight: 500;
+    color: var(--accent); letter-spacing: .03em; margin-bottom: 2.2mm;
+    padding-bottom: 1.4mm; border-bottom: 1px solid rgba(230,237,245,.14);
+  }
+  .contact li { margin-bottom: 1.8mm; }
+  .contact .k { display: block; color: var(--on-night-muted); font-family: "IBM Plex Mono", monospace; font-size: 6.8pt; }
+  .contact a, .contact li > span:last-child { font-size: 8.2pt; }
+  .contact a { color: var(--on-night); text-decoration: none; }
+  .skills h3 { font-size: 8.3pt; font-weight: 600; margin: 2.6mm 0 1mm; color: var(--on-night); }
+  .skills h3:first-of-type { margin-top: 0; }
+  .skills li, .plain li { color: var(--on-night-muted); padding-left: 3mm; position: relative; margin-bottom: .55mm; }
+  .skills li::before, .plain li::before {
+    content: ""; position: absolute; left: 0; top: 1.95mm; width: 1.2mm; height: 1.2mm; background: var(--accent);
+  }
+  .plain strong { color: var(--on-night); font-weight: 500; }
+  .skills .tags li, .tags li { padding-left: 1.8mm; }
+  .tags li::before { display: none; }
+  .tags { display: flex; flex-wrap: wrap; gap: 1.2mm; }
+  .tags li {
+    padding: .3mm 1.8mm; border: 1px solid rgba(230,237,245,.22); border-radius: 1mm;
+    color: var(--on-night); font-size: 7.6pt;
+  }
+
+  /* Colonne principale */
+  main { padding: 11mm 11mm 9mm 9.5mm; }
+  .kicker { font-family: "IBM Plex Mono", monospace; color: var(--accent-text); font-size: 7.8pt; margin-bottom: 1.5mm; }
+  h1 { font-size: 21pt; line-height: 1.1; letter-spacing: -.01em; font-weight: 600; }
+  .role { font-size: 11.5pt; color: var(--primary); font-weight: 500; margin-top: 1mm; }
+  .intro { margin-top: 2.8mm; color: var(--muted); font-size: 8.9pt; }
+  section { margin-top: 4.6mm; }
+  h2 {
+    font-family: "IBM Plex Mono", monospace; font-size: 8pt; font-weight: 500;
+    color: var(--accent-text); letter-spacing: .03em;
+    padding-bottom: 1.4mm; border-bottom: 1px solid var(--line); margin-bottom: 2.8mm;
+  }
+  .item { margin-bottom: 3mm; }
+  .head { display: flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
+  .head .date { white-space: nowrap; }
+  .item:last-child { margin-bottom: 0; }
+  .date { font-family: "IBM Plex Mono", monospace; font-size: 7.4pt; color: var(--muted); }
+  .badge {
+    display: inline-block; margin-left: 1.5mm; padding: 0 1.5mm; vertical-align: 1px; border-radius: .8mm;
+    background: #E3F4F6; color: var(--accent-text); font-family: "IBM Plex Mono", monospace; font-size: 6.9pt;
+  }
+  .item h3 { font-size: 9.6pt; font-weight: 600; line-height: 1.25; }
+  .org { color: var(--primary); font-weight: 500; font-size: 8.6pt; margin: .4mm 0 1.2mm; }
+  .org span { color: var(--muted); font-weight: 400; }
+  .missions li { position: relative; padding-left: 3mm; margin-bottom: .45mm; }
+  .missions li::before { content: ""; position: absolute; left: 0; top: 1.95mm; width: 1.2mm; height: 1.2mm; border: 1px solid var(--accent-text); }
+  .edu .item { margin-bottom: 2mm; }
+  .edu .detail { color: var(--muted); font-size: 8.3pt; margin-top: .3mm; }
+</style>
+</head>
+<body>
+  <aside>
+    <ul class="contact">
+      <li><span class="k">e-mail</span><a href="mailto:valentin.lemarie@wanadoo.fr">valentin.lemarie@wanadoo.fr</a></li>
+      <li><span class="k">site</span><a href="https://valentinlemariegit.github.io/">valentinlemariegit.github.io</a></li>
+      <li><span class="k">github</span><a href="https://github.com/valentinlemarieGit">github.com/valentinlemarieGit</a></li>
+      <li><span class="k">région</span><span>Occitanie (Toulouse, Albi)</span></li>
+      <li><span class="k">mobilité</span><span>Permis B</span></li>
+    </ul>
+
+    <div class="side-block skills">
+      <p class="side-title">// compétences</p>
+      <h3>Administration applicative</h3>
+      <ul>
+        <li>Gestion des habilitations</li>
+        <li>Administration d'applications métiers</li>
+        <li>Support utilisateurs N2</li>
+        <li>Traitement des demandes de service</li>
+        <li>Suivi de production</li>
+        <li>Pilotage et coordination</li>
+      </ul>
+      <h3>Outils</h3>
+      <ul>
+        <li>Active Directory (version graphique Orange)</li>
+        <li>Administration Infocentre, Salesforce</li>
+        <li>PowerShell (bases)</li>
+      </ul>
+      <h3>Exploitation et réseaux</h3>
+      <ul>
+        <li>Ticketing, gestion des incidents</li>
+        <li>Incidents réseau cuivre et fibre, GTR</li>
+        <li>Configuration d'équipements réseau</li>
+        <li>Interaction avec la MOA sur applications métiers</li>
+      </ul>
+      <h3>Développement</h3>
+      <ul class="tags">
+        <li>Java</li><li>Spring Boot</li><li>JEE</li><li>HTML / CSS / JS</li><li>SQL</li><li>Git</li>
+      </ul>
+    </div>
+
+    <div class="side-block">
+      <p class="side-title">// langues</p>
+      <ul class="plain">
+        <li><strong>Anglais</strong> : lecture et rédaction technique&nbsp;; oral à renforcer</li>
+      </ul>
+    </div>
+
+    <div class="side-block">
+      <p class="side-title">// qualités</p>
+      <ul class="tags">
+        <li>Curieux</li><li>Esprit d'équipe</li><li>Sens de l'analyse</li><li>Patience et calme</li><li>Organisé</li>
+      </ul>
+    </div>
+
+    <div class="side-block">
+      <p class="side-title">// centres d'intérêt</p>
+      <ul class="plain">
+        <li>Lecture, jeux vidéo, cyclisme sur route</li>
+      </ul>
+    </div>
+  </aside>
+
+  <main>
+    <p class="kicker">// support · administration · réseaux · dev</p>
+    <h1>Valentin Le Marie</h1>
+    <p class="role">Technicien support et pilotage d'activité réseaux</p>
+    <p class="intro">
+      Quatre postes au sein du Groupe Orange entre 2019 et 2025, en support technique, gestion des incidents,
+      administration applicative et pilotage d'activité réseaux. Habitué aux environnements opérationnels et aux
+      exigences de qualité de service, avec une formation initiale en développement informatique.
+    </p>
+
+    <section>
+      <h2>// expériences professionnelles</h2>
+
+      <div class="item">
+        <div>
+          <div class="head"><h3>Pilote d'activité Boucle Locale</h3><p class="date">janv. 2025 – déc. 2025</p></div>
+          <p class="org">Orange · Unité d'Intervention Occitanie <span>— Albi</span> <span class="badge">CDD 1 an</span></p>
+          <ul class="missions">
+            <li>Pilotage et suivi des incidents réseau cuivre et fibre dans un environnement critique.</li>
+            <li>Coordination des intervenants Orange et des sous-traitants&nbsp;; suivi des GTR et de l'impact des incidents.</li>
+            <li>Fédération et priorisation des incidents selon l'impact client et la criticité du réseau.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="item">
+        <div>
+          <div class="head"><h3>Correspondant de production des habilitations</h3><p class="date">févr. 2023 – juil. 2024</p></div>
+          <p class="org">Orange · DISU <span>— Balma</span> <span class="badge">CDD 1 an et 6 mois</span></p>
+          <ul class="missions">
+            <li>Administration des habilitations pour les applications métiers.</li>
+            <li>Gestion des incidents et traitement des demandes d'accès utilisateur.</li>
+            <li>Analyse des anomalies et vérification de la conformité des accès.</li>
+            <li>Automatisation de traitements Excel via liaison de fichiers JSON&nbsp;; support utilisateurs et collaboration avec les équipes métiers.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="item">
+        <div>
+          <div class="head"><h3>Technicien service client DATA</h3><p class="date">oct. 2020 – oct. 2022</p></div>
+          <p class="org">Orange Business Services <span>— Balma, Toulouse</span> <span class="badge">Alternance 2 ans</span></p>
+          <ul class="missions">
+            <li>Traitement des incidents clients et analyse des dysfonctionnements.</li>
+            <li>Configuration d'équipements réseau.</li>
+            <li>Suivi des tickets jusqu'à leur résolution&nbsp;; assistance technique.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="item">
+        <div>
+          <div class="head"><h3>Responsable système numérique Occitanie</h3><p class="date">avr. 2019 – oct. 2019</p></div>
+          <p class="org">Orange · Unité d'Intervention Occitanie <span>— Toulouse</span> <span class="badge">CDD 6 mois</span></p>
+          <ul class="missions">
+            <li>Gestion des postes de travail et support utilisateurs.</li>
+            <li>Administration Active Directory (version graphique Orange).</li>
+            <li>Contrôle de conformité du SI.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="edu">
+      <h2>// diplômes et formations</h2>
+      <div class="item">
+        <div>
+          <div class="head"><h3>Technicien Systèmes Réseaux et Sécurité</h3><p class="date">2020 – 2022</p></div>
+          <p class="org">CFA Orange <span>— Toulouse · contrat d'apprentissage, 2 ans</span></p>
+          <p class="detail">Préparation CCNA · Administration Windows Server (AD en version graphique Orange, GPO, DHCP, WSUS) · UNIX, PowerShell · cybersécurité et programmation</p>
+        </div>
+      </div>
+      <div class="item">
+        <div>
+          <div class="head"><h3>Développeur Fullstack JEE (POEI, 57 jours)</h3><p class="date">2018</p></div>
+          <p class="org">Diginamic <span>— Nantes</span></p>
+          <p class="detail">Certification Java 8 obtenue</p>
+        </div>
+      </div>
+      <div class="item">
+        <div>
+          <div class="head"><h3>Master 1 Développement Logiciel (niveau)</h3><p class="date">2014 – 2017</p></div>
+          <p class="org">Université Paul Sabatier <span>— Toulouse</span></p>
+        </div>
+      </div>
+      <div class="item">
+        <div>
+          <div class="head"><h3>Licence Développement Informatique Générale</h3><p class="date">2011 – 2014</p></div>
+          <p class="org">Université Champollion <span>— Albi</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>// projet personnel</h2>
+      <div class="item">
+        <div>
+          <div class="head"><h3>La Payralade : application de réservation</h3><p class="date">en cours</p></div>
+          <p class="detail" style="color:var(--muted)">Java 21, Spring Boot, Thymeleaf, H2, Maven · hébergements, calendrier de disponibilités, réservations, calcul automatique des tarifs. Présentation détaillée sur le portfolio.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

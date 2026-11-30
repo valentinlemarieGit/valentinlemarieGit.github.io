@@ -1,0 +1,9 @@
+{%- comment -%}
+  Schéma en couches, construit à partir du champ "architecture" de la fiche projet.
+  Utilisation dans un projet : {% include architecture.html %}
+{%- endcomment -%}
+<ol class="archi" aria-label="Architecture en couches">
+{%- for c in page.architecture %}
+<li class="archi__layer"><span class="archi__name">{{ c.couche }}</span><span class="archi__detail">{{ c.detail }}</span></li>
+{%- endfor %}
+</ol>

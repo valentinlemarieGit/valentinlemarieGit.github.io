@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Emplacement réservé : Réservation et calcul du tarif">
+  <rect width="1200" height="750" fill="#16263B"/>
+  <rect x="60" y="60" width="1080" height="630" rx="16" fill="none" stroke="#3FB8C9" stroke-opacity="0.45" stroke-width="3" stroke-dasharray="14 12"/>
+  <g transform="translate(600 330)" fill="none" stroke="#8FA1B5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-60" y="-45" width="120" height="90" rx="12"/>
+    <circle cx="-22" cy="-10" r="12"/>
+    <path d="M-60 30l40-30 30 22 20-14 30 22"/>
+  </g>
+  <text x="600" y="440" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="600" fill="#E6EDF5">Réservation et calcul du tarif</text>
+  <text x="600" y="484" text-anchor="middle" font-family="Consolas, monospace" font-size="22" fill="#3FB8C9">// capture d'écran à venir</text>
+</svg>

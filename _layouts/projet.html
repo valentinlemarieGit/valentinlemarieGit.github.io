@@ -1,0 +1,88 @@
+---
+layout: default
+---
+{%- assign has_depot = false -%}
+{%- if page.depot and page.depot != "" -%}{%- assign has_depot = true -%}{%- endif -%}
+{%- assign has_demo = false -%}
+{%- if page.demo and page.demo != "" -%}{%- assign has_demo = true -%}{%- endif %}
+<article class="projet">
+  <section class="page-hero page-hero--projet">
+    <div class="container">
+      <a class="back-link" href="{{ '/projets/' | relative_url }}">{% include icon.html name="arrow-left" %}<span>Tous les projets</span></a>
+      <p class="kicker">// {{ page.contexte | downcase }}</p>
+      <div class="title-row">
+        <h1>{{ page.title }}</h1>
+        {%- if page.statut %}
+        <span class="status status--dark">{{ page.statut }}</span>
+        {%- endif %}
+      </div>
+      <p class="page-hero__intro">{{ page.resume }}</p>
+      {%- if has_depot or has_demo %}
+      <div class="actions">
+        {%- if has_depot %}
+        <a class="btn btn--accent" href="{{ page.depot }}">{% include icon.html name="github" %}<span>Voir le code</span></a>
+        {%- endif %}
+        {%- if has_demo %}
+        <a class="btn btn--ghost-dark" href="{{ page.demo }}">{% include icon.html name="external" %}<span>Démonstration</span></a>
+        {%- endif %}
+      </div>
+      {%- endif %}
+    </div>
+  </section>
+
+  {%- if page.couverture %}
+  <div class="container">
+    <figure class="projet__cover">
+      <img src="{{ page.couverture | relative_url }}" alt="Aperçu du projet {{ page.title }}" width="1200" height="750" fetchpriority="high">
+    </figure>
+  </div>
+  {%- endif %}
+
+  <div class="container projet__layout">
+    <div class="prose">
+{{ content }}
+    </div>
+
+    <aside class="fiche" aria-labelledby="fiche-titre">
+      <h2 id="fiche-titre" class="fiche__title">Fiche technique</h2>
+      <dl>
+        <div><dt>Contexte</dt><dd>{{ page.contexte }}</dd></div>
+        <div><dt>Statut</dt><dd>{{ page.statut }}</dd></div>
+        <div>
+          <dt>Technologies</dt>
+          <dd>
+            <ul class="tags">
+              {%- for t in page.technologies %}
+              <li>{{ t }}</li>
+              {%- endfor %}
+            </ul>
+          </dd>
+        </div>
+        <div>
+          <dt>Code source</dt>
+          <dd>
+            {%- if has_depot -%}
+            <a href="{{ page.depot }}">Dépôt GitHub</a>
+            {%- else -%}
+            Publication prévue
+            {%- endif -%}
+          </dd>
+        </div>
+        <div>
+          <dt>Démonstration</dt>
+          <dd>
+            {%- if has_demo -%}
+            <a href="{{ page.demo }}">Version en ligne</a>
+            {%- else -%}
+            Captures d'écran dans la page
+            {%- endif -%}
+          </dd>
+        </div>
+      </dl>
+    </aside>
+  </div>
+
+  <div class="container projet__footer">
+    <a class="link-arrow link-arrow--back" href="{{ '/projets/' | relative_url }}">{% include icon.html name="arrow-left" %}<span>Retour aux projets</span></a>
+  </div>
+</article>

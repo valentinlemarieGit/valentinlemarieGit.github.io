@@ -1,0 +1,57 @@
+# Textes de présentation réutilisés sur plusieurs pages
+
+accroche: >-
+  Quatre postes au sein du Groupe Orange entre 2019 et 2025 : incidents réseau, habilitations
+  et support utilisateurs. Une formation de développeur à l'origine.
+
+presentation:
+  - >-
+    Formé au développement informatique à l'université, puis spécialisé en systèmes,
+    réseaux et sécurité en alternance, j'ai construit mon parcours au sein du Groupe Orange
+    sur des postes de support, d'administration applicative et de pilotage d'activité.
+  - >-
+    Ce double parcours me permet de comprendre un système d'information à la fois du côté
+    de l'exploitation (incidents, accès, qualité de service) et du côté de l'application.
+    Je continue à développer sur mon temps personnel, notamment avec le projet La Payralade.
+
+# Encadré « En bref » de la page d'accueil
+en_bref:
+  - cle: experience
+    valeur: Orange, 2019 – 2025
+  - cle: formation
+    valeur: Licence info + TSRS
+  - cle: certification
+    valeur: Java 8
+  - cle: projet
+    valeur: La Payralade
+
+# Les quatre domaines de la page d'accueil
+domaines:
+  - titre: Support
+    icone: headset
+    texte: Incidents, support N2, ticketing
+  - titre: Administration
+    icone: shield
+    texte: Habilitations, Active Directory
+  - titre: Réseaux
+    icone: network
+    texte: Cuivre, fibre, suivi des GTR
+  - titre: Développement
+    icone: code
+    texte: Java, Spring Boot, web
+
+langues:
+  - langue: Anglais
+    niveau: Lecture et rédaction technique ; oral à renforcer
+
+qualites:
+  - Curieux
+  - Esprit d'équipe
+  - Sens de l'analyse
+  - Patience et calme
+  - Organisé
+
+interets:
+  - Lecture
+  - Jeux vidéo
+  - Cyclisme sur route
