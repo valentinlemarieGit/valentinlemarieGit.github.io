@@ -112,6 +112,10 @@ cartographie représente les appartenances logiques, sans inventer de câblage p
 
 ## Prochaines évolutions
 
+- **Optimisation de l'import / export CSV** : un fichier pour les équipements et un fichier
+  distinct pour les interventions. L'historique des interventions pourra ainsi être exporté,
+  archivé ou réimporté indépendamment de l'inventaire, chaque intervention étant rattachée à
+  son équipement.
 - Découverte de la topologie physique par SNMP / LLDP, en interrogeant les switchs.
 - Découverte IPv6 et noms d'appareils via mDNS.
 - Planification de scans réguliers.
