@@ -20,7 +20,7 @@ valentinlemarieGit.github.io/
 │   ├── competences.yml      Compétences et leurs sources (Pro / Formation / Perso)
 │   └── navigation.yml       Liens du menu
 ├── _projets/                UN FICHIER MARKDOWN = UN PROJET
-│   └── la-payralade.md
+│   └── maisons-rascol.md
 ├── _layouts/                Gabarits de page
 │   ├── default.html         Squelette commun (en-tête, pied de page)
 │   ├── page.html            Pages intérieures (bandeau sombre + contenu)
@@ -73,7 +73,7 @@ Dans `_data/competences.yml`, ajouter une ligne dans le bon groupe :
 Sources possibles : `pro`, `formation`, `perso` (une ou plusieurs).
 
 ### Ajouter un projet
-1. Copier `_projets/la-payralade.md` sous un nouveau nom, par exemple `_projets/mon-projet.md`.
+1. Copier `_projets/maisons-rascol.md` sous un nouveau nom, par exemple `_projets/mon-projet.md`.
    Le nom du fichier donne l'adresse de la page : `/projets/mon-projet/`.
 2. Modifier l'en-tête (entre les `---`) : `title`, `resume`, `technologies`, `ordre`,
    `vedette` (`true` pour l'afficher sur l'accueil), `depot`, `demo`...
@@ -82,11 +82,11 @@ Sources possibles : `pro`, `formation`, `perso` (une ou plusieurs).
 
 Le projet apparaît automatiquement dans la page Projets, et sur l'accueil si `vedette: true`.
 
-### Remplacer les captures d'écran de La Payralade
+### Remplacer les captures d'écran de Maisons Rascol
 Les images actuelles sont des emplacements réservés. Pour les remplacer :
 1. Faire des captures de l'application (format paysage, idéalement 1600 × 1000 px).
-2. Les enregistrer dans `assets/img/projets/la-payralade/` (format `.png`, `.jpg` ou `.webp`).
-3. Dans `_projets/la-payralade.md`, mettre à jour `couverture` et la liste `captures`
+2. Les enregistrer dans `assets/img/projets/maisons-rascol/` (format `.png`, `.jpg` ou `.webp`).
+3. Dans `_projets/maisons-rascol.md`, mettre à jour `couverture` et la liste `captures`
    (chemin + légende de chaque image).
 
 Conseil : compresser les images (par exemple avec [Squoosh](https://squoosh.app/)) pour

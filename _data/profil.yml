@@ -12,7 +12,7 @@ presentation:
   - >-
     Ce double parcours me permet de comprendre un système d'information à la fois du côté
     de l'exploitation (incidents, accès, qualité de service) et du côté de l'application.
-    Je continue à développer sur mon temps personnel, notamment avec le projet La Payralade.
+    Je continue à développer sur mon temps personnel, notamment avec le projet Maisons Rascol.
 
 # Encadré « En bref » de la page d'accueil
 en_bref:
@@ -23,7 +23,7 @@ en_bref:
   - cle: certification
     valeur: Java 8
   - cle: projet
-    valeur: La Payralade
+    valeur: Maisons Rascol
 
 # Les quatre domaines de la page d'accueil
 domaines:
