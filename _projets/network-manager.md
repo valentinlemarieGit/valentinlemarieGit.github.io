@@ -70,7 +70,11 @@ métier ne dépendent pas de l'interface, ce qui permet de les tester sans ouvri
 - Équipements avec **plusieurs interfaces réseau** : un routeur peut appartenir à trois réseaux.
 - Le réseau d'une interface est **déduit automatiquement de son adresse IP**, et son VLAN de
   celui du réseau.
-- Fiche détaillée, filtres, import et export CSV avec vérification des doublons.
+- Fiche détaillée, filtres.
+- **Import / export CSV en deux fichiers distincts** : les équipements d'un côté, les
+  interventions de l'autre. Chaque intervention est rattachée à son équipement par son nom
+  (et si besoin son site ou son numéro de série) ; chaque ligne est validée avant l'import
+  et les doublons sont détectés.
 
 **Découverte réseau**
 
@@ -101,7 +105,7 @@ métier ne dépendent pas de l'interface, ce qui permet de les tester sans ouvri
   progression et annulation.
 - **Sécurité du scan** : seules les plages privées du réseau local du poste sont autorisées,
   avec une taille maximale.
-- **Qualité** : 181 tests automatisés (pytest), le scan étant testé sur un réseau simulé.
+- **Qualité** : 197 tests automatisés (pytest), le scan étant testé sur un réseau simulé.
 - **Distribution** : exécutable Windows autonome généré avec PyInstaller.
 
 ## Limites assumées
@@ -112,10 +116,6 @@ cartographie représente les appartenances logiques, sans inventer de câblage p
 
 ## Prochaines évolutions
 
-- **Optimisation de l'import / export CSV** : un fichier pour les équipements et un fichier
-  distinct pour les interventions. L'historique des interventions pourra ainsi être exporté,
-  archivé ou réimporté indépendamment de l'inventaire, chaque intervention étant rattachée à
-  son équipement.
 - Découverte de la topologie physique par SNMP / LLDP, en interrogeant les switchs.
 - Découverte IPv6 et noms d'appareils via mDNS.
 - Planification de scans réguliers.
