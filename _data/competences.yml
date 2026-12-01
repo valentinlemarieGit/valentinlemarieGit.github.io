@@ -45,6 +45,8 @@ groupes:
       - { nom: "Analyse des dysfonctionnements", sources: [pro] }
       - { nom: "Configuration d'équipements réseau", sources: [pro, formation] }
       - { nom: "TCP/IP", sources: [pro, formation] }
+      - { nom: "Adressage IPv4, sous-réseaux (CIDR) et VLAN", sources: [formation, perso] }
+      - { nom: "ARP et découverte réseau", sources: [perso] }
       - { nom: "Préparation CCNA", sources: [formation] }
       - { nom: "Notions de cybersécurité", sources: [formation] }
 
@@ -53,9 +55,13 @@ groupes:
     items:
       - { nom: "Java (certification Java 8)", sources: [formation, perso] }
       - { nom: "Java EE / JEE", sources: [formation] }
+      - { nom: "Python", sources: [perso] }
+      - { nom: "PySide6 / Qt (applications de bureau)", sources: [perso] }
       - { nom: "Spring Boot", sources: [perso] }
       - { nom: "Thymeleaf", sources: [perso] }
       - { nom: "HTML / CSS / JavaScript", sources: [formation, perso] }
       - { nom: "SQL", sources: [formation, perso] }
+      - { nom: "SQLite", sources: [perso] }
+      - { nom: "Tests automatisés (pytest)", sources: [perso] }
       - { nom: "Maven", sources: [perso] }
       - { nom: "Git / GitHub", sources: [perso] }

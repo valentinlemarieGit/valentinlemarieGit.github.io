@@ -12,7 +12,8 @@ presentation:
   - >-
     Ce double parcours me permet de comprendre un système d'information à la fois du côté
     de l'exploitation (incidents, accès, qualité de service) et du côté de l'application.
-    Je continue à développer sur mon temps personnel, notamment avec le projet Maisons Rascol.
+    Je continue à développer sur mon temps personnel, notamment avec Network Manager, un outil
+    d'inventaire et de découverte réseau, et l'application de réservation Maisons Rascol.
 
 # Encadré « En bref » de la page d'accueil
 en_bref:
@@ -22,8 +23,8 @@ en_bref:
     valeur: Licence info + TSRS
   - cle: certification
     valeur: Java 8
-  - cle: projet
-    valeur: Maisons Rascol
+  - cle: projets
+    valeur: Network Manager, Maisons Rascol
 
 # Les quatre domaines de la page d'accueil
 domaines:
@@ -38,7 +39,7 @@ domaines:
     texte: Cuivre, fibre, suivi des GTR
   - titre: Développement
     icone: code
-    texte: Java, Spring Boot, web
+    texte: Java, Python, Spring Boot, web
 
 langues:
   - langue: Anglais

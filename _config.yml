@@ -25,7 +25,7 @@ contact:
 # CV public : déposer le PDF à ce chemin (version SANS adresse, téléphone ni âge)
 cv:
   fichier: /assets/cv/CV-Valentin-Le-Marie.pdf
-  mis_a_jour: novembre 2026
+  mis_a_jour: décembre 2026
 
 # Les projets : un fichier Markdown par projet dans le dossier _projets/
 collections:

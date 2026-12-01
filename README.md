@@ -20,6 +20,7 @@ valentinlemarieGit.github.io/
 │   ├── competences.yml      Compétences et leurs sources (Pro / Formation / Perso)
 │   └── navigation.yml       Liens du menu
 ├── _projets/                UN FICHIER MARKDOWN = UN PROJET
+│   ├── network-manager.md
 │   └── maisons-rascol.md
 ├── _layouts/                Gabarits de page
 │   ├── default.html         Squelette commun (en-tête, pied de page)

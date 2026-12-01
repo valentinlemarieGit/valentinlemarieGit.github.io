@@ -10,7 +10,7 @@ description: >-
   projet personnel de Valentin Le Marie.
 statut: En cours de développement
 contexte: Projet personnel
-ordre: 1            # ordre d'affichage (1 = en premier)
+ordre: 2            # ordre d'affichage (1 = en premier)
 vedette: true       # true = affiché sur la page d'accueil
 technologies: [Java 21, Spring Boot, Thymeleaf, HTML / CSS / JavaScript, H2, Maven, Leaflet / OpenStreetMap]
 depot: ""           # lien du dépôt GitHub, ex. https://github.com/valentinlemarieGit/maisons-rascol
