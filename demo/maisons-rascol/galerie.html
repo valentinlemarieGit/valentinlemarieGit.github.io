@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Galerie photos - Maisons Rascol</title>
+    <link rel="stylesheet" href="style-build-1be2e33cfb9b457d1677b6af782bcac2.css">
+    <link rel="stylesheet" href="css/pages-6ba0b8fb7f42864b9753f24d248e201b.css">
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="demo.css">
+</head>
+<body class="page-interieure">
+<div class="demo-bandeau" role="note">
+    <strong>Démonstration</strong>
+    <span>Site de portfolio : réservations simulées dans votre navigateur, aucune donnée envoyée, aucun e-mail, aucun paiement.
+    Lieu et photos donnés à titre d'illustration.</span>
+</div>
+
+<header class="absolute inset-x-0 top-0 z-30 border-b border-white/25 text-white">
+
+    <div class="mx-auto flex h-24 max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
+
+
+        <!-- LOGO -->
+        <a href="index.html"
+           class="flex items-center gap-3"
+           aria-label="Maisons Rascol, accueil">
+
+            <svg class="h-10 w-10"
+                 viewBox="0 0 42 42"
+                 fill="none"
+                 aria-hidden="true">
+                <path d="M21 36V12M21 22c-6-1-10-5-11-11 6 0 10 3 11 8M21 27c6-1 10-5 11-11-6 0-10 3-11 8"
+                      stroke="#F3EDE2"
+                      stroke-width="1.35"
+                      stroke-linecap="round"/>
+                <circle cx="21" cy="21" r="19"
+                        stroke="#F3EDE2"
+                        stroke-width=".8"/>
+            </svg>
+
+            <span>
+                <span class="block font-serif text-[22px] leading-none tracking-wide">
+                    Maisons Rascol
+                </span>
+                <span class="mt-1 block text-[8px] uppercase tracking-[.28em] text-white/75">
+                    Maisons d'hôtes · Tarn
+                </span>
+            </span>
+        </a>
+
+        <!-- NAVIGATION DESKTOP : liens vers les vraies pages du site -->
+        <nav class="hidden items-center gap-7 xl:flex"
+             aria-label="Navigation principale">
+
+            <a href="index.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Accueil
+            </a>
+
+            <a href="maison.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Nos maisons
+            </a>
+
+            <a href="tarifs.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Tarifs
+            </a>
+
+            <a href="alentours.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Aux alentours
+            </a>
+
+            <a href="galerie.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Galerie
+            </a>
+
+            <!-- Visible uniquement quand le propriétaire est connecté -->
+            
+
+        </nav>
+
+        <!-- BOUTON RÉSERVATION DESKTOP -->
+        <a href="reservation.html"
+           class="hidden border border-white/70 px-5 py-3 text-[11px] uppercase tracking-[.18em] transition hover:bg-white hover:text-[#344A3C] sm:block">
+            Préparer mon séjour
+        </a>
+
+        <!-- MENU MOBILE -->
+        <details class="relative xl:hidden">
+
+            <summary class="list-none cursor-pointer p-2"
+                     aria-label="Ouvrir le menu">
+
+                <svg class="h-7 w-7"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5">
+                    <path d="M3 8h18M3 16h18"
+                          stroke-linecap="round"/>
+                </svg>
+
+            </summary>
+
+            <nav class="absolute right-0 top-14 flex w-[min(85vw,320px)] flex-col bg-[#344A3C] p-6 shadow-2xl"
+                 aria-label="Navigation mobile">
+
+                <a href="index.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Accueil
+                </a>
+
+                <a href="maison.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Nos maisons
+                </a>
+
+                <a href="tarifs.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Tarifs
+                </a>
+
+                <a href="alentours.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Aux alentours
+                </a>
+
+                <a href="galerie.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Galerie
+                </a>
+
+                <!-- Visible uniquement quand le propriétaire est connecté -->
+                
+
+                <a href="reservation.html"
+                   class="mt-5 bg-[#F3EDE2] px-4 py-3 text-center text-xs uppercase tracking-widest text-[#344A3C]">
+                    Préparer mon séjour
+                </a>
+
+            </nav>
+
+        </details>
+
+    </div>
+</header>
+<main>
+    <section class="page-heading">
+        <p class="eyebrow">En images</p>
+        <h1>La galerie photos</h1>
+        <p>L'ambiance des maisons et les paysages qui les entourent.</p>
+        <!-- Photos libres (Wikimedia Commons) en attendant celles des maisons après travaux -->
+        <p class="note-illustration">Photos des maisons : illustrations, en attendant les vraies photos après les travaux.</p>
+    </section>
+
+    <section class="section">
+        <h2 class="galerie-titre">Les maisons</h2>
+        <div class="gallery">
+            <figure class="photo-credit">
+                <img src="images/maison-principale-exterieur.jpg" alt="Illustration : maison en pierre du Quercy" loading="lazy">
+                <figcaption>Maison principale · <a href="https://commons.wikimedia.org/wiki/File:Maison_Quercynoise_%C3%A0_bolet.jpg" target="_blank" rel="noopener">Sornin87</a>, CC BY-SA 4.0</figcaption>
+            </figure>
+            <figure class="photo-credit">
+                <img src="images/maison-principale-chambre.jpg" alt="Illustration : chambre avec lit double" loading="lazy">
+                <figcaption>Une chambre · <a href="https://commons.wikimedia.org/wiki/File:G%C3%AEte_-_chambre_(1).jpg" target="_blank" rel="noopener">Gzen92</a>, CC BY-SA 4.0</figcaption>
+            </figure>
+            <figure class="photo-credit">
+                <img src="images/maison-principale-cuisine.jpg" alt="Illustration : cuisine avec table en bois" loading="lazy">
+                <figcaption>La cuisine · <a href="https://commons.wikimedia.org/wiki/File:Cuisine_%C3%A0_Telgruc-sur-Mer.jpg" target="_blank" rel="noopener">Gzen92</a>, CC BY-SA 4.0</figcaption>
+            </figure>
+            <figure class="photo-credit">
+                <img src="images/maison-principale-cour.jpg" alt="Illustration : cour devant une grange en pierre" loading="lazy">
+                <figcaption>La cour · <a href="https://commons.wikimedia.org/wiki/File:G%C3%AEte_De_Luzec_01.jpg" target="_blank" rel="noopener">Freshokinesta</a>, CC0</figcaption>
+            </figure>
+            <figure class="photo-credit">
+                <img src="images/maison-de-chasse-exterieur.jpg" alt="Illustration : petite maison en pierre dans un jardin" loading="lazy">
+                <figcaption>Maison de chasse · <a href="https://commons.wikimedia.org/wiki/File:Maison_quercynoise_au_bourg_de_Mayrac.jpg" target="_blank" rel="noopener">GrandBout</a>, CC BY-SA 4.0</figcaption>
+            </figure>
+            <figure class="photo-credit">
+                <img src="images/maison-de-chasse-salle.jpg" alt="Illustration : salle avec cheminée en pierre" loading="lazy">
+                <figcaption>La grande salle · <a href="https://commons.wikimedia.org/wiki/File:Eetkeuken_gitesdelacascade.JPG" target="_blank" rel="noopener">Gitesdelacascade</a>, CC BY-SA 3.0</figcaption>
+            </figure>
+            <figure class="photo-credit">
+                <img src="images/maison-de-chasse-chambre.jpg" alt="Illustration : chambre avec lit double" loading="lazy">
+                <figcaption>Le coin nuit · <a href="https://commons.wikimedia.org/wiki/File:G%C3%AEte_-_chambre_(2).jpg" target="_blank" rel="noopener">Gzen92</a>, CC BY-SA 4.0</figcaption>
+            </figure>
+            <figure class="photo-credit">
+                <img src="images/maison-de-chasse-cour.jpg" alt="Illustration : maison de campagne et sa cour" loading="lazy">
+                <figcaption>La cour · <a href="https://commons.wikimedia.org/wiki/File:Maison_quercynoise_typique.jpg" target="_blank" rel="noopener">Jean-Claude Mellin</a>, CC BY-SA 4.0</figcaption>
+            </figure>
+        </div>
+
+        <h2 class="galerie-titre">Les environs</h2>
+        <div class="gallery">
+            <figure class="photo-credit">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Vue_sur_la_Gr%C3%A9signe.jpg/960px-Vue_sur_la_Gr%C3%A9signe.jpg" alt="Collines boisées de la Grésigne" loading="lazy">
+                <figcaption>La Grésigne · <a href="https://commons.wikimedia.org/wiki/File:Vue_sur_la_Gr%C3%A9signe.jpg" target="_blank" rel="noopener">Natha 8212</a>, CC0</figcaption>
+            </figure>
+            <figure class="photo-credit">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Cordes-sur-ciel_vu_d%27en_bas.jpg/960px-Cordes-sur-ciel_vu_d%27en_bas.jpg" alt="La cité de Cordes-sur-Ciel" loading="lazy">
+                <figcaption>Cordes-sur-Ciel · <a href="https://commons.wikimedia.org/wiki/File:Cordes-sur-ciel_vu_d%27en_bas.jpg" target="_blank" rel="noopener">Ceridwen</a>, CC BY-SA 2.0 fr</figcaption>
+            </figure>
+            <figure class="photo-credit">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Ch%C3%A2teau_de_Penne_%28Tarn%29_-_01.jpg/960px-Ch%C3%A2teau_de_Penne_%28Tarn%29_-_01.jpg" alt="Le château de Penne sur son rocher" loading="lazy">
+                <figcaption>Penne · <a href="https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Penne_(Tarn)_-_01.jpg" target="_blank" rel="noopener">Thérèse Gaigé</a>, CC BY-SA 4.0</figcaption>
+            </figure>
+        </div>
+
+        <p class="regles-actions">
+            <a class="button" href="reservation.html">Réserver votre séjour</a>
+            <a class="button button-contour" href="alentours.html">Que faire aux alentours ?</a>
+        </p>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Maisons Rascol · Tarn · site de démonstration</p>
+</footer>
+
+</body>
+</html>

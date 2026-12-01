@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Animaux et sorties en famille - Aux alentours - Maisons Rascol</title>
+    <meta name="description" content="Fermes, poneys, parcs animaliers et accrobranche autour de la maison">
+    <link rel="stylesheet" href="../style-build-1be2e33cfb9b457d1677b6af782bcac2.css">
+    <link rel="stylesheet" href="../css/pages-6ba0b8fb7f42864b9753f24d248e201b.css">
+    <link rel="stylesheet" href="../vendor/leaflet/leaflet-c02c12fe5e21d2493070649584ca38b7.css">
+    <link rel="stylesheet" href="../css/lieu-47298b9629387109faaf989b50056eaf.css">
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="../demo.css">
+</head>
+<body class="page-interieure">
+<div class="demo-bandeau" role="note">
+    <strong>Démonstration</strong>
+    <span>Site de portfolio : réservations simulées dans votre navigateur, aucune donnée envoyée, aucun e-mail, aucun paiement.
+    Lieu et photos donnés à titre d'illustration.</span>
+</div>
+
+<header class="absolute inset-x-0 top-0 z-30 border-b border-white/25 text-white">
+
+    <div class="mx-auto flex h-24 max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
+
+
+        <!-- LOGO -->
+        <a href="../index.html"
+           class="flex items-center gap-3"
+           aria-label="Maisons Rascol, accueil">
+
+            <svg class="h-10 w-10"
+                 viewBox="0 0 42 42"
+                 fill="none"
+                 aria-hidden="true">
+                <path d="M21 36V12M21 22c-6-1-10-5-11-11 6 0 10 3 11 8M21 27c6-1 10-5 11-11-6 0-10 3-11 8"
+                      stroke="#F3EDE2"
+                      stroke-width="1.35"
+                      stroke-linecap="round"/>
+                <circle cx="21" cy="21" r="19"
+                        stroke="#F3EDE2"
+                        stroke-width=".8"/>
+            </svg>
+
+            <span>
+                <span class="block font-serif text-[22px] leading-none tracking-wide">
+                    Maisons Rascol
+                </span>
+                <span class="mt-1 block text-[8px] uppercase tracking-[.28em] text-white/75">
+                    Maisons d'hôtes · Tarn
+                </span>
+            </span>
+        </a>
+
+        <!-- NAVIGATION DESKTOP : liens vers les vraies pages du site -->
+        <nav class="hidden items-center gap-7 xl:flex"
+             aria-label="Navigation principale">
+
+            <a href="../index.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Accueil
+            </a>
+
+            <a href="../maison.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Nos maisons
+            </a>
+
+            <a href="../tarifs.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Tarifs
+            </a>
+
+            <a href="../alentours.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Aux alentours
+            </a>
+
+            <a href="../galerie.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Galerie
+            </a>
+
+            <!-- Visible uniquement quand le propriétaire est connecté -->
+            
+
+        </nav>
+
+        <!-- BOUTON RÉSERVATION DESKTOP -->
+        <a href="../reservation.html"
+           class="hidden border border-white/70 px-5 py-3 text-[11px] uppercase tracking-[.18em] transition hover:bg-white hover:text-[#344A3C] sm:block">
+            Préparer mon séjour
+        </a>
+
+        <!-- MENU MOBILE -->
+        <details class="relative xl:hidden">
+
+            <summary class="list-none cursor-pointer p-2"
+                     aria-label="Ouvrir le menu">
+
+                <svg class="h-7 w-7"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5">
+                    <path d="M3 8h18M3 16h18"
+                          stroke-linecap="round"/>
+                </svg>
+
+            </summary>
+
+            <nav class="absolute right-0 top-14 flex w-[min(85vw,320px)] flex-col bg-[#344A3C] p-6 shadow-2xl"
+                 aria-label="Navigation mobile">
+
+                <a href="../index.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Accueil
+                </a>
+
+                <a href="../maison.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Nos maisons
+                </a>
+
+                <a href="../tarifs.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Tarifs
+                </a>
+
+                <a href="../alentours.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Aux alentours
+                </a>
+
+                <a href="../galerie.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Galerie
+                </a>
+
+                <!-- Visible uniquement quand le propriétaire est connecté -->
+                
+
+                <a href="../reservation.html"
+                   class="mt-5 bg-[#F3EDE2] px-4 py-3 text-center text-xs uppercase tracking-widest text-[#344A3C]">
+                    Préparer mon séjour
+                </a>
+
+            </nav>
+
+        </details>
+
+    </div>
+</header>
+<main class="lieu">
+
+    <!-- ---- En-tête : photo, titre, fiche pratique ---- -->
+    <section class="lieu-entete">
+        <p class="lieu-retour"><a href="../alentours.html">← Aux alentours</a></p>
+        <p class="eyebrow">À visiter</p>
+        <h1>Animaux et sorties en famille</h1>
+        <p class="lieu-accroche">Fermes, poneys, parcs animaliers et accrobranche autour de la maison</p>
+        <ul class="fiche lieu-fiche">
+            
+            <li>👨‍👩‍👧 Avec des enfants</li>
+            <li>🐐 Animaux</li>
+            <li>🌳 Plein air</li>
+        </ul>
+    </section>
+
+    
+
+    <div class="lieu-colonnes">
+
+        <!-- ---- Texte ---- -->
+        <div class="lieu-texte">
+            <p>Quand les enfants ont envie de voir des animaux ou de se dépenser, voici les sorties à faire autour de la maison, de la plus proche à la plus lointaine.</p>
+            <p>Sur la carte, survolez un point pour voir son nom. Les repères des fermes et parcs sont placés sur leur village : vérifiez l&#39;adresse exacte sur leur site avant de partir.</p>
+
+            <section>
+                <h2>À voir</h2>
+                <ul class="a-voir">
+                    <li>
+                        <h3>Accro Tyro, accrobranche (Vindrac-Alayrac) · ≈ 15 min</h3>
+                        <span class="pour enfants">Idéal avec des enfants</span>
+                        <p>Dix parcours dans les arbres, à quelques minutes de Cordes-sur-Ciel. Pour les enfants qui grimpent partout, et les parents qui suivent.</p>
+                    </li>
+                    <li>
+                        <h3>Les p&#39;tits sabots Cordais (Cordes-sur-Ciel) · ≈ 20 min</h3>
+                        <span class="pour enfants">Idéal avec des enfants</span>
+                        <p>Jeux, petites aventures et balades à poney dans un pré ombragé, pour les 3 à 10 ans. À combiner avec la visite de Cordes.</p>
+                    </li>
+                    <li>
+                        <h3>Ferme animalière de Bellevue (Salles, près de Monestiés) · ≈ 35 min</h3>
+                        <span class="pour enfants">Idéal avec des enfants</span>
+                        <p>Une ferme qui recueille des animaux sauvés ou abandonnés : chèvres, moutons, poneys, paons, lapins, volailles… Les enfants peuvent les approcher. Restaurant à la ferme.</p>
+                    </li>
+                    <li>
+                        <h3>Ferme du Petit Poucet (Castelnau-de-Montmiral) · ≈ 25 min</h3>
+                        <span class="pour enfants">Idéal avec des enfants</span>
+                        <p>Ferme pédagogique près d&#39;un des Plus Beaux Villages de France : à coupler avec la place à arcades de Castelnau.</p>
+                    </li>
+                    <li>
+                        <h3>Animundo (Villefranche-d&#39;Albigeois) · ≈ 1 h</h3>
+                        <span class="pour tous">Pour tous</span>
+                        <p>Parc animalier à une dizaine de minutes à l&#39;est d&#39;Albi : à associer à une journée à Albi.</p>
+                    </li>
+                    <li>
+                        <h3>Les Folies Fermières (Garrigues) · ≈ 1 h 05</h3>
+                        <span class="pour tous">Pour tous</span>
+                        <p>Parc animalier au sud du Tarn, pour une sortie à la journée.</p>
+                    </li>
+                    <li>
+                        <h3>Parc animalier de Gramat (Lot) · ≈ 1 h 40</h3>
+                        <span class="pour tous">Pour tous</span>
+                        <p>Un grand parc consacré aux animaux d&#39;Europe, dans le Lot : pour une grande journée, éventuellement avec Rocamadour tout proche.</p>
+                    </li>
+                </ul>
+            </section>
+
+            <div class="lieu-publics">
+                <section class="lieu-public enfants">
+                    <h2>👨‍👩‍👧 Avec des enfants</h2>
+                    <ul><li>Pour une matinée : Accro Tyro ou les p&#39;tits sabots Cordais, puis glace à Cordes.</li><li>Pour une journée « animaux » sans trop de voiture : la ferme de Bellevue, avec le déjeuner sur place.</li><li>Prévoyez des chaussures fermées et des vêtements qui ne craignent rien dans les fermes.</li></ul>
+                </section>
+                <section class="lieu-public adultes">
+                    <h2>🍷 Pour les adultes</h2>
+                    <ul><li>Animundo se combine bien avec une visite d&#39;Albi le même jour.</li><li>Gramat se combine avec Rocamadour pour une journée dans le Lot.</li></ul>
+                </section>
+            </div>
+        </div>
+
+        <!-- ---- Carte et infos pratiques ---- -->
+        <aside class="lieu-cote">
+            <div id="carte" class="lieu-carte" role="img" aria-label="Carte : trajet de la maison à Animaux et sorties en famille" data-carte="{&quot;maison&quot;:[44.05,1.86],&quot;maisonNom&quot;:&quot;Maisons Rascol (emplacement approximatif)&quot;,&quot;lieu&quot;:[44.05,1.86],&quot;lieuNom&quot;:&quot;Animaux et sorties en famille&quot;,&quot;trajet&quot;:[],&quot;trace&quot;:[],&quot;traceIndicative&quot;:false,&quot;reperes&quot;:[{&quot;nom&quot;:&quot;Accro Tyro (accrobranche)&quot;,&quot;position&quot;:[44.0647,1.914]},{&quot;nom&quot;:&quot;Les p'tits sabots Cordais&quot;,&quot;position&quot;:[44.0626,1.95799]},{&quot;nom&quot;:&quot;Ferme animalière de Bellevue&quot;,&quot;position&quot;:[44.09326,2.0535]},{&quot;nom&quot;:&quot;Ferme du Petit Poucet&quot;,&quot;position&quot;:[43.96552,1.8204]},{&quot;nom&quot;:&quot;Animundo&quot;,&quot;position&quot;:[43.8974,2.32982]},{&quot;nom&quot;:&quot;Les Folies Fermières&quot;,&quot;position&quot;:[43.70395,1.70331]},{&quot;nom&quot;:&quot;Parc animalier de Gramat&quot;,&quot;position&quot;:[44.77899,1.72339]}]}"></div>
+            <p class="lieu-carte-legende">
+                <span class="point maison"></span> Maisons Rascol
+                
+                    <span class="point destination"></span> <span>Lieux de la page (survolez un point)</span>
+                
+                
+                
+                
+                
+            </p>
+            
+
+            <section class="lieu-pratique">
+                <h2>Bon à savoir</h2>
+                <ul><li>Beaucoup de ces lieux ne sont ouverts qu&#39;en saison ou certains jours : vérifiez toujours les horaires avant de partir.</li><li>Certaines activités (poneys, accrobranche) se réservent à l&#39;avance en été.</li><li>Les chiens ne sont en général pas acceptés dans les parcs animaliers : renseignez-vous si vous venez avec le vôtre.</li></ul>
+            </section>
+
+            <section class="lieu-pratique">
+                <h2>Pour préparer la sortie</h2>
+                <ul class="liens-utiles">
+                    <li>
+                        <a href="https://www.tourisme-occitanie.com/fr/fiche/equipement/accrobranche-accro-tyro-vindrac-alayrac_TFOSITRA2_LOI_4760811/" target="_blank" rel="noopener">Accro Tyro</a>
+                    </li>
+                    <li>
+                        <a href="https://www.tourisme-occitanie.com/fr/fiche/equipement/les-p-tits-sabots-cordais-cordes-sur-ciel_TFOSITRA2_LOI_7413215/" target="_blank" rel="noopener">Les p&#39;tits sabots Cordais</a>
+                    </li>
+                    <li>
+                        <a href="https://www.guide-tarn-aveyron.com/en/tourism/discover/tourist-sites/discovery-farms/salles-270/ferme-animaliere-de-bellevue-6477.html" target="_blank" rel="noopener">Ferme animalière de Bellevue</a>
+                    </li>
+                    <li>
+                        <a href="https://www.tourisme-occitanie.com/fr/fiche/patrimoine-culturel/la-ferme-du-petit-poucet-castelnau-de-montmiral_TFOSITRA2_PCU_5882308/" target="_blank" rel="noopener">Ferme du Petit Poucet</a>
+                    </li>
+                    <li>
+                        <a href="https://www.tourisme-occitanie.com/fr/fiche/equipement/parc-animalier-animundo-villefranche-d-albigeois_TFOSITRA2_LOI_7125880/" target="_blank" rel="noopener">Animundo</a>
+                    </li>
+                    <li>
+                        <a href="https://www.tourisme-occitanie.com/fr/fiche/activite/parc-animalier-des-folies-fermieres-garrigues_TFOSITRA2_ACT_5625942/" target="_blank" rel="noopener">Les Folies Fermières</a>
+                    </li>
+                </ul>
+            </section>
+        </aside>
+    </div>
+
+    <section class="lieu-fin">
+        <a class="button" href="../reservation.html">Réserver votre séjour</a>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Maisons Rascol · Tarn · site de démonstration</p>
+</footer>
+
+<script src="../vendor/leaflet/leaflet-35b48eb991f383702f153452506e07b2.js"></script>
+<script src="../js/carte-98eee131998b1665643aab1ad49444af.js"></script>
+</body>
+</html>

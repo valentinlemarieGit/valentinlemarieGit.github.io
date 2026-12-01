@@ -1,0 +1,47 @@
+/* Bandeau « Démonstration » de la version statique (portfolio) :
+   fixé en bas de l'écran, visible sur toutes les pages sans gêner l'en-tête. */
+
+.demo-bandeau {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: baseline;
+    gap: 4px 12px;
+    padding: 8px 16px;
+    background: rgba(167, 94, 69, 0.96);
+    color: #ffffff;
+    font-family: "Inter", system-ui, sans-serif;
+    font-size: 12.5px;
+    line-height: 1.5;
+    text-align: center;
+    box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.15);
+}
+
+.demo-bandeau strong {
+    padding: 1px 8px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 999px;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+/* Place en bas de page pour que le bandeau ne cache pas le pied de page */
+body {
+    padding-bottom: 70px;
+}
+
+@media (max-width: 560px) {
+    .demo-bandeau {
+        font-size: 11.5px;
+    }
+
+    body {
+        padding-bottom: 100px;
+    }
+}

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cordes-sur-Ciel - Aux alentours - Maisons Rascol</title>
+    <meta name="description" content="La cité médiévale perchée, à 20 minutes de la maison">
+    <link rel="stylesheet" href="../style-build-1be2e33cfb9b457d1677b6af782bcac2.css">
+    <link rel="stylesheet" href="../css/pages-6ba0b8fb7f42864b9753f24d248e201b.css">
+    <link rel="stylesheet" href="../vendor/leaflet/leaflet-c02c12fe5e21d2493070649584ca38b7.css">
+    <link rel="stylesheet" href="../css/lieu-47298b9629387109faaf989b50056eaf.css">
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="../demo.css">
+</head>
+<body class="page-interieure">
+<div class="demo-bandeau" role="note">
+    <strong>Démonstration</strong>
+    <span>Site de portfolio : réservations simulées dans votre navigateur, aucune donnée envoyée, aucun e-mail, aucun paiement.
+    Lieu et photos donnés à titre d'illustration.</span>
+</div>
+
+<header class="absolute inset-x-0 top-0 z-30 border-b border-white/25 text-white">
+
+    <div class="mx-auto flex h-24 max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
+
+
+        <!-- LOGO -->
+        <a href="../index.html"
+           class="flex items-center gap-3"
+           aria-label="Maisons Rascol, accueil">
+
+            <svg class="h-10 w-10"
+                 viewBox="0 0 42 42"
+                 fill="none"
+                 aria-hidden="true">
+                <path d="M21 36V12M21 22c-6-1-10-5-11-11 6 0 10 3 11 8M21 27c6-1 10-5 11-11-6 0-10 3-11 8"
+                      stroke="#F3EDE2"
+                      stroke-width="1.35"
+                      stroke-linecap="round"/>
+                <circle cx="21" cy="21" r="19"
+                        stroke="#F3EDE2"
+                        stroke-width=".8"/>
+            </svg>
+
+            <span>
+                <span class="block font-serif text-[22px] leading-none tracking-wide">
+                    Maisons Rascol
+                </span>
+                <span class="mt-1 block text-[8px] uppercase tracking-[.28em] text-white/75">
+                    Maisons d'hôtes · Tarn
+                </span>
+            </span>
+        </a>
+
+        <!-- NAVIGATION DESKTOP : liens vers les vraies pages du site -->
+        <nav class="hidden items-center gap-7 xl:flex"
+             aria-label="Navigation principale">
+
+            <a href="../index.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Accueil
+            </a>
+
+            <a href="../maison.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Nos maisons
+            </a>
+
+            <a href="../tarifs.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Tarifs
+            </a>
+
+            <a href="../alentours.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Aux alentours
+            </a>
+
+            <a href="../galerie.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Galerie
+            </a>
+
+            <!-- Visible uniquement quand le propriétaire est connecté -->
+            
+
+        </nav>
+
+        <!-- BOUTON RÉSERVATION DESKTOP -->
+        <a href="../reservation.html"
+           class="hidden border border-white/70 px-5 py-3 text-[11px] uppercase tracking-[.18em] transition hover:bg-white hover:text-[#344A3C] sm:block">
+            Préparer mon séjour
+        </a>
+
+        <!-- MENU MOBILE -->
+        <details class="relative xl:hidden">
+
+            <summary class="list-none cursor-pointer p-2"
+                     aria-label="Ouvrir le menu">
+
+                <svg class="h-7 w-7"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5">
+                    <path d="M3 8h18M3 16h18"
+                          stroke-linecap="round"/>
+                </svg>
+
+            </summary>
+
+            <nav class="absolute right-0 top-14 flex w-[min(85vw,320px)] flex-col bg-[#344A3C] p-6 shadow-2xl"
+                 aria-label="Navigation mobile">
+
+                <a href="../index.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Accueil
+                </a>
+
+                <a href="../maison.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Nos maisons
+                </a>
+
+                <a href="../tarifs.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Tarifs
+                </a>
+
+                <a href="../alentours.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Aux alentours
+                </a>
+
+                <a href="../galerie.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Galerie
+                </a>
+
+                <!-- Visible uniquement quand le propriétaire est connecté -->
+                
+
+                <a href="../reservation.html"
+                   class="mt-5 bg-[#F3EDE2] px-4 py-3 text-center text-xs uppercase tracking-widest text-[#344A3C]">
+                    Préparer mon séjour
+                </a>
+
+            </nav>
+
+        </details>
+
+    </div>
+</header>
+<main class="lieu">
+
+    <!-- ---- En-tête : photo, titre, fiche pratique ---- -->
+    <section class="lieu-entete">
+        <p class="lieu-retour"><a href="../alentours.html">← Aux alentours</a></p>
+        <p class="eyebrow">À visiter</p>
+        <h1>Cordes-sur-Ciel</h1>
+        <p class="lieu-accroche">La cité médiévale perchée, à 20 minutes de la maison</p>
+        <ul class="fiche lieu-fiche">
+            <li>🚗 20 min · 15 km depuis la maison</li>
+            <li>🕐 ½ journée</li>
+            <li>👨‍👩‍👧 En famille</li>
+            <li>🥾 Rues pavées en pente</li>
+        </ul>
+    </section>
+
+    <figure class="photo-credit lieu-photo">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Aerial_image_of_Cordes-sur-Ciel_%28view_from_the_southwest%29.jpg/1280px-Aerial_image_of_Cordes-sur-Ciel_%28view_from_the_southwest%29.jpg" alt="Cordes-sur-Ciel sur sa colline, vue du ciel">
+        <figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Aerial_image_of_Cordes-sur-Ciel_(view_from_the_southwest).jpg" target="_blank" rel="noopener">Carsten Steger</a>
+            · <span>CC BY-SA 4.0</span></figcaption>
+    </figure>
+
+    <div class="lieu-colonnes">
+
+        <!-- ---- Texte ---- -->
+        <div class="lieu-texte">
+            <p>Fondée en 1222 par le comte de Toulouse Raymond VII, Cordes est souvent présentée comme la première bastide du Sud-Ouest. Perchée sur le puech de Mordagne, elle domine la vallée du Cérou ; les matins de brume, elle semble flotter au-dessus des nuages, d&#39;où son nom.</p>
+            <p>Élue village préféré des Français en 2014, la cité se découvre à pied, en montant de porte en porte jusqu&#39;à la Ville Haute et ses façades gothiques.</p>
+
+            <section>
+                <h2>À voir</h2>
+                <ul class="a-voir">
+                    <li>
+                        <h3>La Ville Haute et la Grand-Rue Raymond VII</h3>
+                        <span class="pour tous">Pour tous</span>
+                        <p>L&#39;artère principale de la cité, bordée de maisons gothiques sculptées, d&#39;ateliers d&#39;artisans d&#39;art et de galeries. On monte par les anciennes portes fortifiées des enceintes successives.</p>
+                    </li>
+                    <li>
+                        <h3>La halle et son puits</h3>
+                        <span class="pour tous">Pour tous</span>
+                        <p>Au sommet de la cité, la halle couverte sur piliers de pierre abrite un puits très profond. Belle vue depuis les terrasses voisines sur la campagne environnante.</p>
+                    </li>
+                    <li>
+                        <h3>Maison du Grand Fauconnier – Musée d&#39;Art Moderne et Contemporain</h3>
+                        <span class="pour adultes">Plutôt pour les adultes</span>
+                        <p>L&#39;une des plus belles demeures gothiques de la Grand-Rue accueille le musée d&#39;art moderne et contemporain de Cordes.</p>
+                    </li>
+                    <li>
+                        <h3>Musée Charles Portal</h3>
+                        <span class="pour adultes">Plutôt pour les adultes</span>
+                        <p>L&#39;histoire de Cordes et du pays cordais, de la préhistoire au XIXe siècle. Compter environ une heure de visite.</p>
+                    </li>
+                    <li>
+                        <h3>Musée des Arts du sucre et du chocolat</h3>
+                        <span class="pour enfants">Idéal avec des enfants</span>
+                        <p>Sculptures et décors en sucre et en chocolat : une visite qui plaît beaucoup aux enfants (et aux gourmands).</p>
+                    </li>
+                    <li>
+                        <h3>Le marché du samedi matin</h3>
+                        <span class="pour tous">Pour tous</span>
+                        <p>Chaque samedi matin, place de la Bouteillerie au pied de la cité : producteurs locaux, fromages, fruits et légumes, fleurs.</p>
+                    </li>
+                </ul>
+            </section>
+
+            <div class="lieu-publics">
+                <section class="lieu-public enfants">
+                    <h2>👨‍👩‍👧 Avec des enfants</h2>
+                    <ul><li>Le petit train monte jusqu&#39;au sommet et redescend : pratique avec de jeunes enfants (un wagon est accessible aux personnes à mobilité réduite).</li><li>Jeu de piste dans la cité avec l&#39;office de tourisme, conseillé à partir de 7 ans (en saison, sur réservation).</li><li>En été, balades à dos d&#39;âne dans les rues (à partir de 3 ans, sur réservation).</li><li>Mi-juillet, les fêtes médiévales du Grand Fauconnier : costumes, musiciens, artisans et spectacles de rue. L&#39;été, des spectacles de chevalerie sont aussi proposés.</li><li>Rues pavées très pentues : un porte-bébé est plus pratique qu&#39;une poussette.</li></ul>
+                </section>
+                <section class="lieu-public adultes">
+                    <h2>🍷 Pour les adultes</h2>
+                    <ul><li>Les deux musées de la Grand-Rue : art moderne et contemporain, et histoire du pays cordais.</li><li>Les ateliers et galeries d&#39;artisans d&#39;art, tout au long de la montée.</li><li>Une visite guidée de l&#39;office de tourisme pour comprendre les façades et l&#39;histoire de la bastide.</li><li>Une terrasse au sommet, en fin de journée, quand la lumière descend sur la vallée.</li></ul>
+                </section>
+            </div>
+        </div>
+
+        <!-- ---- Carte et infos pratiques ---- -->
+        <aside class="lieu-cote">
+            <div id="carte" class="lieu-carte" role="img" aria-label="Carte : trajet de la maison à Cordes-sur-Ciel" data-carte="{&quot;maison&quot;:[44.05,1.86],&quot;maisonNom&quot;:&quot;Maisons Rascol (emplacement approximatif)&quot;,&quot;lieu&quot;:[44.0626,1.95799],&quot;lieuNom&quot;:&quot;Cordes-sur-Ciel&quot;,&quot;trajet&quot;:[],&quot;trace&quot;:[],&quot;traceIndicative&quot;:false,&quot;reperes&quot;:[]}"></div>
+            <p class="lieu-carte-legende">
+                <span class="point maison"></span> Maisons Rascol
+                
+                
+                    <span class="point destination"></span>
+                    <span>Cordes-sur-Ciel</span>
+                
+                <span><span class="ligne"></span>
+                    <span>trajet en voiture</span></span>
+                
+                
+            </p>
+            <a class="button lieu-itineraire" href="https://www.google.com/maps/dir/?api=1&amp;origin=44.05,1.86&amp;destination=Cordes-sur-Ciel%2C+France" target="_blank" rel="noopener">
+                Itinéraire depuis la maison (Google Maps)
+            </a>
+
+            <section class="lieu-pratique">
+                <h2>Bon à savoir</h2>
+                <ul><li>Prévoyez de bonnes chaussures : la montée est raide et les pavés glissants par temps de pluie.</li><li>En été, venez tôt le matin ou en fin d&#39;après-midi pour éviter la chaleur et l&#39;affluence.</li><li>Garez-vous en bas de la cité et montez à pied ou en petit train.</li><li>Horaires des musées, du petit train et des animations : renseignez-vous auprès de l&#39;office de tourisme avant de partir.</li></ul>
+            </section>
+
+            <section class="lieu-pratique">
+                <h2>Pour préparer la sortie</h2>
+                <ul class="liens-utiles">
+                    <li>
+                        <a href="https://www.la-toscane-occitane.com/" target="_blank" rel="noopener">Office de tourisme La Toscane Occitane</a>
+                    </li>
+                    <li>
+                        <a href="https://www.tourisme-occitanie.com/fr/fiche/fete-et-manifestation/fetes-medievales-de-cordes-sur-ciel-cordes-sur-ciel_TFOFMAMIP0810022938/" target="_blank" rel="noopener">Fêtes médiévales du Grand Fauconnier</a>
+                    </li>
+                </ul>
+            </section>
+        </aside>
+    </div>
+
+    <section class="lieu-fin">
+        <a class="button" href="../reservation.html">Réserver votre séjour</a>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Maisons Rascol · Tarn · site de démonstration</p>
+</footer>
+
+<script src="../vendor/leaflet/leaflet-35b48eb991f383702f153452506e07b2.js"></script>
+<script src="../js/carte-98eee131998b1665643aab1ad49444af.js"></script>
+</body>
+</html>

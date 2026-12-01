@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Boucles autour de Vaour et de Cordes - Aux alentours - Maisons Rascol</title>
+    <meta name="description" content="Une vingtaine de circuits balisés, de 1 h à la journée">
+    <link rel="stylesheet" href="../style-build-1be2e33cfb9b457d1677b6af782bcac2.css">
+    <link rel="stylesheet" href="../css/pages-6ba0b8fb7f42864b9753f24d248e201b.css">
+    <link rel="stylesheet" href="../vendor/leaflet/leaflet-c02c12fe5e21d2493070649584ca38b7.css">
+    <link rel="stylesheet" href="../css/lieu-47298b9629387109faaf989b50056eaf.css">
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="../demo.css">
+</head>
+<body class="page-interieure">
+<div class="demo-bandeau" role="note">
+    <strong>Démonstration</strong>
+    <span>Site de portfolio : réservations simulées dans votre navigateur, aucune donnée envoyée, aucun e-mail, aucun paiement.
+    Lieu et photos donnés à titre d'illustration.</span>
+</div>
+
+<header class="absolute inset-x-0 top-0 z-30 border-b border-white/25 text-white">
+
+    <div class="mx-auto flex h-24 max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
+
+
+        <!-- LOGO -->
+        <a href="../index.html"
+           class="flex items-center gap-3"
+           aria-label="Maisons Rascol, accueil">
+
+            <svg class="h-10 w-10"
+                 viewBox="0 0 42 42"
+                 fill="none"
+                 aria-hidden="true">
+                <path d="M21 36V12M21 22c-6-1-10-5-11-11 6 0 10 3 11 8M21 27c6-1 10-5 11-11-6 0-10 3-11 8"
+                      stroke="#F3EDE2"
+                      stroke-width="1.35"
+                      stroke-linecap="round"/>
+                <circle cx="21" cy="21" r="19"
+                        stroke="#F3EDE2"
+                        stroke-width=".8"/>
+            </svg>
+
+            <span>
+                <span class="block font-serif text-[22px] leading-none tracking-wide">
+                    Maisons Rascol
+                </span>
+                <span class="mt-1 block text-[8px] uppercase tracking-[.28em] text-white/75">
+                    Maisons d'hôtes · Tarn
+                </span>
+            </span>
+        </a>
+
+        <!-- NAVIGATION DESKTOP : liens vers les vraies pages du site -->
+        <nav class="hidden items-center gap-7 xl:flex"
+             aria-label="Navigation principale">
+
+            <a href="../index.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Accueil
+            </a>
+
+            <a href="../maison.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Nos maisons
+            </a>
+
+            <a href="../tarifs.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Tarifs
+            </a>
+
+            <a href="../alentours.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Aux alentours
+            </a>
+
+            <a href="../galerie.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Galerie
+            </a>
+
+            <!-- Visible uniquement quand le propriétaire est connecté -->
+            
+
+        </nav>
+
+        <!-- BOUTON RÉSERVATION DESKTOP -->
+        <a href="../reservation.html"
+           class="hidden border border-white/70 px-5 py-3 text-[11px] uppercase tracking-[.18em] transition hover:bg-white hover:text-[#344A3C] sm:block">
+            Préparer mon séjour
+        </a>
+
+        <!-- MENU MOBILE -->
+        <details class="relative xl:hidden">
+
+            <summary class="list-none cursor-pointer p-2"
+                     aria-label="Ouvrir le menu">
+
+                <svg class="h-7 w-7"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5">
+                    <path d="M3 8h18M3 16h18"
+                          stroke-linecap="round"/>
+                </svg>
+
+            </summary>
+
+            <nav class="absolute right-0 top-14 flex w-[min(85vw,320px)] flex-col bg-[#344A3C] p-6 shadow-2xl"
+                 aria-label="Navigation mobile">
+
+                <a href="../index.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Accueil
+                </a>
+
+                <a href="../maison.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Nos maisons
+                </a>
+
+                <a href="../tarifs.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Tarifs
+                </a>
+
+                <a href="../alentours.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Aux alentours
+                </a>
+
+                <a href="../galerie.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Galerie
+                </a>
+
+                <!-- Visible uniquement quand le propriétaire est connecté -->
+                
+
+                <a href="../reservation.html"
+                   class="mt-5 bg-[#F3EDE2] px-4 py-3 text-center text-xs uppercase tracking-widest text-[#344A3C]">
+                    Préparer mon séjour
+                </a>
+
+            </nav>
+
+        </details>
+
+    </div>
+</header>
+<main class="lieu">
+
+    <!-- ---- En-tête : photo, titre, fiche pratique ---- -->
+    <section class="lieu-entete">
+        <p class="lieu-retour"><a href="../alentours.html">← Aux alentours</a></p>
+        <p class="eyebrow">Randonnée</p>
+        <h1>Boucles autour de Vaour et de Cordes</h1>
+        <p class="lieu-accroche">Une vingtaine de circuits balisés, de 1 h à la journée</p>
+        <ul class="fiche lieu-fiche">
+            <li>🚗 5 min · 3 km depuis la maison</li>
+            <li>⏱ De 1 h à la journée</li>
+            <li>👨‍👩‍👧 Petites boucles en famille</li>
+            <li>🚗 Vaour 5 min · Cordes 20 min</li>
+        </ul>
+    </section>
+
+    <figure class="photo-credit lieu-photo">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Aerial_image_of_Cordes-sur-Ciel_%28view_from_the_southwest%29.jpg/1280px-Aerial_image_of_Cordes-sur-Ciel_%28view_from_the_southwest%29.jpg" alt="Cordes-sur-Ciel et la campagne environnante vues du ciel">
+        <figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Aerial_image_of_Cordes-sur-Ciel_(view_from_the_southwest).jpg" target="_blank" rel="noopener">Carsten Steger</a>
+            · <span>CC BY-SA 4.0</span></figcaption>
+    </figure>
+
+    <div class="lieu-colonnes">
+
+        <!-- ---- Texte ---- -->
+        <div class="lieu-texte">
+            <p>Autour de Vaour et de Cordes-sur-Ciel, une vingtaine de circuits balisés permettent de choisir sa balade selon le temps et l&#39;envie : causses, bois, meulières et points de vue sur les gorges.</p>
+            <p>Les sentiers de la forêt de la Grésigne partent, eux, de Puycelsi, de Castelnau-de-Montmiral ou de Penne.</p>
+
+            <section>
+                <h2>À voir</h2>
+                <ul class="a-voir">
+                    <li>
+                        <h3>Les petites boucles de 1 à 2 h</h3>
+                        <span class="pour enfants">Idéal avec des enfants</span>
+                        <p>Idéales en fin d&#39;après-midi ou avec des enfants, au départ de Vaour.</p>
+                    </li>
+                    <li>
+                        <h3>Les anciennes meulières</h3>
+                        <span class="pour tous">Pour tous</span>
+                        <p>La région a longtemps extrait de la pierre à meules : on en croise encore les traces le long de certains sentiers.</p>
+                    </li>
+                    <li>
+                        <h3>Les boucles à la journée</h3>
+                        <span class="pour adultes">Plutôt pour les adultes</span>
+                        <p>Pour les bons marcheurs, en combinant plusieurs circuits ou en allant jusqu&#39;à Cordes.</p>
+                    </li>
+                </ul>
+            </section>
+
+            <div class="lieu-publics">
+                <section class="lieu-public enfants">
+                    <h2>👨‍👩‍👧 Avec des enfants</h2>
+                    <ul><li>Commencer par une boucle d&#39;une heure au départ de Vaour, à 5 minutes de la maison.</li><li>Le Sentier du Patrimoine de Puycelsi existe aussi en version courte pour les familles (voir la page Puycelsi).</li></ul>
+                </section>
+                <section class="lieu-public adultes">
+                    <h2>🍷 Pour les adultes</h2>
+                    <ul><li>Les circuits les plus longs mènent jusqu&#39;aux points de vue sur les gorges de l&#39;Aveyron.</li></ul>
+                </section>
+            </div>
+        </div>
+
+        <!-- ---- Carte et infos pratiques ---- -->
+        <aside class="lieu-cote">
+            <div id="carte" class="lieu-carte" role="img" aria-label="Carte : trajet de la maison à Boucles autour de Vaour et de Cordes" data-carte="{&quot;maison&quot;:[44.05,1.86],&quot;maisonNom&quot;:&quot;Maisons Rascol (emplacement approximatif)&quot;,&quot;lieu&quot;:[44.074,1.80248],&quot;lieuNom&quot;:&quot;Point de départ&quot;,&quot;trajet&quot;:[],&quot;trace&quot;:[[[44.02101,1.77922],[44.01972,1.77873],[44.01892,1.77842],[44.0187,1.77832],[44.01834,1.77815],[44.01802,1.77813],[44.0178,1.77792],[44.01778,1.77761]],[[44.02101,1.77922],[44.02117,1.77945],[44.02131,1.7799],[44.02157,1.78021],[44.02178,1.78076],[44.02192,1.78103],[44.02252,1.78169],[44.02279,1.78184],[44.02322,1.78177],[44.02376,1.78172],[44.02416,1.78208],[44.02426,1.78235],[44.02478,1.78259],[44.02505,1.78289],[44.02526,1.78321],[44.02535,1.78359],[44.02566,1.78415],[44.02562,1.78461],[44.02555,1.78501],[44.02542,1.78529],[44.02527,1.78554],[44.0251,1.78613],[44.02494,1.78681],[44.02468,1.78755],[44.0245,1.78819],[44.02439,1.78885],[44.02443,1.78955],[44.02424,1.79003],[44.02374,1.79029],[44.02303,1.79025],[44.02236,1.79025],[44.02143,1.79024],[44.02115,1.7903],[44.0209,1.79053],[44.02051,1.79082],[44.02007,1.79113]],[[44.02007,1.79113],[44.02082,1.79245],[44.02113,1.79295],[44.02131,1.79318],[44.0215,1.79331],[44.02176,1.79338],[44.02214,1.79345],[44.0224,1.79366],[44.02256,1.79404],[44.02297,1.79508],[44.0231,1.79552],[44.02317,1.79591],[44.02323,1.79652],[44.02326,1.79748],[44.02331,1.79833],[44.02335,1.79861],[44.02346,1.79928],[44.02357,1.79955],[44.02392,1.79969],[44.02415,1.79945],[44.02433,1.79907],[44.02457,1.79869],[44.02476,1.79841],[44.02514,1.79841],[44.02546,1.79824],[44.02557,1.79797],[44.02563,1.79761],[44.02578,1.79727],[44.02606,1.79711],[44.02649,1.79674],[44.02679,1.79644],[44.02724,1.79582],[44.02744,1.79567],[44.02784,1.79567],[44.02818,1.79578],[44.02846,1.79585],[44.02878,1.79627],[44.02914,1.79611],[44.02935,1.79586],[44.02963,1.79599],[44.02995,1.79591],[44.03019,1.79567],[44.03075,1.79513],[44.03092,1.79496],[44.03151,1.79481],[44.0319,1.79482],[44.03215,1.79488]],[[44.03215,1.79488],[44.03208,1.79451],[44.03196,1.7943],[44.03183,1.79399],[44.03185,1.79366],[44.03199,1.79325],[44.03198,1.79289],[44.03189,1.7926],[44.03175,1.79235],[44.03155,1.7922],[44.03113,1.7917],[44.03085,1.7914],[44.03064,1.7911],[44.03044,1.79086],[44.03036,1.79064],[44.0305,1.79032],[44.03061,1.78967],[44.03068,1.78922],[44.03087,1.78884],[44.03101,1.78838],[44.0313,1.78754],[44.03134,1.78711],[44.03147,1.78666],[44.03171,1.78612],[44.03191,1.78554],[44.03193,1.78505],[44.03193,1.78434],[44.03195,1.78395],[44.03195,1.7836],[44.03175,1.7834],[44.03165,1.78314],[44.03154,1.78273],[44.03149,1.78244],[44.0314,1.78176],[44.03124,1.78156],[44.03108,1.78171],[44.03097,1.78202],[44.03081,1.78222],[44.03066,1.782],[44.03005,1.7815],[44.02987,1.7811],[44.02961,1.7808],[44.02934,1.78066],[44.02913,1.78035],[44.02908,1.77992],[44.02909,1.77958],[44.02903,1.77905],[44.02912,1.77904]],[[44.03138,1.77993],[44.03094,1.77996],[44.02967,1.77982],[44.02949,1.77963],[44.02928,1.7794],[44.02912,1.77904]],[[44.03138,1.77993],[44.03127,1.7795],[44.032,1.77834],[44.03266,1.7774],[44.03284,1.77705],[44.03273,1.77676],[44.03238,1.77606],[44.03218,1.7758],[44.03191,1.77551],[44.03164,1.77523],[44.03144,1.77494]],[[44.03144,1.77494],[44.03117,1.77531],[44.03086,1.77563],[44.03061,1.77595],[44.03033,1.77615],[44.03014,1.77644],[44.03002,1.77673],[44.0298,1.77696],[44.02944,1.77703],[44.02926,1.77716],[44.0291,1.7773]],[[44.0291,1.7773],[44.0288,1.777],[44.02861,1.77681],[44.02911,1.77597],[44.02949,1.77557],[44.02953,1.77526],[44.02944,1.77478],[44.02933,1.77438],[44.02936,1.77406],[44.02965,1.77387],[44.03015,1.77368],[44.03045,1.77345],[44.03072,1.77308],[44.03105,1.77292],[44.03144,1.77276],[44.03156,1.77266]],[[44.03183,1.77122],[44.03179,1.77159],[44.03184,1.77188],[44.03172,1.77244],[44.03158,1.7726],[44.03156,1.77266]],[[44.03229,1.77137],[44.03202,1.77126],[44.03183,1.77122]],[[44.03229,1.77137],[44.03234,1.77086],[44.03237,1.77023],[44.03236,1.76991],[44.03278,1.76937],[44.03317,1.76896],[44.03346,1.76856],[44.03366,1.76833],[44.03384,1.7682],[44.03402,1.76791],[44.03421,1.76729],[44.03421,1.76683],[44.03423,1.76651],[44.03431,1.76589],[44.0344,1.76542],[44.03441,1.76506],[44.03432,1.76472],[44.03418,1.76448],[44.03396,1.7643],[44.03374,1.76419],[44.03337,1.76426],[44.03317,1.76439],[44.03299,1.76464],[44.03286,1.76466]],[[44.03286,1.76466],[44.03254,1.7647],[44.03225,1.76504],[44.03207,1.76554],[44.03179,1.76609],[44.03154,1.76629],[44.03118,1.76629],[44.03075,1.76681],[44.03028,1.76749],[44.0301,1.76766],[44.02969,1.76755],[44.02921,1.76748],[44.02817,1.76723],[44.02741,1.76703],[44.02704,1.767],[44.02635,1.76723],[44.02574,1.76748],[44.02556,1.7676],[44.02535,1.76792],[44.02518,1.76832],[44.02501,1.76857],[44.02475,1.76877],[44.0242,1.7691],[44.02389,1.76919],[44.02355,1.76934],[44.02332,1.76961],[44.0231,1.76991],[44.02246,1.77037],[44.02188,1.77076],[44.02164,1.77109],[44.02143,1.77173],[44.02098,1.77233],[44.01997,1.77365],[44.01912,1.77497],[44.01861,1.77571],[44.01832,1.776],[44.01825,1.77602]],[[44.01778,1.77761],[44.01794,1.77741],[44.01803,1.77705],[44.01825,1.77602]]],&quot;traceIndicative&quot;:false,&quot;reperes&quot;:[]}"></div>
+            <p class="lieu-carte-legende">
+                <span class="point maison"></span> Maisons Rascol
+                
+                
+                    <span class="point destination"></span>
+                    <span>Point de départ</span>
+                
+                <span><span class="ligne"></span>
+                    <span>trajet en voiture</span></span>
+                
+                <span>
+                    <span class="ligne-trace"></span>
+                    <span>exemple : boucle « Au cœur de la Grésigne » (tracé OpenStreetMap)</span>
+                </span>
+            </p>
+            <a class="button lieu-itineraire" href="https://www.google.com/maps/dir/?api=1&amp;origin=44.05,1.86&amp;destination=Vaour%2C+81140%2C+France" target="_blank" rel="noopener">
+                Itinéraire depuis la maison (Google Maps)
+            </a>
+
+            <section class="lieu-pratique">
+                <h2>Bon à savoir</h2>
+                <ul><li>Sur la carte, en bleu : un exemple de circuit balisé, la boucle « Au cœur de la Grésigne », entre Vaour et Penne (tracé OpenStreetMap).</li><li>Les tracés détaillés et le niveau de chaque circuit sont sur Visorando et auprès des offices de tourisme.</li><li>Emportez de l&#39;eau et de bonnes chaussures : les chemins de causse sont caillouteux.</li></ul>
+            </section>
+
+            <section class="lieu-pratique">
+                <h2>Pour préparer la sortie</h2>
+                <ul class="liens-utiles">
+                    <li>
+                        <a href="https://www.visorando.com/randonnee-vaour.html" target="_blank" rel="noopener">Randonnées autour de Vaour (Visorando)</a>
+                    </li>
+                    <li>
+                        <a href="https://www.la-toscane-occitane.com/" target="_blank" rel="noopener">Office de tourisme La Toscane Occitane</a>
+                    </li>
+                </ul>
+            </section>
+        </aside>
+    </div>
+
+    <section class="lieu-fin">
+        <a class="button" href="../reservation.html">Réserver votre séjour</a>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Maisons Rascol · Tarn · site de démonstration</p>
+</footer>
+
+<script src="../vendor/leaflet/leaflet-35b48eb991f383702f153452506e07b2.js"></script>
+<script src="../js/carte-98eee131998b1665643aab1ad49444af.js"></script>
+</body>
+</html>

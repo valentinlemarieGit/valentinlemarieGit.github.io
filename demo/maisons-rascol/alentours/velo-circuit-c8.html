@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Circuit C8 : Grésigne et gorges de l&#39;Aveyron - Aux alentours - Maisons Rascol</title>
+    <meta name="description" content="Une grande boucle à vélo de route par Penne, Bruniquel, Puycelsi et Cordes">
+    <link rel="stylesheet" href="../style-build-1be2e33cfb9b457d1677b6af782bcac2.css">
+    <link rel="stylesheet" href="../css/pages-6ba0b8fb7f42864b9753f24d248e201b.css">
+    <link rel="stylesheet" href="../vendor/leaflet/leaflet-c02c12fe5e21d2493070649584ca38b7.css">
+    <link rel="stylesheet" href="../css/lieu-47298b9629387109faaf989b50056eaf.css">
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="../demo.css">
+</head>
+<body class="page-interieure">
+<div class="demo-bandeau" role="note">
+    <strong>Démonstration</strong>
+    <span>Site de portfolio : réservations simulées dans votre navigateur, aucune donnée envoyée, aucun e-mail, aucun paiement.
+    Lieu et photos donnés à titre d'illustration.</span>
+</div>
+
+<header class="absolute inset-x-0 top-0 z-30 border-b border-white/25 text-white">
+
+    <div class="mx-auto flex h-24 max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
+
+
+        <!-- LOGO -->
+        <a href="../index.html"
+           class="flex items-center gap-3"
+           aria-label="Maisons Rascol, accueil">
+
+            <svg class="h-10 w-10"
+                 viewBox="0 0 42 42"
+                 fill="none"
+                 aria-hidden="true">
+                <path d="M21 36V12M21 22c-6-1-10-5-11-11 6 0 10 3 11 8M21 27c6-1 10-5 11-11-6 0-10 3-11 8"
+                      stroke="#F3EDE2"
+                      stroke-width="1.35"
+                      stroke-linecap="round"/>
+                <circle cx="21" cy="21" r="19"
+                        stroke="#F3EDE2"
+                        stroke-width=".8"/>
+            </svg>
+
+            <span>
+                <span class="block font-serif text-[22px] leading-none tracking-wide">
+                    Maisons Rascol
+                </span>
+                <span class="mt-1 block text-[8px] uppercase tracking-[.28em] text-white/75">
+                    Maisons d'hôtes · Tarn
+                </span>
+            </span>
+        </a>
+
+        <!-- NAVIGATION DESKTOP : liens vers les vraies pages du site -->
+        <nav class="hidden items-center gap-7 xl:flex"
+             aria-label="Navigation principale">
+
+            <a href="../index.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Accueil
+            </a>
+
+            <a href="../maison.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Nos maisons
+            </a>
+
+            <a href="../tarifs.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Tarifs
+            </a>
+
+            <a href="../alentours.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Aux alentours
+            </a>
+
+            <a href="../galerie.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Galerie
+            </a>
+
+            <!-- Visible uniquement quand le propriétaire est connecté -->
+            
+
+        </nav>
+
+        <!-- BOUTON RÉSERVATION DESKTOP -->
+        <a href="../reservation.html"
+           class="hidden border border-white/70 px-5 py-3 text-[11px] uppercase tracking-[.18em] transition hover:bg-white hover:text-[#344A3C] sm:block">
+            Préparer mon séjour
+        </a>
+
+        <!-- MENU MOBILE -->
+        <details class="relative xl:hidden">
+
+            <summary class="list-none cursor-pointer p-2"
+                     aria-label="Ouvrir le menu">
+
+                <svg class="h-7 w-7"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5">
+                    <path d="M3 8h18M3 16h18"
+                          stroke-linecap="round"/>
+                </svg>
+
+            </summary>
+
+            <nav class="absolute right-0 top-14 flex w-[min(85vw,320px)] flex-col bg-[#344A3C] p-6 shadow-2xl"
+                 aria-label="Navigation mobile">
+
+                <a href="../index.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Accueil
+                </a>
+
+                <a href="../maison.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Nos maisons
+                </a>
+
+                <a href="../tarifs.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Tarifs
+                </a>
+
+                <a href="../alentours.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Aux alentours
+                </a>
+
+                <a href="../galerie.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Galerie
+                </a>
+
+                <!-- Visible uniquement quand le propriétaire est connecté -->
+                
+
+                <a href="../reservation.html"
+                   class="mt-5 bg-[#F3EDE2] px-4 py-3 text-center text-xs uppercase tracking-widest text-[#344A3C]">
+                    Préparer mon séjour
+                </a>
+
+            </nav>
+
+        </details>
+
+    </div>
+</header>
+<main class="lieu">
+
+    <!-- ---- En-tête : photo, titre, fiche pratique ---- -->
+    <section class="lieu-entete">
+        <p class="lieu-retour"><a href="../alentours.html">← Aux alentours</a></p>
+        <p class="eyebrow">À vélo</p>
+        <h1>Circuit C8 : Grésigne et gorges de l&#39;Aveyron</h1>
+        <p class="lieu-accroche">Une grande boucle à vélo de route par Penne, Bruniquel, Puycelsi et Cordes</p>
+        <ul class="fiche lieu-fiche">
+            <li>🚗 15 min · 12 km depuis la maison</li>
+            <li>🚴 ≈ 105 km</li>
+            <li>💪 Niveau soutenu</li>
+            <li>📍 Rejoindre le circuit à Penne</li>
+        </ul>
+    </section>
+
+    <figure class="photo-credit lieu-photo">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Gorges_de_l%27Aveyron_vers_Penne_%28Tarn%29_-_02.jpg/1280px-Gorges_de_l%27Aveyron_vers_Penne_%28Tarn%29_-_02.jpg" alt="La vallée de l&#39;Aveyron près de Penne">
+        <figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Gorges_de_l%27Aveyron_vers_Penne_(Tarn)_-_02.jpg" target="_blank" rel="noopener">Thérèse Gaigé</a>
+            · <span>CC BY-SA 4.0</span></figcaption>
+    </figure>
+
+    <div class="lieu-colonnes">
+
+        <!-- ---- Texte ---- -->
+        <div class="lieu-texte">
+            <p>Le circuit C8 fait le tour de la forêt de la Grésigne et des gorges de l&#39;Aveyron sur environ 105 km de routes tranquilles, en passant par Penne, Bruniquel, Puycelsi et Cordes-sur-Ciel.</p>
+            <p>Une belle journée de vélo pour cyclistes entraînés. Sur le même secteur, des boucles plus courtes (à partir d&#39;une trentaine de kilomètres) permettent de goûter au paysage sans y passer la journée.</p>
+
+            <section>
+                <h2>À voir</h2>
+                <ul class="a-voir">
+                    <li>
+                        <h3>Les gorges de l&#39;Aveyron</h3>
+                        <span class="pour tous">Pour tous</span>
+                        <p>La route au pied des falaises entre Penne et Bruniquel, l&#39;une des plus belles portions du circuit.</p>
+                    </li>
+                    <li>
+                        <h3>Les villages perchés</h3>
+                        <span class="pour adultes">Plutôt pour les adultes</span>
+                        <p>Penne, Bruniquel, Puycelsi et Cordes : autant de pauses (et de montées) au fil de la journée.</p>
+                    </li>
+                </ul>
+            </section>
+
+            <div class="lieu-publics">
+                <section class="lieu-public enfants">
+                    <h2>👨‍👩‍👧 Avec des enfants</h2>
+                    <ul><li>Le grand circuit est réservé aux cyclistes entraînés ; avec des enfants, préférez une portion courte et plate le long de l&#39;Aveyron.</li></ul>
+                </section>
+                <section class="lieu-public adultes">
+                    <h2>🍷 Pour les adultes</h2>
+                    <ul><li>La boucle complète en une journée, avec une pause déjeuner à mi-parcours.</li><li>Une version courte d&#39;une trentaine de kilomètres pour une demi-journée.</li></ul>
+                </section>
+            </div>
+        </div>
+
+        <!-- ---- Carte et infos pratiques ---- -->
+        <aside class="lieu-cote">
+            <div id="carte" class="lieu-carte" role="img" aria-label="Carte : trajet de la maison à Circuit C8 : Grésigne et gorges de l&#39;Aveyron" data-carte="{&quot;maison&quot;:[44.05,1.86],&quot;maisonNom&quot;:&quot;Maisons Rascol (emplacement approximatif)&quot;,&quot;lieu&quot;:[44.0767,1.73031],&quot;lieuNom&quot;:&quot;Point de départ&quot;,&quot;trajet&quot;:[],&quot;trace&quot;:[[[44.0767,1.73031],[44.05517,1.66464],[43.9933,1.71021],[44.0626,1.95799],[44.0767,1.73031]]],&quot;traceIndicative&quot;:true,&quot;reperes&quot;:[{&quot;nom&quot;:&quot;Penne&quot;,&quot;position&quot;:[44.0767,1.73031]},{&quot;nom&quot;:&quot;Bruniquel&quot;,&quot;position&quot;:[44.05517,1.66464]},{&quot;nom&quot;:&quot;Puycelsi&quot;,&quot;position&quot;:[43.9933,1.71021]},{&quot;nom&quot;:&quot;Cordes-sur-Ciel&quot;,&quot;position&quot;:[44.0626,1.95799]}]}"></div>
+            <p class="lieu-carte-legende">
+                <span class="point maison"></span> Maisons Rascol
+                
+                    <span class="point destination"></span> <span>Lieux de la page (survolez un point)</span>
+                
+                
+                <span><span class="ligne"></span>
+                    <span>trajet en voiture</span></span>
+                
+                <span>
+                    <span class="ligne-trace indicative"></span>
+                    <span>villages du circuit (ligne indicative, pas les routes exactes)</span>
+                </span>
+            </p>
+            <a class="button lieu-itineraire" href="https://www.google.com/maps/dir/?api=1&amp;origin=44.05,1.86&amp;destination=Penne%2C+81140%2C+France" target="_blank" rel="noopener">
+                Itinéraire depuis la maison (Google Maps)
+            </a>
+
+            <section class="lieu-pratique">
+                <h2>Bon à savoir</h2>
+                <ul><li>La carte relie les villages du circuit dans l&#39;ordre : pour les routes exactes, chargez le tracé Outdooractive (lien ci-dessous).</li><li>Prévoyez de l&#39;eau et de quoi manger : les commerces sont rares entre les villages.</li><li>Le relief est vallonné ; un vélo bien démultiplié aide dans les montées vers les villages perchés.</li><li>Le tracé exact (à charger dans un GPS ou un téléphone) est disponible sur le lien ci-dessous.</li></ul>
+            </section>
+
+            <section class="lieu-pratique">
+                <h2>Pour préparer la sortie</h2>
+                <ul class="liens-utiles">
+                    <li>
+                        <a href="https://www.outdooractive.com/fr/route/velo-de-route/tarn/circuit-velo-c8-autour-de-la-gresigne-et-des-gorges-de-l-aveyron/56335929/" target="_blank" rel="noopener">Tracé du circuit C8 (Outdooractive)</a>
+                    </li>
+                </ul>
+            </section>
+        </aside>
+    </div>
+
+    <section class="lieu-fin">
+        <a class="button" href="../reservation.html">Réserver votre séjour</a>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Maisons Rascol · Tarn · site de démonstration</p>
+</footer>
+
+<script src="../vendor/leaflet/leaflet-35b48eb991f383702f153452506e07b2.js"></script>
+<script src="../js/carte-98eee131998b1665643aab1ad49444af.js"></script>
+</body>
+</html>

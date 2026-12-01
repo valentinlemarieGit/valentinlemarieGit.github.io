@@ -1,0 +1,517 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Réservation - Maisons Rascol</title>
+
+    <link rel="stylesheet" href="style-build-1be2e33cfb9b457d1677b6af782bcac2.css">
+    <link rel="stylesheet" href="css/reservation-cc4021b5874d462ac460b2b73be2ab56.css">
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="demo.css">
+</head>
+
+<body class="reservation-body">
+<div class="demo-bandeau" role="note">
+    <strong>Démonstration</strong>
+    <span>Site de portfolio : réservations simulées dans votre navigateur, aucune donnée envoyée, aucun e-mail, aucun paiement.
+    Lieu et photos donnés à titre d'illustration.</span>
+</div>
+
+<header class="absolute inset-x-0 top-0 z-30 border-b border-white/25 text-white">
+
+    <div class="mx-auto flex h-24 max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
+
+
+        <!-- LOGO -->
+        <a href="index.html"
+           class="flex items-center gap-3"
+           aria-label="Maisons Rascol, accueil">
+
+            <svg class="h-10 w-10"
+                 viewBox="0 0 42 42"
+                 fill="none"
+                 aria-hidden="true">
+                <path d="M21 36V12M21 22c-6-1-10-5-11-11 6 0 10 3 11 8M21 27c6-1 10-5 11-11-6 0-10 3-11 8"
+                      stroke="#F3EDE2"
+                      stroke-width="1.35"
+                      stroke-linecap="round"/>
+                <circle cx="21" cy="21" r="19"
+                        stroke="#F3EDE2"
+                        stroke-width=".8"/>
+            </svg>
+
+            <span>
+                <span class="block font-serif text-[22px] leading-none tracking-wide">
+                    Maisons Rascol
+                </span>
+                <span class="mt-1 block text-[8px] uppercase tracking-[.28em] text-white/75">
+                    Maisons d'hôtes · Tarn
+                </span>
+            </span>
+        </a>
+
+        <!-- NAVIGATION DESKTOP : liens vers les vraies pages du site -->
+        <nav class="hidden items-center gap-7 xl:flex"
+             aria-label="Navigation principale">
+
+            <a href="index.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Accueil
+            </a>
+
+            <a href="maison.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Nos maisons
+            </a>
+
+            <a href="tarifs.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Tarifs
+            </a>
+
+            <a href="alentours.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Aux alentours
+            </a>
+
+            <a href="galerie.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Galerie
+            </a>
+
+            <!-- Visible uniquement quand le propriétaire est connecté -->
+            
+
+        </nav>
+
+        <!-- BOUTON RÉSERVATION DESKTOP -->
+        <a href="reservation.html"
+           class="hidden border border-white/70 px-5 py-3 text-[11px] uppercase tracking-[.18em] transition hover:bg-white hover:text-[#344A3C] sm:block">
+            Préparer mon séjour
+        </a>
+
+        <!-- MENU MOBILE -->
+        <details class="relative xl:hidden">
+
+            <summary class="list-none cursor-pointer p-2"
+                     aria-label="Ouvrir le menu">
+
+                <svg class="h-7 w-7"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5">
+                    <path d="M3 8h18M3 16h18"
+                          stroke-linecap="round"/>
+                </svg>
+
+            </summary>
+
+            <nav class="absolute right-0 top-14 flex w-[min(85vw,320px)] flex-col bg-[#344A3C] p-6 shadow-2xl"
+                 aria-label="Navigation mobile">
+
+                <a href="index.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Accueil
+                </a>
+
+                <a href="maison.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Nos maisons
+                </a>
+
+                <a href="tarifs.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Tarifs
+                </a>
+
+                <a href="alentours.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Aux alentours
+                </a>
+
+                <a href="galerie.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Galerie
+                </a>
+
+                <!-- Visible uniquement quand le propriétaire est connecté -->
+                
+
+                <a href="reservation.html"
+                   class="mt-5 bg-[#F3EDE2] px-4 py-3 text-center text-xs uppercase tracking-widest text-[#344A3C]">
+                    Préparer mon séjour
+                </a>
+
+            </nav>
+
+        </details>
+
+    </div>
+</header>
+
+<main class="reservation-page">
+
+    <section class="page-heading">
+        <p class="eyebrow">Organiser votre séjour</p>
+        <h1>Réserver votre séjour</h1>
+        <p>Choisissez votre maison et préparez votre séjour aux Maisons Rascol.</p>
+    </section>
+
+    <section class="reservation-container">
+
+        <!-- ETAPE 1 : LOGEMENT -->
+        <div class="reservation-section">
+
+            <div class="reservation-step">
+                <span class="step-number">1</span>
+                <div>
+                    <h2>Choisissez votre logement</h2>
+                    <p>Sélectionnez la maison dans laquelle vous souhaitez séjourner.</p>
+                </div>
+            </div>
+
+            <div class="house-selection">
+
+                <label class="house-card">
+                    <input type="radio" name="logement" value="maison1" required checked>
+
+                    <div class="house-card-content">
+                        <div class="house-image house-image-1"></div>
+
+                        <div class="house-details">
+                            <h3 data-logement-nom="maison1">Maison principale</h3>
+                            <p>Jusqu'à 6 adultes : 3 lits doubles (2 personnes par lit). Logement à l'étage, une cour et un jardin non clôturé.</p>
+                            <p class="house-rule">Animaux interdits à l'intérieur. Pas de chien (jardin non clôturé).</p>
+                            <span class="house-price" data-logement-prix="maison1">Tarif à définir</span>
+                        </div>
+                    </div>
+                </label>
+
+                <label class="house-card">
+                    <input type="radio" name="logement" value="maison2">
+
+                    <div class="house-card-content">
+                        <div class="house-image house-image-2"></div>
+
+                        <div class="house-details">
+                            <h3 data-logement-nom="maison2">Maison de chasse</h3>
+                            <p>Un couple et 2 enfants maximum. Grande salle avec cheminée, coin cuisine, cour fermée.</p>
+                            <p class="house-rule">Animaux interdits à l'intérieur. Possibilité pour un chien dans la cour fermée.</p>
+                            <span class="house-price" data-logement-prix="maison2">Tarif à définir</span>
+                        </div>
+                    </div>
+                </label>
+
+            </div>
+
+            <!-- Choix de la formule : affiché seulement pour un logement avec salle de réunion
+                 (maison principale). Rempli et affiché par le JavaScript. -->
+            <div id="formule-choix" class="formule-choice" hidden>
+
+                <p class="formule-title">Que souhaitez-vous réserver ?</p>
+
+                <div class="formule-options">
+                    <label class="formule-option">
+                        <input type="radio" name="formule" value="MAISON" checked>
+                        <span>
+                            <strong>La maison</strong>
+                            <small data-formule-prix="MAISON">À la nuit</small>
+                        </span>
+                    </label>
+
+                    <label class="formule-option">
+                        <input type="radio" name="formule" value="SALLE">
+                        <span>
+                            <strong data-formule-salle-nom>La salle de réunion</strong>
+                            <small data-formule-prix="SALLE">À la journée</small>
+                        </span>
+                    </label>
+
+                    <label class="formule-option">
+                        <input type="radio" name="formule" value="MAISON_ET_SALLE">
+                        <span>
+                            <strong>La maison + la salle</strong>
+                            <small data-formule-prix="MAISON_ET_SALLE">À la nuit</small>
+                        </span>
+                    </label>
+                </div>
+
+                <p class="form-note">
+                    La maison et la salle partagent la même cour : elles ne sont jamais
+                    louées à des personnes différentes en même temps.
+                </p>
+            </div>
+        </div>
+
+        <!-- ETAPE 2 : DATES -->
+        
+<!-- STEP 2 DATES -->
+<div class="reservation-section">
+    <div class="reservation-step">
+        <span class="step-number">2</span>
+        <div>
+            <h2>Dates de votre séjour</h2>
+            <p>Choisissez vos dates d'arrivée et de départ.</p>
+        </div>
+    </div>
+
+    <div class="calendar-container">
+
+        <!-- Navigation du calendrier -->
+        <div class="calendar-header">
+            <button type="button" id="previous-month"
+                    class="calendar-nav" aria-label="Mois précédent">
+                &#10094;
+            </button>
+
+            <h3 id="calendar-month">Novembre 2026</h3>
+
+            <button type="button" id="next-month"
+                    class="calendar-nav" aria-label="Mois suivant">
+                &#10095;
+            </button>
+        </div>
+
+        <!-- Message de chargement ou d'erreur des disponibilités -->
+        <p id="calendar-status" class="calendar-status" role="status" hidden></p>
+
+        <!-- Jours de la semaine -->
+        <div class="calendar-weekdays">
+            <span>Lun</span>
+            <span>Mar</span>
+            <span>Mer</span>
+            <span>Jeu</span>
+            <span>Ven</span>
+            <span>Sam</span>
+            <span>Dim</span>
+        </div>
+
+        <!-- Cases des jours générées en JavaScript -->
+        <div id="calendar-days" class="calendar-days">
+        </div>
+
+        <!-- Légende -->
+        <div class="calendar-legend">
+            <div>
+                <span class="legend-color available"></span>
+                Disponible
+            </div>
+
+            <div>
+                <span class="legend-color reserved"></span>
+                Réservé
+            </div>
+
+            <div>
+                <span class="legend-color selected"></span>
+                Sélectionné
+            </div>
+
+            <div>
+                <span class="legend-color unavailable"></span>
+                Indisponible
+            </div>
+        </div>
+
+        <!-- Dates sélectionnées -->
+        <div class="calendar-selection">
+            <div>
+                <span data-libelle="debut">Arrivée</span>
+                <strong id="calendar-arrival">À sélectionner</strong>
+            </div>
+
+            <div>
+                <span data-libelle="fin">Départ</span>
+                <strong id="calendar-departure">À sélectionner</strong>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Champs conservés pour le JavaScript et le backend -->
+    <input type="hidden" id="arrivee" name="dateArrivee">
+    <input type="hidden" id="depart" name="dateDepart">
+
+    <p id="duration-info" class="form-message">
+        Durée maximale : 14 nuits hors saison estivale.
+        Du 1er juin au 31 août : 7 nuits maximum.
+    </p>
+
+    <!-- Séjour : adultes et enfants (le total est calculé par le JavaScript) -->
+    <div class="voyageurs-sejour" id="groupe-sejour">
+        <div class="form-group">
+            <label for="adultes">Adultes</label>
+            <input type="number" id="adultes" name="nombreAdultes" min="1" value="2" required>
+        </div>
+        <div class="form-group">
+            <label for="enfants">Enfants <small>(moins de 18 ans)</small></label>
+            <input type="number" id="enfants" name="nombreEnfants" min="0" value="0">
+        </div>
+    </div>
+
+    <!-- Total des personnes : saisi directement pour la salle seule (participants),
+         calculé (adultes + enfants) et masqué pour un séjour -->
+    <div class="form-group" id="groupe-participants" hidden>
+        <label for="personnes" data-libelle="personnes">Nombre de participants</label>
+        <input type="number" id="personnes"
+               name="nombreVoyageurs" min="1" value="2" required>
+    </div>
+
+    <!-- Rempli par le JavaScript selon la maison choisie -->
+    <small id="capacite-info" class="form-note"></small>
+
+    <p id="date-message" class="form-message"></p>
+
+</div>
+        
+        <!-- ETAPE 3 : COORDONNEES -->
+        <div class="reservation-section">
+
+            <div class="reservation-step">
+                <span class="step-number">3</span>
+                <div>
+                    <h2>Vos coordonnées</h2>
+                    <p>Ces informations permettront de préparer votre réservation.</p>
+                </div>
+            </div>
+
+            <div class="reservation-fields">
+
+                <div class="form-group">
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom" name="nom" placeholder="Votre nom" maxlength="100" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="prenom">Prénom</label>
+                    <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" maxlength="100" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Adresse e-mail</label>
+                    <input type="email" id="email" name="email" placeholder="votre@email.fr" maxlength="150" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telephone">Téléphone</label>
+                    <input type="tel" id="telephone" name="telephone" placeholder="Votre numéro" maxlength="30">
+                </div>
+
+                <!-- Piège à robots : invisible pour les visiteurs, un robot le remplit et sa demande est refusée -->
+                <div class="champ-piege" aria-hidden="true">
+                    <label for="siteWeb">Ne pas remplir ce champ</label>
+                    <input type="text" id="siteWeb" name="siteWeb" tabindex="-1" autocomplete="off">
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message complémentaire</label>
+                <textarea id="message" name="message" rows="4" maxlength="1000" placeholder="Une demande particulière ? Précisez-la ici (si vous venez avec un chien, indiquez-le)."></textarea>
+            </div>
+
+        </div>
+
+        <!-- ETAPE 4 : RECAPITULATIF -->
+        <div class="reservation-section summary-section">
+
+            <div class="reservation-step">
+                <span class="step-number">4</span>
+                <div>
+                    <h2>Récapitulatif de votre séjour</h2>
+                    <p>Vérifiez les informations avant de poursuivre.</p>
+                </div>
+            </div>
+
+            <div class="reservation-summary">
+
+                <div class="summary-line">
+                    <span>Logement</span>
+                    <strong id="summary-house">Non sélectionné</strong>
+                </div>
+
+                <div class="summary-line">
+                    <span data-libelle="debut">Arrivée</span>
+                    <strong id="summary-arrival">-</strong>
+                </div>
+
+                <div class="summary-line">
+                    <span data-libelle="fin">Départ</span>
+                    <strong id="summary-departure">-</strong>
+                </div>
+
+                <!-- Horaires du séjour (masqués pour la salle seule, réservée à la journée) -->
+                <div class="summary-line" data-horaire-sejour>
+                    <span>Heure d'arrivée</span>
+                    <strong>
+                        À partir de 16 h
+                        <small class="summary-detail">Plus tôt si le ménage est terminé : nous vous prévenons.</small>
+                    </strong>
+                </div>
+
+                <div class="summary-line" data-horaire-sejour>
+                    <span>Heure de départ</span>
+                    <strong>
+                        Avant 10 h
+                        <small class="summary-detail">Suivi du contrôle de l'état des lieux.</small>
+                    </strong>
+                </div>
+
+                <div class="summary-line">
+                    <span data-libelle="voyageurs">Voyageurs</span>
+                    <strong id="summary-guests">2</strong>
+                </div>
+
+                <div class="summary-line">
+                    <span data-libelle="duree">Durée du séjour</span>
+                    <strong id="summary-nights">-</strong>
+                </div>
+
+                <div class="summary-line summary-total">
+                    <span>Prix total estimé</span>
+                    <strong id="summary-price">À définir</strong>
+                </div>
+
+            </div>
+
+            <div class="payment-information">
+                <span class="payment-icon">€</span>
+                <div>
+                    <strong>Confirmation après paiement</strong>
+                    <p>
+                        Votre réservation sera confirmée uniquement après
+                        réception et validation du paiement.
+                    </p>
+                </div>
+            </div>
+
+            <button type="button" id="reservation-button" class="button">
+			    Vérification du formulaire
+			</button>
+
+            <p class="form-note">
+                Version de démonstration : aucun paiement réel ne sera effectué.
+            </p>
+
+            <p id="reservation-message" class="form-message"></p>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Maisons Rascol · Tarn · site de démonstration</p>
+</footer>
+
+<script src="demo-api.js"></script>
+<script src="js/reservation-037721a76dd256d1a70e02b7afbbb0fb.js"></script>
+
+</body>
+</html>

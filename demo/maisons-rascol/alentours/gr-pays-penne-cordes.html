@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GR de Pays Penne – Cordes-sur-Ciel - Aux alentours - Maisons Rascol</title>
+    <meta name="description" content="Le sentier balisé qui passe près des maisons : à faire en entier ou par tronçons">
+    <link rel="stylesheet" href="../style-build-1be2e33cfb9b457d1677b6af782bcac2.css">
+    <link rel="stylesheet" href="../css/pages-6ba0b8fb7f42864b9753f24d248e201b.css">
+    <link rel="stylesheet" href="../vendor/leaflet/leaflet-c02c12fe5e21d2493070649584ca38b7.css">
+    <link rel="stylesheet" href="../css/lieu-47298b9629387109faaf989b50056eaf.css">
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="../demo.css">
+</head>
+<body class="page-interieure">
+<div class="demo-bandeau" role="note">
+    <strong>Démonstration</strong>
+    <span>Site de portfolio : réservations simulées dans votre navigateur, aucune donnée envoyée, aucun e-mail, aucun paiement.
+    Lieu et photos donnés à titre d'illustration.</span>
+</div>
+
+<header class="absolute inset-x-0 top-0 z-30 border-b border-white/25 text-white">
+
+    <div class="mx-auto flex h-24 max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
+
+
+        <!-- LOGO -->
+        <a href="../index.html"
+           class="flex items-center gap-3"
+           aria-label="Maisons Rascol, accueil">
+
+            <svg class="h-10 w-10"
+                 viewBox="0 0 42 42"
+                 fill="none"
+                 aria-hidden="true">
+                <path d="M21 36V12M21 22c-6-1-10-5-11-11 6 0 10 3 11 8M21 27c6-1 10-5 11-11-6 0-10 3-11 8"
+                      stroke="#F3EDE2"
+                      stroke-width="1.35"
+                      stroke-linecap="round"/>
+                <circle cx="21" cy="21" r="19"
+                        stroke="#F3EDE2"
+                        stroke-width=".8"/>
+            </svg>
+
+            <span>
+                <span class="block font-serif text-[22px] leading-none tracking-wide">
+                    Maisons Rascol
+                </span>
+                <span class="mt-1 block text-[8px] uppercase tracking-[.28em] text-white/75">
+                    Maisons d'hôtes · Tarn
+                </span>
+            </span>
+        </a>
+
+        <!-- NAVIGATION DESKTOP : liens vers les vraies pages du site -->
+        <nav class="hidden items-center gap-7 xl:flex"
+             aria-label="Navigation principale">
+
+            <a href="../index.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Accueil
+            </a>
+
+            <a href="../maison.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Nos maisons
+            </a>
+
+            <a href="../tarifs.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Tarifs
+            </a>
+
+            <a href="../alentours.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Aux alentours
+            </a>
+
+            <a href="../galerie.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Galerie
+            </a>
+
+            <!-- Visible uniquement quand le propriétaire est connecté -->
+            
+
+        </nav>
+
+        <!-- BOUTON RÉSERVATION DESKTOP -->
+        <a href="../reservation.html"
+           class="hidden border border-white/70 px-5 py-3 text-[11px] uppercase tracking-[.18em] transition hover:bg-white hover:text-[#344A3C] sm:block">
+            Préparer mon séjour
+        </a>
+
+        <!-- MENU MOBILE -->
+        <details class="relative xl:hidden">
+
+            <summary class="list-none cursor-pointer p-2"
+                     aria-label="Ouvrir le menu">
+
+                <svg class="h-7 w-7"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5">
+                    <path d="M3 8h18M3 16h18"
+                          stroke-linecap="round"/>
+                </svg>
+
+            </summary>
+
+            <nav class="absolute right-0 top-14 flex w-[min(85vw,320px)] flex-col bg-[#344A3C] p-6 shadow-2xl"
+                 aria-label="Navigation mobile">
+
+                <a href="../index.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Accueil
+                </a>
+
+                <a href="../maison.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Nos maisons
+                </a>
+
+                <a href="../tarifs.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Tarifs
+                </a>
+
+                <a href="../alentours.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Aux alentours
+                </a>
+
+                <a href="../galerie.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Galerie
+                </a>
+
+                <!-- Visible uniquement quand le propriétaire est connecté -->
+                
+
+                <a href="../reservation.html"
+                   class="mt-5 bg-[#F3EDE2] px-4 py-3 text-center text-xs uppercase tracking-widest text-[#344A3C]">
+                    Préparer mon séjour
+                </a>
+
+            </nav>
+
+        </details>
+
+    </div>
+</header>
+<main class="lieu">
+
+    <!-- ---- En-tête : photo, titre, fiche pratique ---- -->
+    <section class="lieu-entete">
+        <p class="lieu-retour"><a href="../alentours.html">← Aux alentours</a></p>
+        <p class="eyebrow">Randonnée</p>
+        <h1>GR de Pays Penne – Cordes-sur-Ciel</h1>
+        <p class="lieu-accroche">Le sentier balisé qui passe près des maisons : à faire en entier ou par tronçons</p>
+        <ul class="fiche lieu-fiche">
+            
+            <li>📍 Passe près des maisons</li>
+            <li>🥾 ≈ 32 km</li>
+            <li>⏱ 1 journée ou par tronçons</li>
+            <li>🟨🟥 Balisage jaune et rouge</li>
+        </ul>
+    </section>
+
+    <figure class="photo-credit lieu-photo">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gorges_de_l%27Aveyron_vers_Penne_%28Tarn%29_-_01.jpg/1280px-Gorges_de_l%27Aveyron_vers_Penne_%28Tarn%29_-_01.jpg" alt="Les gorges de l&#39;Aveyron vers Penne">
+        <figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Gorges_de_l%27Aveyron_vers_Penne_(Tarn)_-_01.jpg" target="_blank" rel="noopener">Thérèse Gaigé</a>
+            · <span>CC BY-SA 4.0</span></figcaption>
+    </figure>
+
+    <div class="lieu-colonnes">
+
+        <!-- ---- Texte ---- -->
+        <div class="lieu-texte">
+            <p>Ce GR de Pays relie la forteresse de Penne à la cité de Cordes-sur-Ciel en traversant Vaour, notre village et Marnaves : environ 32 km de causses, de bois et de points de vue.</p>
+            <p>Comme il passe au village, on peut partir à pied directement depuis la maison, vers l&#39;ouest (Vaour, Penne) ou vers l&#39;est (Marnaves, Cordes).</p>
+
+            <section>
+                <h2>À voir</h2>
+                <ul class="a-voir">
+                    <li>
+                        <h3>Le village → Vaour</h3>
+                        <span class="pour enfants">Idéal avec des enfants</span>
+                        <p>Le tronçon le plus court depuis la maison, jusqu&#39;au village de la commanderie templière. Une bonne mise en jambes.</p>
+                    </li>
+                    <li>
+                        <h3>Vaour → Penne</h3>
+                        <span class="pour tous">Pour tous</span>
+                        <p>Vers les gorges de l&#39;Aveyron et l&#39;arrivée spectaculaire sous le château de Penne.</p>
+                    </li>
+                    <li>
+                        <h3>Le village → Marnaves → Cordes-sur-Ciel</h3>
+                        <span class="pour adultes">Plutôt pour les adultes</span>
+                        <p>Vers l&#39;est, à travers bois et vallons, jusqu&#39;à la montée finale vers la cité perchée.</p>
+                    </li>
+                </ul>
+            </section>
+
+            <div class="lieu-publics">
+                <section class="lieu-public enfants">
+                    <h2>👨‍👩‍👧 Avec des enfants</h2>
+                    <ul><li>Choisir un tronçon court (village – Vaour) et prévoir le retour en voiture.</li><li>Emporter de quoi pique-niquer : il y a peu de commerces sur le parcours.</li></ul>
+                </section>
+                <section class="lieu-public adultes">
+                    <h2>🍷 Pour les adultes</h2>
+                    <ul><li>Le parcours complet en une longue journée (environ 12 h de marche) pour les bons marcheurs.</li><li>Ou en deux jours, avec une nuit à la maison au milieu du parcours.</li></ul>
+                </section>
+            </div>
+        </div>
+
+        <!-- ---- Carte et infos pratiques ---- -->
+        <aside class="lieu-cote">
+            <div id="carte" class="lieu-carte" role="img" aria-label="Carte : trajet de la maison à GR de Pays Penne – Cordes-sur-Ciel" data-carte="{&quot;maison&quot;:[44.05,1.86],&quot;maisonNom&quot;:&quot;Maisons Rascol (emplacement approximatif)&quot;,&quot;lieu&quot;:[44.05,1.86],&quot;lieuNom&quot;:&quot;Point de départ&quot;,&quot;trajet&quot;:[],&quot;trace&quot;:[[[44.0767,1.73031],[44.074,1.80248],[44.0975,1.88803],[44.0626,1.95799]]],&quot;traceIndicative&quot;:true,&quot;reperes&quot;:[{&quot;nom&quot;:&quot;Penne&quot;,&quot;position&quot;:[44.0767,1.73031]},{&quot;nom&quot;:&quot;Vaour&quot;,&quot;position&quot;:[44.074,1.80248]},{&quot;nom&quot;:&quot;Marnaves&quot;,&quot;position&quot;:[44.0975,1.88803]},{&quot;nom&quot;:&quot;Cordes-sur-Ciel&quot;,&quot;position&quot;:[44.0626,1.95799]}]}"></div>
+            <p class="lieu-carte-legende">
+                <span class="point maison"></span> Maisons Rascol
+                
+                    <span class="point destination"></span> <span>Lieux de la page (survolez un point)</span>
+                
+                
+                
+                
+                <span>
+                    <span class="ligne-trace indicative"></span>
+                    <span>villages traversés, dans l&#39;ordre (ligne indicative, pas le chemin exact)</span>
+                </span>
+            </p>
+            
+
+            <section class="lieu-pratique">
+                <h2>Bon à savoir</h2>
+                <ul><li>La carte relie les villages traversés dans l&#39;ordre : le chemin exact n&#39;est pas tracé, suivez le balisage jaune et rouge sur le terrain.</li><li>Organisez le retour : laissez une voiture à l&#39;arrivée ou faites-vous récupérer.</li><li>Emportez de l&#39;eau en quantité, le relief est vallonné et l&#39;ombre rare sur les causses.</li><li>Vérifiez le balisage auprès de l&#39;office de tourisme : des déviations temporaires sont possibles après des intempéries.</li><li>Le tracé détaillé est disponible sur le lien ci-dessous ; une carte IGN au 1:25 000 reste conseillée.</li></ul>
+            </section>
+
+            <section class="lieu-pratique">
+                <h2>Pour préparer la sortie</h2>
+                <ul class="liens-utiles">
+                    <li>
+                        <a href="https://www.guide-tarn-aveyron.com/en/tourism/discover/hiking-itineraries/penne-200/gr-pays-penne-cordes-sur-ciel-234.html" target="_blank" rel="noopener">Fiche du GR de Pays Penne – Cordes</a>
+                    </li>
+                    <li>
+                        <a href="https://www.la-toscane-occitane.com/" target="_blank" rel="noopener">Office de tourisme La Toscane Occitane</a>
+                    </li>
+                </ul>
+            </section>
+        </aside>
+    </div>
+
+    <section class="lieu-fin">
+        <a class="button" href="../reservation.html">Réserver votre séjour</a>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Maisons Rascol · Tarn · site de démonstration</p>
+</footer>
+
+<script src="../vendor/leaflet/leaflet-35b48eb991f383702f153452506e07b2.js"></script>
+<script src="../js/carte-98eee131998b1665643aab1ad49444af.js"></script>
+</body>
+</html>

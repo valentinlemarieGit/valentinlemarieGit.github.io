@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Puycelsi et la forêt de la Grésigne - Aux alentours - Maisons Rascol</title>
+    <meta name="description" content="Deux des Plus Beaux Villages de France au bord d&#39;une immense chênaie">
+    <link rel="stylesheet" href="../style-build-1be2e33cfb9b457d1677b6af782bcac2.css">
+    <link rel="stylesheet" href="../css/pages-6ba0b8fb7f42864b9753f24d248e201b.css">
+    <link rel="stylesheet" href="../vendor/leaflet/leaflet-c02c12fe5e21d2493070649584ca38b7.css">
+    <link rel="stylesheet" href="../css/lieu-47298b9629387109faaf989b50056eaf.css">
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="../demo.css">
+</head>
+<body class="page-interieure">
+<div class="demo-bandeau" role="note">
+    <strong>Démonstration</strong>
+    <span>Site de portfolio : réservations simulées dans votre navigateur, aucune donnée envoyée, aucun e-mail, aucun paiement.
+    Lieu et photos donnés à titre d'illustration.</span>
+</div>
+
+<header class="absolute inset-x-0 top-0 z-30 border-b border-white/25 text-white">
+
+    <div class="mx-auto flex h-24 max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
+
+
+        <!-- LOGO -->
+        <a href="../index.html"
+           class="flex items-center gap-3"
+           aria-label="Maisons Rascol, accueil">
+
+            <svg class="h-10 w-10"
+                 viewBox="0 0 42 42"
+                 fill="none"
+                 aria-hidden="true">
+                <path d="M21 36V12M21 22c-6-1-10-5-11-11 6 0 10 3 11 8M21 27c6-1 10-5 11-11-6 0-10 3-11 8"
+                      stroke="#F3EDE2"
+                      stroke-width="1.35"
+                      stroke-linecap="round"/>
+                <circle cx="21" cy="21" r="19"
+                        stroke="#F3EDE2"
+                        stroke-width=".8"/>
+            </svg>
+
+            <span>
+                <span class="block font-serif text-[22px] leading-none tracking-wide">
+                    Maisons Rascol
+                </span>
+                <span class="mt-1 block text-[8px] uppercase tracking-[.28em] text-white/75">
+                    Maisons d'hôtes · Tarn
+                </span>
+            </span>
+        </a>
+
+        <!-- NAVIGATION DESKTOP : liens vers les vraies pages du site -->
+        <nav class="hidden items-center gap-7 xl:flex"
+             aria-label="Navigation principale">
+
+            <a href="../index.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Accueil
+            </a>
+
+            <a href="../maison.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Nos maisons
+            </a>
+
+            <a href="../tarifs.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Tarifs
+            </a>
+
+            <a href="../alentours.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Aux alentours
+            </a>
+
+            <a href="../galerie.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Galerie
+            </a>
+
+            <!-- Visible uniquement quand le propriétaire est connecté -->
+            
+
+        </nav>
+
+        <!-- BOUTON RÉSERVATION DESKTOP -->
+        <a href="../reservation.html"
+           class="hidden border border-white/70 px-5 py-3 text-[11px] uppercase tracking-[.18em] transition hover:bg-white hover:text-[#344A3C] sm:block">
+            Préparer mon séjour
+        </a>
+
+        <!-- MENU MOBILE -->
+        <details class="relative xl:hidden">
+
+            <summary class="list-none cursor-pointer p-2"
+                     aria-label="Ouvrir le menu">
+
+                <svg class="h-7 w-7"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5">
+                    <path d="M3 8h18M3 16h18"
+                          stroke-linecap="round"/>
+                </svg>
+
+            </summary>
+
+            <nav class="absolute right-0 top-14 flex w-[min(85vw,320px)] flex-col bg-[#344A3C] p-6 shadow-2xl"
+                 aria-label="Navigation mobile">
+
+                <a href="../index.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Accueil
+                </a>
+
+                <a href="../maison.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Nos maisons
+                </a>
+
+                <a href="../tarifs.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Tarifs
+                </a>
+
+                <a href="../alentours.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Aux alentours
+                </a>
+
+                <a href="../galerie.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Galerie
+                </a>
+
+                <!-- Visible uniquement quand le propriétaire est connecté -->
+                
+
+                <a href="../reservation.html"
+                   class="mt-5 bg-[#F3EDE2] px-4 py-3 text-center text-xs uppercase tracking-widest text-[#344A3C]">
+                    Préparer mon séjour
+                </a>
+
+            </nav>
+
+        </details>
+
+    </div>
+</header>
+<main class="lieu">
+
+    <!-- ---- En-tête : photo, titre, fiche pratique ---- -->
+    <section class="lieu-entete">
+        <p class="lieu-retour"><a href="../alentours.html">← Aux alentours</a></p>
+        <p class="eyebrow">À visiter</p>
+        <h1>Puycelsi et la forêt de la Grésigne</h1>
+        <p class="lieu-accroche">Deux des Plus Beaux Villages de France au bord d&#39;une immense chênaie</p>
+        <ul class="fiche lieu-fiche">
+            <li>🚗 35 min · 30 km depuis la maison</li>
+            <li>🕐 ½ journée</li>
+            <li>👨‍👩‍👧 En famille</li>
+            <li>🌳 Forêt</li>
+            <li>🍂 Superbe en automne</li>
+        </ul>
+    </section>
+
+    <figure class="photo-credit lieu-photo">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Vue_sur_le_village_de_Puycelsi_et_ses_remparts.jpg/1280px-Vue_sur_le_village_de_Puycelsi_et_ses_remparts.jpg" alt="Le village de Puycelsi et ses remparts">
+        <figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Vue_sur_le_village_de_Puycelsi_et_ses_remparts.jpg" target="_blank" rel="noopener">Natha 8212</a>
+            · <span>CC0</span></figcaption>
+    </figure>
+
+    <div class="lieu-colonnes">
+
+        <!-- ---- Texte ---- -->
+        <div class="lieu-texte">
+            <p>Puycelsi, la « forteresse des bois », est ceinte de près de 800 mètres de remparts. Avec Castelnau-de-Montmiral, elle fait partie des Plus Beaux Villages de France.</p>
+            <p>Les deux villages bordent la forêt de la Grésigne : plus de 3 500 hectares, l&#39;une des plus grandes forêts de chênes de France, superbe en automne.</p>
+
+            <section>
+                <h2>À voir</h2>
+                <ul class="a-voir">
+                    <li>
+                        <h3>Le tour des remparts de Puycelsi</h3>
+                        <span class="pour tous">Pour tous</span>
+                        <p>Le chemin de ronde fait le tour du village perché, avec des vues sur la vallée de la Vère et la forêt.</p>
+                    </li>
+                    <li>
+                        <h3>Le Sentier du Patrimoine</h3>
+                        <span class="pour tous">Pour tous</span>
+                        <p>Une boucle balisée d&#39;environ 12 km au départ de Puycelsi, par les gorges de l&#39;Audoulou. Une variante courte existe pour les familles.</p>
+                    </li>
+                    <li>
+                        <h3>Castelnau-de-Montmiral</h3>
+                        <span class="pour adultes">Plutôt pour les adultes</span>
+                        <p>Bastide du XIIIe siècle et sa grande place à arcades, à une dizaine de minutes de Puycelsi.</p>
+                    </li>
+                    <li>
+                        <h3>La forêt de la Grésigne</h3>
+                        <span class="pour enfants">Idéal avec des enfants</span>
+                        <p>Chemins forestiers, grands chênes et faune discrète : idéal pour une marche à l&#39;ombre en été ou une balade colorée à l&#39;automne.</p>
+                    </li>
+                </ul>
+            </section>
+
+            <div class="lieu-publics">
+                <section class="lieu-public enfants">
+                    <h2>👨‍👩‍👧 Avec des enfants</h2>
+                    <ul><li>La variante courte du Sentier du Patrimoine, adaptée aux jambes des plus jeunes.</li><li>Le tour des remparts : facile, sans voiture, avec de la vue partout.</li><li>Une balade en forêt à leur rythme : chercher des glands, des traces d&#39;animaux, des champignons (sans les ramasser).</li></ul>
+                </section>
+                <section class="lieu-public adultes">
+                    <h2>🍷 Pour les adultes</h2>
+                    <ul><li>Le Sentier du Patrimoine en entier (environ 12 km).</li><li>La place à arcades de Castelnau-de-Montmiral, pour un café en terrasse.</li><li>Les couleurs de la Grésigne en octobre-novembre.</li></ul>
+                </section>
+            </div>
+        </div>
+
+        <!-- ---- Carte et infos pratiques ---- -->
+        <aside class="lieu-cote">
+            <div id="carte" class="lieu-carte" role="img" aria-label="Carte : trajet de la maison à Puycelsi et la forêt de la Grésigne" data-carte="{&quot;maison&quot;:[44.05,1.86],&quot;maisonNom&quot;:&quot;Maisons Rascol (emplacement approximatif)&quot;,&quot;lieu&quot;:[43.9933,1.71021],&quot;lieuNom&quot;:&quot;Puycelsi et la forêt de la Grésigne&quot;,&quot;trajet&quot;:[],&quot;trace&quot;:[[[43.99147,1.71096],[43.99151,1.71137],[43.99175,1.71157],[43.99213,1.71195],[43.99229,1.7121],[43.99261,1.7123],[43.99283,1.7125]],[[43.99359,1.7128],[43.99329,1.7126],[43.99298,1.71248],[43.99283,1.7125]],[[43.99359,1.7128],[43.99396,1.71282],[43.99423,1.71286]],[[43.99423,1.71286],[43.99421,1.71272]],[[43.99421,1.71272],[43.99423,1.71244]],[[43.99423,1.71244],[43.9944,1.71272],[43.9946,1.71296]],[[43.9946,1.71296],[43.99481,1.71335],[43.99502,1.71366],[43.99533,1.71419],[43.9956,1.71442],[43.99615,1.71479],[43.9964,1.71512]],[[43.9964,1.71512],[43.99633,1.71551],[43.9963,1.71591],[43.99619,1.71626],[43.99593,1.71644],[43.99589,1.71643]],[[43.99589,1.71643],[43.99633,1.717],[43.99702,1.71754],[43.9973,1.71776],[43.99763,1.7179]],[[44.00498,1.71336],[44.00485,1.7136],[44.00466,1.71373],[44.00432,1.71368],[44.00436,1.71403],[44.00462,1.7142],[44.00485,1.71439],[44.00497,1.7146],[44.00484,1.71493],[44.0046,1.71539],[44.00448,1.71559],[44.00405,1.71556],[44.00374,1.71562],[44.00347,1.7157],[44.00317,1.71584],[44.00316,1.71615],[44.00307,1.71641],[44.0031,1.71673],[44.00285,1.71711],[44.00264,1.7173],[44.00254,1.71681],[44.00242,1.71635],[44.00219,1.71624],[44.00196,1.71607],[44.00167,1.71581],[44.00139,1.71587],[44.00098,1.71598],[44.00068,1.71599],[44.00048,1.71587],[44.00029,1.71539],[44.00012,1.71513],[43.99999,1.71483],[43.99978,1.71457],[43.99941,1.71438],[43.99912,1.71429],[43.9989,1.71451],[43.99886,1.71479],[43.99872,1.71511],[43.99855,1.71535],[43.99838,1.71553],[43.99802,1.71614],[43.99794,1.71665],[43.99793,1.71705],[43.99788,1.71739],[43.99789,1.7177],[43.9978,1.71792],[43.99763,1.7179]],[[44.00662,1.71408],[44.00639,1.71392],[44.00573,1.7138],[44.00526,1.71357],[44.00498,1.71336]],[[44.00665,1.71405],[44.00662,1.71408]],[[44.00684,1.71433],[44.00665,1.71405]],[[44.00682,1.71438],[44.00684,1.71433]],[[44.00699,1.71457],[44.00682,1.71438]],[[44.00702,1.71453],[44.00699,1.71457]],[[44.0074,1.71529],[44.00716,1.71483],[44.00712,1.71457],[44.00702,1.71453]],[[44.00739,1.71532],[44.0074,1.71529]],[[44.00757,1.71896],[44.00763,1.71859],[44.00752,1.7183],[44.00713,1.71818],[44.0069,1.71825],[44.00666,1.71796],[44.00687,1.71773],[44.00699,1.71749],[44.0069,1.71719],[44.00672,1.71681],[44.0068,1.71648],[44.00698,1.71614],[44.00716,1.71583],[44.00734,1.71555],[44.00739,1.71532]],[[44.00757,1.71896],[44.00765,1.71918],[44.0077,1.71949],[44.00777,1.72011],[44.00783,1.72036],[44.00799,1.72055],[44.0084,1.72062],[44.00884,1.72029],[44.00907,1.71998],[44.00923,1.71959],[44.00931,1.71936],[44.00956,1.71918],[44.00999,1.71929],[44.01023,1.71943],[44.01057,1.71962],[44.01088,1.71962],[44.01101,1.71966]],[[44.01101,1.71966],[44.01123,1.71958],[44.01143,1.71947],[44.01166,1.71937],[44.01198,1.71937],[44.0122,1.71953],[44.01253,1.71991],[44.01285,1.72049],[44.01293,1.7209],[44.01294,1.72127],[44.01316,1.72149],[44.01339,1.72186],[44.01346,1.72216],[44.01372,1.72275],[44.01364,1.72297]],[[44.01394,1.72313],[44.01364,1.72297]],[[44.014,1.72313],[44.01394,1.72313]],[[44.01532,1.72396],[44.015,1.72341],[44.01474,1.72324],[44.01433,1.72314],[44.014,1.72313]],[[44.0184,1.72305],[44.01802,1.72358],[44.01782,1.7238],[44.01762,1.72391],[44.01732,1.72396],[44.01695,1.72419],[44.01644,1.72429],[44.01578,1.72423],[44.01532,1.72396]],[[44.02111,1.72497],[44.02067,1.72498],[44.02033,1.72495],[44.02015,1.72481],[44.02003,1.72456],[44.01989,1.72411],[44.01982,1.72374],[44.01986,1.72346],[44.01977,1.72313],[44.01932,1.72295],[44.0191,1.72282],[44.01896,1.72265],[44.01863,1.72282],[44.01848,1.723],[44.0184,1.72305]],[[44.02276,1.72102],[44.02249,1.72127],[44.02233,1.72159],[44.02198,1.72213],[44.02179,1.72231],[44.02151,1.72249],[44.02123,1.72275],[44.0211,1.72319],[44.02102,1.72369],[44.02095,1.72411],[44.02108,1.72441],[44.02116,1.72476],[44.02111,1.72497]],[[44.02276,1.72102],[44.02244,1.72107],[44.02209,1.7211],[44.0218,1.72094],[44.02165,1.72041],[44.0216,1.72005],[44.02155,1.71979],[44.02139,1.71957],[44.02113,1.71962],[44.02088,1.71974],[44.02052,1.72002],[44.0203,1.72013],[44.02006,1.72024],[44.01978,1.72021],[44.01946,1.72007],[44.01923,1.71992],[44.01888,1.71976],[44.01855,1.71977],[44.01818,1.7198],[44.01799,1.71953],[44.01807,1.71913],[44.01816,1.7189],[44.01822,1.7186],[44.01821,1.71821],[44.01817,1.71788],[44.01814,1.7172],[44.01819,1.7169],[44.01825,1.71647],[44.01827,1.71602],[44.0183,1.71566],[44.01826,1.71505],[44.0182,1.71461]],[[44.01078,1.71159],[44.01101,1.71166],[44.01142,1.71176],[44.01179,1.71187],[44.0123,1.71196],[44.01256,1.71201],[44.01297,1.71206],[44.01336,1.71213],[44.01367,1.71221],[44.01403,1.71227],[44.01436,1.71236],[44.01501,1.71246],[44.01533,1.71251],[44.01567,1.71257],[44.01611,1.71254],[44.01641,1.7126],[44.01667,1.7127],[44.01726,1.71302],[44.0175,1.71337],[44.01771,1.71362],[44.01786,1.71387],[44.01808,1.7142],[44.0182,1.71461]],[[44.01032,1.71199],[44.01078,1.71159]],[[44.00495,1.71],[44.00511,1.71019],[44.00536,1.71046],[44.00566,1.71068],[44.00599,1.71069],[44.00631,1.71064],[44.00661,1.71053],[44.00702,1.71047],[44.00737,1.71065],[44.00795,1.71098],[44.00832,1.7113],[44.00849,1.71172],[44.00921,1.71218],[44.00955,1.71241],[44.00988,1.71246],[44.01007,1.71224],[44.01032,1.71199]],[[44.00504,1.70802],[44.00497,1.70843],[44.00483,1.70872],[44.00479,1.70905],[44.00503,1.70931],[44.00495,1.70986],[44.00495,1.71]],[[44.00595,1.70627],[44.00583,1.70645],[44.00535,1.70732],[44.00515,1.70774],[44.00504,1.70802]],[[44.00517,1.7058],[44.0057,1.70605],[44.00593,1.70621],[44.00595,1.70627]],[[43.99579,1.70219],[43.99593,1.70242],[43.996,1.70288],[43.9962,1.70334],[43.99625,1.70362],[43.99636,1.70384],[43.99656,1.70414],[43.99679,1.70435],[43.99702,1.70422],[43.99722,1.70404],[43.99769,1.7044],[43.99807,1.70491],[43.9984,1.70521],[43.99883,1.70527],[43.99929,1.70532],[43.99993,1.70534],[44.00042,1.70525],[44.00067,1.70513],[44.00123,1.70532],[44.00172,1.70561],[44.00194,1.70595],[44.00237,1.70614],[44.00287,1.70621],[44.00342,1.70605],[44.00398,1.706],[44.00446,1.70587],[44.00477,1.7057],[44.00517,1.7058]],[[43.99176,1.70286],[43.99277,1.70268],[43.9932,1.7026],[43.99394,1.70244],[43.99423,1.70242],[43.99459,1.70233],[43.99547,1.70222],[43.99579,1.70219]],[[43.99111,1.70384],[43.99142,1.7038],[43.99151,1.70347],[43.99167,1.7031],[43.99176,1.70286]],[[43.99111,1.70384],[43.99112,1.70392]],[[43.99112,1.70392],[43.99113,1.70402]],[[43.99113,1.70402],[43.99114,1.70408]],[[43.99192,1.70458],[43.99173,1.70436],[43.99156,1.70412],[43.99125,1.70404],[43.99114,1.70408]],[[43.99192,1.70458],[43.99207,1.70497],[43.99218,1.70516],[43.99222,1.70548],[43.99236,1.70571],[43.99231,1.70596],[43.99224,1.70627],[43.99218,1.70658],[43.99212,1.70705],[43.99199,1.70733],[43.99217,1.7072],[43.99248,1.70693]],[[43.9923,1.70928],[43.99243,1.709],[43.99256,1.70872],[43.99269,1.70849],[43.99293,1.7079],[43.993,1.70763],[43.99277,1.70781],[43.99254,1.70798],[43.9926,1.70763],[43.9926,1.70723],[43.99248,1.70693]],[[43.99147,1.71096],[43.99152,1.71069],[43.99192,1.71017],[43.99203,1.70994],[43.99213,1.70969],[43.99224,1.70939],[43.9923,1.70928]]],&quot;traceIndicative&quot;:false,&quot;reperes&quot;:[]}"></div>
+            <p class="lieu-carte-legende">
+                <span class="point maison"></span> Maisons Rascol
+                
+                
+                    <span class="point destination"></span>
+                    <span>Puycelsi et la forêt de la Grésigne</span>
+                
+                <span><span class="ligne"></span>
+                    <span>trajet en voiture</span></span>
+                
+                <span>
+                    <span class="ligne-trace"></span>
+                    <span>Sentier du Patrimoine (tracé OpenStreetMap)</span>
+                </span>
+            </p>
+            <a class="button lieu-itineraire" href="https://www.google.com/maps/dir/?api=1&amp;origin=44.05,1.86&amp;destination=Puycelsi%2C+81140%2C+France" target="_blank" rel="noopener">
+                Itinéraire depuis la maison (Google Maps)
+            </a>
+
+            <section class="lieu-pratique">
+                <h2>Bon à savoir</h2>
+                <ul><li>La ligne bleue sur la carte est le tracé du Sentier du Patrimoine d&#39;après OpenStreetMap.</li><li>L&#39;office de tourisme de Puycelsi est surtout ouvert en saison ; le sentier part juste derrière.</li><li>En forêt, restez sur les chemins balisés : en automne, des battues de chasse peuvent avoir lieu.</li></ul>
+            </section>
+
+            <section class="lieu-pratique">
+                <h2>Pour préparer la sortie</h2>
+                <ul class="liens-utiles">
+                    <li>
+                        <a href="https://www.tourisme-occitanie.com/fr/fiche/itineraire/le-sentier-du-patrimoine-puycelsi_TFOITIMIP0810000608" target="_blank" rel="noopener">Le Sentier du Patrimoine (Tourisme Occitanie)</a>
+                    </li>
+                    <li>
+                        <a href="https://www.visorando.com/en/walk-puycelci.html" target="_blank" rel="noopener">Randonnées autour de Puycelsi (Visorando)</a>
+                    </li>
+                </ul>
+            </section>
+        </aside>
+    </div>
+
+    <section class="lieu-fin">
+        <a class="button" href="../reservation.html">Réserver votre séjour</a>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Maisons Rascol · Tarn · site de démonstration</p>
+</footer>
+
+<script src="../vendor/leaflet/leaflet-35b48eb991f383702f153452506e07b2.js"></script>
+<script src="../js/carte-98eee131998b1665643aab1ad49444af.js"></script>
+</body>
+</html>

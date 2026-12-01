@@ -1,0 +1,397 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tarifs - Maisons Rascol</title>
+    <meta name="description"
+          content="Tarifs de location de la maison principale, de la maison de chasse et de la salle de réunion des Maisons Rascol, dans le Tarn.">
+    <link rel="stylesheet" href="style-build-1be2e33cfb9b457d1677b6af782bcac2.css">
+    <link rel="stylesheet" href="css/pages-6ba0b8fb7f42864b9753f24d248e201b.css">
+    <link rel="stylesheet" href="css/tarifs-0daf46d9ca00ed98d56099ed07d2764c.css">
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="demo.css">
+</head>
+<body class="page-interieure">
+<div class="demo-bandeau" role="note">
+    <strong>Démonstration</strong>
+    <span>Site de portfolio : réservations simulées dans votre navigateur, aucune donnée envoyée, aucun e-mail, aucun paiement.
+    Lieu et photos donnés à titre d'illustration.</span>
+</div>
+
+<header class="absolute inset-x-0 top-0 z-30 border-b border-white/25 text-white">
+
+    <div class="mx-auto flex h-24 max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
+
+
+        <!-- LOGO -->
+        <a href="index.html"
+           class="flex items-center gap-3"
+           aria-label="Maisons Rascol, accueil">
+
+            <svg class="h-10 w-10"
+                 viewBox="0 0 42 42"
+                 fill="none"
+                 aria-hidden="true">
+                <path d="M21 36V12M21 22c-6-1-10-5-11-11 6 0 10 3 11 8M21 27c6-1 10-5 11-11-6 0-10 3-11 8"
+                      stroke="#F3EDE2"
+                      stroke-width="1.35"
+                      stroke-linecap="round"/>
+                <circle cx="21" cy="21" r="19"
+                        stroke="#F3EDE2"
+                        stroke-width=".8"/>
+            </svg>
+
+            <span>
+                <span class="block font-serif text-[22px] leading-none tracking-wide">
+                    Maisons Rascol
+                </span>
+                <span class="mt-1 block text-[8px] uppercase tracking-[.28em] text-white/75">
+                    Maisons d'hôtes · Tarn
+                </span>
+            </span>
+        </a>
+
+        <!-- NAVIGATION DESKTOP : liens vers les vraies pages du site -->
+        <nav class="hidden items-center gap-7 xl:flex"
+             aria-label="Navigation principale">
+
+            <a href="index.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Accueil
+            </a>
+
+            <a href="maison.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Nos maisons
+            </a>
+
+            <a href="tarifs.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Tarifs
+            </a>
+
+            <a href="alentours.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Aux alentours
+            </a>
+
+            <a href="galerie.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Galerie
+            </a>
+
+            <!-- Visible uniquement quand le propriétaire est connecté -->
+            
+
+        </nav>
+
+        <!-- BOUTON RÉSERVATION DESKTOP -->
+        <a href="reservation.html"
+           class="hidden border border-white/70 px-5 py-3 text-[11px] uppercase tracking-[.18em] transition hover:bg-white hover:text-[#344A3C] sm:block">
+            Préparer mon séjour
+        </a>
+
+        <!-- MENU MOBILE -->
+        <details class="relative xl:hidden">
+
+            <summary class="list-none cursor-pointer p-2"
+                     aria-label="Ouvrir le menu">
+
+                <svg class="h-7 w-7"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5">
+                    <path d="M3 8h18M3 16h18"
+                          stroke-linecap="round"/>
+                </svg>
+
+            </summary>
+
+            <nav class="absolute right-0 top-14 flex w-[min(85vw,320px)] flex-col bg-[#344A3C] p-6 shadow-2xl"
+                 aria-label="Navigation mobile">
+
+                <a href="index.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Accueil
+                </a>
+
+                <a href="maison.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Nos maisons
+                </a>
+
+                <a href="tarifs.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Tarifs
+                </a>
+
+                <a href="alentours.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Aux alentours
+                </a>
+
+                <a href="galerie.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Galerie
+                </a>
+
+                <!-- Visible uniquement quand le propriétaire est connecté -->
+                
+
+                <a href="reservation.html"
+                   class="mt-5 bg-[#F3EDE2] px-4 py-3 text-center text-xs uppercase tracking-widest text-[#344A3C]">
+                    Préparer mon séjour
+                </a>
+
+            </nav>
+
+        </details>
+
+    </div>
+</header>
+
+<main>
+    <section class="page-heading">
+        <p class="eyebrow">Préparer votre séjour</p>
+        <h1>Tarifs et conditions</h1>
+        <p>Prix par nuit selon la saison. Le prix exact de votre séjour est calculé lors de la réservation.</p>
+    </section>
+
+    <!-- Une carte par logement : la grille est lue en base (HomeController#tarifs) -->
+    <section class="section pricing-section">
+
+        <div class="pricing-card" id="maison1">
+
+            <p class="eyebrow">
+                <span>Jusqu'à 6 adultes · 3 lits doubles</span>
+                
+                
+            </p>
+
+            <h2>Maison principale</h2>
+
+            <p class="price">
+                À partir de
+                <span>75,00 €</span>
+                / nuit
+            </p>
+
+            <table class="pricing-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Période</th>
+                        <th scope="col">Prix / nuit</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <strong>Moyenne saison (printemps)</strong>
+                            <small>du 1er avril au 30 juin</small>
+                            
+                            <small>7 nuits maximum à partir du 1er juin</small>
+                        </td>
+                        <td>90,00 €</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <strong>Haute saison</strong>
+                            <small>du 1er juillet au 31 août</small>
+                            <small>7 nuits maximum</small>
+                            
+                        </td>
+                        <td>115,00 €</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <strong>Moyenne saison (automne)</strong>
+                            <small>du 1er septembre au 31 octobre</small>
+                            
+                            
+                        </td>
+                        <td>90,00 €</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <strong>Basse saison</strong>
+                            <small>toutes les autres dates</small>
+                            <small>14 nuits maximum</small>
+                        </td>
+                        <td>75,00 €</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p class="pricing-salle">
+                <strong>Salle de réunion (ancienne bergerie)</strong> :
+                <span>50,00 € / jour</span>,
+                seule ou avec la maison (la maison et la salle ne sont jamais louées
+                à des personnes différentes en même temps).
+            </p>
+
+            <a class="button" href="reservation.html">Réserver</a>
+        </div>
+
+        <div class="pricing-card" id="maison2">
+
+            <p class="eyebrow">
+                
+                <span>Un couple et 2 enfants maximum</span>
+                
+            </p>
+
+            <h2>Maison de chasse</h2>
+
+            <p class="price">
+                À partir de
+                <span>55,00 €</span>
+                / nuit
+            </p>
+
+            <table class="pricing-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Période</th>
+                        <th scope="col">Prix / nuit</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <strong>Moyenne saison (printemps)</strong>
+                            <small>du 1er avril au 30 juin</small>
+                            
+                            <small>7 nuits maximum à partir du 1er juin</small>
+                        </td>
+                        <td>65,00 €</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <strong>Haute saison</strong>
+                            <small>du 1er juillet au 31 août</small>
+                            <small>7 nuits maximum</small>
+                            
+                        </td>
+                        <td>85,00 €</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <strong>Moyenne saison (automne)</strong>
+                            <small>du 1er septembre au 31 octobre</small>
+                            
+                            
+                        </td>
+                        <td>65,00 €</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <strong>Basse saison</strong>
+                            <small>toutes les autres dates</small>
+                            <small>14 nuits maximum</small>
+                        </td>
+                        <td>55,00 €</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            
+
+            <a class="button" href="reservation.html">Réserver</a>
+        </div>
+
+        <div class="pricing-info">
+            <h2>Informations pratiques</h2>
+            <ul>
+                <li>Durée de séjour : 7 nuits maximum du 1er juin au 31 août, 14 nuits maximum le reste de l'année.</li>
+                <li>Un séjour à cheval sur deux saisons est facturé nuit par nuit, au tarif de chaque saison.</li>
+                <li>Arrivée : à partir de 16 h. Plus tôt si le ménage est déjà terminé :
+                    nous vous prévenons dès que le logement est prêt.</li>
+                <li>Départ : logement libéré avant 10 h, suivi du contrôle de l'état des lieux.</li>
+                <li>Ménage : à préciser</li>
+                <li>Caution : à préciser</li>
+                <li>Taxe de séjour : en supplément, selon le barème de la Communauté de communes
+                    du Cordais et du Causse.</li>
+                <li>Animaux : interdits à l'intérieur des maisons.
+                    Possibilité d'accueillir un chien dans la cour fermée
+                    de la maison de chasse (pas à la maison principale,
+                    dont le jardin n'est pas clôturé).</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ========================================
+         QUESTIONS FRÉQUENTES (lien depuis la page Nos maisons : /tarifs#questions)
+         TODO propriétaire : linge de maison, ménage, caution, conditions d'annulation
+         ======================================== -->
+    <section class="section" id="questions">
+        <div class="intro">
+            <p class="eyebrow">Avant de réserver</p>
+            <h2>Questions fréquentes</h2>
+        </div>
+
+        <div class="faq">
+            <details open>
+                <summary>Comment se passe la réservation ?</summary>
+                <p>Choisissez la maison et vos dates sur la page <a href="reservation.html">Réservation</a> :
+                    le calendrier montre les jours libres et le prix est calculé tout de suite.
+                    Votre demande nous parvient aussitôt et vous recevez un e-mail avec son numéro
+                    (par exemple MR-2027-0012). Nous la confirmons ensuite par un second e-mail.
+                    Aucun paiement n'est demandé en ligne.</p>
+            </details>
+
+            <details>
+                <summary>À quelle heure arriver et partir ?</summary>
+                <p>Arrivée à partir de 16 h, plus tôt si le ménage est déjà fait : nous vous prévenons
+                    dès que le logement est prêt. Départ avant 10 h, suivi d'un rapide état des lieux.</p>
+            </details>
+
+            <details>
+                <summary>Peut-on venir avec un chien ?</summary>
+                <p>Oui, à la maison de chasse : votre chien peut rester dans sa cour fermée.
+                    Les animaux ne sont pas acceptés à l'intérieur des maisons, ni à la maison principale,
+                    dont le jardin n'est pas clôturé. Merci de le signaler lors de votre demande.</p>
+            </details>
+
+            <details>
+                <summary>Peut-on louer les deux maisons ensemble ?</summary>
+                <p>Oui. Les deux maisons sont voisines : faites une demande pour chacune, aux mêmes dates.
+                    C'est idéal pour une famille nombreuse ou un groupe d'amis (jusqu'à 6 adultes,
+                    plus un couple et 2 enfants).</p>
+            </details>
+
+            <details>
+                <summary>Comment fonctionne la salle de réunion ?</summary>
+                <p>L'ancienne bergerie de la maison principale se loue à la journée, seule ou avec la maison.
+                    Elle n'est jamais louée à un autre groupe pendant votre séjour à la maison principale.</p>
+            </details>
+
+            <details>
+                <summary>La taxe de séjour est-elle comprise ?</summary>
+                <p>Non, elle s'ajoute au prix de la location, selon le barème de la Communauté de communes
+                    du Cordais et du Causse.</p>
+            </details>
+
+            <details>
+                <summary>Le linge, le ménage, la caution ?</summary>
+                <p>Ces conditions sont en cours de définition. Elles seront précisées ici
+                    et dans l'e-mail de confirmation de votre réservation.</p>
+            </details>
+
+            <details>
+                <summary>Comment venir ?</summary>
+                <p>La voiture est indispensable : les maisons sont en pleine campagne, dans le nord du Tarn, à une quinzaine de kilomètres de Cordes-sur-Ciel et à 45 minutes d'Albi.
+                    L'adresse exacte et un lien d'itinéraire vous sont envoyés avec la confirmation.</p>
+            </details>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Maisons Rascol · Tarn · site de démonstration</p>
+</footer>
+
+</body>
+</html>

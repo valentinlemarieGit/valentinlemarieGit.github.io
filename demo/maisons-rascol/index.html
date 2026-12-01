@@ -1,0 +1,815 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Maisons Rascol – Maisons de caractère dans le Tarn</title>
+
+    <meta name="description"
+          content="Découvrez les Maisons Rascol : deux maisons de caractère au cœur du Tarn, à proximité de Cordes-sur-Ciel.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+	<link rel="stylesheet" href="style-build-1be2e33cfb9b457d1677b6af782bcac2.css">
+
+    <style>
+        :root {
+            --green: #405744;
+            --green-dark: #293d30;
+            --cream: #f7f5ef;
+            --terracotta: #ad765c;
+            --text: #333b32;
+        }
+
+        /* La remise à zéro (* { margin: 0; padding: 0 }) et a { color: inherit }
+           sont déjà faites par Tailwind (style-build.css). Les répéter ici,
+           hors des couches Tailwind, annulait les classes du menu (espacements, couleurs). */
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+            background: var(--cream);
+        }
+
+        h1, h2, h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 500;
+        }
+
+        .hero {
+            height: 680px;
+            min-height: 550px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            overflow: hidden;
+        }
+
+        .hero-image {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                rgba(20, 30, 22, 0.30),
+                rgba(20, 30, 22, 0.60)
+            );
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 850px;
+            padding: 30px;
+        }
+
+        .hero-label {
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-size: 12px;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: clamp(55px, 8vw, 100px);
+            line-height: 1;
+            margin-bottom: 25px;
+        }
+
+        .hero p {
+            font-size: 17px;
+            font-weight: 300;
+            line-height: 1.8;
+            margin-bottom: 35px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 16px 32px;
+            background: var(--green);
+            color: white;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-size: 11px;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: var(--terracotta);
+        }
+
+        .button-light {
+            background: white;
+            color: var(--green-dark);
+        }
+
+        .section {
+            padding: 100px 8%;
+        }
+
+        .section-label {
+            color: var(--terracotta);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 11px;
+            margin-bottom: 18px;
+        }
+
+        .section-title {
+            font-size: clamp(38px, 5vw, 58px);
+            line-height: 1.1;
+            margin-bottom: 25px;
+            color: var(--green-dark);
+        }
+
+        .intro {
+            text-align: center;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .intro p {
+            line-height: 1.9;
+            color: #6c7169;
+            font-size: 15px;
+        }
+
+        .house-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+            align-items: center;
+        }
+
+        .house-image {
+            width: 100%;
+            height: 520px;
+            object-fit: cover;
+        }
+
+        .house-text p {
+            line-height: 1.9;
+            color: #6c7169;
+            margin-bottom: 25px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 50px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .experience {
+            background: var(--green-dark);
+            color: white;
+            text-align: center;
+        }
+
+        .experience .section-title {
+            color: white;
+        }
+
+        .experience p {
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.9;
+            color: #d5dcd3;
+        }
+
+        .bike-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .bike-grid img {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+        }
+
+        footer {
+            background: #202e25;
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        /* Les deux maisons et la salle */
+        .offres {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        .offre {
+            padding: 30px;
+            background: #ffffff;
+            border-top: 3px solid var(--terracotta);
+        }
+
+        .offre h3 {
+            font-size: 1.9rem;
+            line-height: 1.15;
+            color: var(--green-dark);
+            margin-bottom: 8px;
+        }
+
+        .offre-capacite {
+            color: var(--terracotta);
+            font-size: 0.8rem;
+            letter-spacing: 0.05em;
+            margin-bottom: 14px;
+        }
+
+        .offre p:not(.offre-capacite) {
+            color: #6c7169;
+            line-height: 1.8;
+        }
+
+        /* Carte avec photo : la photo déborde sur les marges de la carte */
+        .offre.avec-photo {
+            padding-top: 0;
+            border-top: 0;
+            overflow: hidden;
+        }
+
+        .offre-photo {
+            display: block;
+            margin: 0 -30px 22px;
+        }
+
+        .offre-photo img {
+            display: block;
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .offre-photo:hover img {
+            transform: scale(1.04);
+        }
+
+        .note-illustration {
+            margin-top: 14px;
+            text-align: center;
+            color: #8a8478;
+            font-size: 12px;
+            font-style: italic;
+        }
+
+        /* Chiffres clés sous la grande photo */
+        .chiffres {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            background: var(--green-dark);
+            color: white;
+        }
+
+        .chiffre {
+            padding: 34px 20px;
+            text-align: center;
+            border-right: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .chiffre:last-child {
+            border-right: 0;
+        }
+
+        .chiffre strong {
+            display: block;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 44px;
+            font-weight: 500;
+            line-height: 1.1;
+            color: #e8c9a0;
+        }
+
+        .chiffre span {
+            display: block;
+            margin-top: 6px;
+            font-size: 12px;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #d5dcd3;
+        }
+
+        .offres-actions {
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .offres-actions .button {
+            margin: 6px;
+        }
+
+        .button-contour {
+            background: transparent;
+            color: var(--green);
+            border: 1px solid var(--green);
+        }
+
+        .button-contour:hover {
+            color: white;
+        }
+
+        /* Photo avec crédit (licences Creative Commons) */
+        .credit {
+            position: relative;
+            margin: 0;
+        }
+
+        .credit figcaption {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            padding: 3px 8px;
+            background: rgba(20, 30, 22, 0.55);
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 11px;
+        }
+
+        .credit figcaption a {
+            color: inherit;
+            text-decoration: underline;
+        }
+
+        .bike-grid .credit img {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                height: 600px;
+            }
+
+            .section {
+                padding: 65px 7%;
+            }
+
+            .house-grid,
+            .bike-grid {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .house-image,
+            .bike-grid img {
+                height: 350px;
+            }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery img {
+                height: 260px;
+            }
+
+            .chiffres {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .chiffre {
+                padding: 24px 12px;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+            }
+
+            .chiffre:nth-child(2n) {
+                border-right: 0;
+            }
+
+            .chiffre strong {
+                font-size: 34px;
+            }
+
+            .hero p {
+                font-size: 15px;
+            }
+        }
+    </style>
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="demo.css">
+</head>
+
+<body>
+<div class="demo-bandeau" role="note">
+    <strong>Démonstration</strong>
+    <span>Site de portfolio : réservations simulées dans votre navigateur, aucune donnée envoyée, aucun e-mail, aucun paiement.
+    Lieu et photos donnés à titre d'illustration.</span>
+</div>
+
+    <!-- MENU -->
+    <header class="absolute inset-x-0 top-0 z-30 border-b border-white/25 text-white">
+
+    <div class="mx-auto flex h-24 max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
+
+
+        <!-- LOGO -->
+        <a href="index.html"
+           class="flex items-center gap-3"
+           aria-label="Maisons Rascol, accueil">
+
+            <svg class="h-10 w-10"
+                 viewBox="0 0 42 42"
+                 fill="none"
+                 aria-hidden="true">
+                <path d="M21 36V12M21 22c-6-1-10-5-11-11 6 0 10 3 11 8M21 27c6-1 10-5 11-11-6 0-10 3-11 8"
+                      stroke="#F3EDE2"
+                      stroke-width="1.35"
+                      stroke-linecap="round"/>
+                <circle cx="21" cy="21" r="19"
+                        stroke="#F3EDE2"
+                        stroke-width=".8"/>
+            </svg>
+
+            <span>
+                <span class="block font-serif text-[22px] leading-none tracking-wide">
+                    Maisons Rascol
+                </span>
+                <span class="mt-1 block text-[8px] uppercase tracking-[.28em] text-white/75">
+                    Maisons d'hôtes · Tarn
+                </span>
+            </span>
+        </a>
+
+        <!-- NAVIGATION DESKTOP : liens vers les vraies pages du site -->
+        <nav class="hidden items-center gap-7 xl:flex"
+             aria-label="Navigation principale">
+
+            <a href="index.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Accueil
+            </a>
+
+            <a href="maison.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Nos maisons
+            </a>
+
+            <a href="tarifs.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Tarifs
+            </a>
+
+            <a href="alentours.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Aux alentours
+            </a>
+
+            <a href="galerie.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Galerie
+            </a>
+
+            <!-- Visible uniquement quand le propriétaire est connecté -->
+            
+
+        </nav>
+
+        <!-- BOUTON RÉSERVATION DESKTOP -->
+        <a href="reservation.html"
+           class="hidden border border-white/70 px-5 py-3 text-[11px] uppercase tracking-[.18em] transition hover:bg-white hover:text-[#344A3C] sm:block">
+            Préparer mon séjour
+        </a>
+
+        <!-- MENU MOBILE -->
+        <details class="relative xl:hidden">
+
+            <summary class="list-none cursor-pointer p-2"
+                     aria-label="Ouvrir le menu">
+
+                <svg class="h-7 w-7"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5">
+                    <path d="M3 8h18M3 16h18"
+                          stroke-linecap="round"/>
+                </svg>
+
+            </summary>
+
+            <nav class="absolute right-0 top-14 flex w-[min(85vw,320px)] flex-col bg-[#344A3C] p-6 shadow-2xl"
+                 aria-label="Navigation mobile">
+
+                <a href="index.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Accueil
+                </a>
+
+                <a href="maison.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Nos maisons
+                </a>
+
+                <a href="tarifs.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Tarifs
+                </a>
+
+                <a href="alentours.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Aux alentours
+                </a>
+
+                <a href="galerie.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Galerie
+                </a>
+
+                <!-- Visible uniquement quand le propriétaire est connecté -->
+                
+
+                <a href="reservation.html"
+                   class="mt-5 bg-[#F3EDE2] px-4 py-3 text-center text-xs uppercase tracking-widest text-[#344A3C]">
+                    Préparer mon séjour
+                </a>
+
+            </nav>
+
+        </details>
+
+    </div>
+</header>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <!-- Photo libre (CC0) : vue sur la forêt de la Grésigne, à quelques kilomètres -->
+        <img
+            src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Vue_sur_la_Gr%C3%A9signe.jpg/1920px-Vue_sur_la_Gr%C3%A9signe.jpg"
+            alt="Collines boisées de la Grésigne, dans le Tarn"
+            class="hero-image">
+
+        <div class="hero-content">
+
+            <div class="hero-label">
+                Nord du Tarn · Occitanie
+            </div>
+
+            <h1>Maisons Rascol</h1>
+
+            <p>
+                Deux maisons de caractère et une salle au cœur de la campagne tarnaise,
+                entre Cordes-sur-Ciel, la forêt de la Grésigne et les gorges de l'Aveyron.
+            </p>
+
+            <a href="maison.html" class="button button-light">
+                Découvrir nos maisons
+            </a>
+
+        </div>
+    </section>
+
+    <!-- CHIFFRES CLÉS -->
+    <section class="chiffres" aria-label="Les Maisons Rascol en bref">
+        <div class="chiffre"><strong>2</strong><span>maisons voisines</span></div>
+        <div class="chiffre"><strong>10</strong><span>voyageurs au total</span></div>
+        <div class="chiffre"><strong>🐕</strong><span>chien accepté à la maison de chasse</span></div>
+        <div class="chiffre"><strong>15 km</strong><span>de Cordes-sur-Ciel</span></div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="section">
+
+        <div class="intro">
+
+            <div class="section-label">
+                Bienvenue dans le nord du Tarn
+            </div>
+
+            <h2 class="section-title">
+                L'art de prendre le temps
+            </h2>
+
+            <p>
+                Dans un petit village du nord du Tarn, les Maisons Rascol vous accueillent
+                dans un cadre paisible : murs de pierre, chemins de campagne et villages
+                perchés à l'horizon. Un point de départ idéal pour randonner, pédaler
+                ou visiter les plus beaux sites du Tarn.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- LES MAISONS ET LA SALLE -->
+    <section class="section" id="maison">
+
+        <div class="intro">
+            <div class="section-label">
+                Votre séjour
+            </div>
+
+            <h2 class="section-title">
+                Deux maisons, une salle
+            </h2>
+        </div>
+
+        <div class="offres">
+
+            <article class="offre avec-photo">
+                <a href="maison.html#maison-principale" class="offre-photo">
+                    <img src="images/maison-principale-exterieur.jpg"
+                         alt="Photo d'illustration : maison en pierre du Quercy" loading="lazy">
+                </a>
+                <h3>La maison principale</h3>
+                <p class="offre-capacite">Jusqu'à 6 adultes · 3 lits doubles</p>
+                <p>
+                    Logement à l'étage, autour d'une cour : trois chambres,
+                    une salle de douche et une cuisine. Jardin ouvert sur la campagne.
+                </p>
+            </article>
+
+            <article class="offre avec-photo">
+                <a href="maison.html#maison-de-chasse" class="offre-photo">
+                    <img src="images/maison-de-chasse-salle.jpg"
+                         alt="Photo d'illustration : salle avec cheminée en pierre" loading="lazy">
+                </a>
+                <h3>La maison de chasse</h3>
+                <p class="offre-capacite">Un couple et 2 enfants · chien accepté</p>
+                <p>
+                    Une grande pièce de vie autour de la cheminée, un coin cuisine,
+                    douche et toilettes, et une cour fermée où votre chien peut rester.
+                </p>
+            </article>
+
+            <article class="offre">
+                <h3>La salle de réunion</h3>
+                <p class="offre-capacite">À la journée · avec ou sans la maison</p>
+                <p>
+                    L'ancienne bergerie de la maison principale, pour une réunion,
+                    un atelier ou une journée en groupe au calme.
+                </p>
+            </article>
+
+        </div>
+
+        <p class="note-illustration">Photos d'illustration, en attendant les photos des maisons après travaux.</p>
+
+        <p class="offres-actions">
+            <a href="maison.html" class="button">Découvrir nos maisons</a>
+            <a href="tarifs.html" class="button button-contour">Voir les tarifs</a>
+        </p>
+
+    </section>
+
+    <!-- ENVIRONNEMENT -->
+    <section class="section">
+
+        <div class="intro">
+
+            <div class="section-label">
+                Aux alentours
+            </div>
+
+            <h2 class="section-title">
+                Entre villages perchés et paysages tarnais
+            </h2>
+
+            <p>
+                Cordes-sur-Ciel, Puycelsi, Penne et ses gorges, Albi et sa cathédrale :
+                le patrimoine du Tarn est à portée de route, et les sentiers partent de la porte.
+            </p>
+
+        </div>
+
+        <!-- Photos libres (Wikimedia Commons) : l'auteur des photos CC BY-SA doit être cité -->
+        <div class="gallery">
+
+            <figure class="credit">
+                <img
+                    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Cordes-sur-ciel_vu_d%27en_bas.jpg/960px-Cordes-sur-ciel_vu_d%27en_bas.jpg"
+                    alt="La cité de Cordes-sur-Ciel" loading="lazy">
+                <figcaption>Cordes-sur-Ciel · Photo : <a href="https://commons.wikimedia.org/wiki/File:Cordes-sur-ciel_vu_d%27en_bas.jpg" target="_blank" rel="noopener">Ceridwen</a>, CC BY-SA 2.0 fr</figcaption>
+            </figure>
+
+            <figure class="credit">
+                <img
+                    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Vue_sur_le_village_de_Puycelsi_et_ses_remparts.jpg/960px-Vue_sur_le_village_de_Puycelsi_et_ses_remparts.jpg"
+                    alt="Le village de Puycelsi et ses remparts" loading="lazy">
+                <figcaption>Puycelsi · Photo : <a href="https://commons.wikimedia.org/wiki/File:Vue_sur_le_village_de_Puycelsi_et_ses_remparts.jpg" target="_blank" rel="noopener">Natha 8212</a>, CC0</figcaption>
+            </figure>
+
+            <figure class="credit">
+                <img
+                    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Ch%C3%A2teau_de_Penne_%28Tarn%29_-_01.jpg/960px-Ch%C3%A2teau_de_Penne_%28Tarn%29_-_01.jpg"
+                    alt="Le château de Penne sur son rocher" loading="lazy">
+                <figcaption>Penne · Photo : <a href="https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Penne_(Tarn)_-_01.jpg" target="_blank" rel="noopener">Thérèse Gaigé</a>, CC BY-SA 4.0</figcaption>
+            </figure>
+
+        </div>
+
+        <p class="offres-actions">
+            <a href="alentours.html" class="button">Que faire aux alentours ?</a>
+        </p>
+
+    </section>
+
+    <!-- SE RETROUVER -->
+    <section class="section experience">
+
+        <div class="section-label">
+            Un lieu pour se retrouver
+        </div>
+
+        <h2 class="section-title">
+            Le charme de la campagne
+        </h2>
+
+        <p>
+            Un repas partagé au coin de la cheminée, une soirée dans la cour,
+            une réunion de famille ou d'équipe dans l'ancienne bergerie :
+            Les Maisons Rascol sont faites pour ralentir et se retrouver.
+        </p>
+
+        <p style="margin-top:35px;">
+            <a href="reservation.html" class="button button-light">Réserver votre séjour</a>
+        </p>
+
+    </section>
+
+    <!-- RANDO ET VELO -->
+    <section class="section">
+
+        <div class="bike-grid">
+
+            <div>
+
+                <div class="section-label">
+                    À pied et à vélo
+                </div>
+
+                <h2 class="section-title">
+                    Les sentiers partent de la maison
+                </h2>
+
+                <p style="line-height:1.9; color:#6c7169; margin-bottom:25px;">
+                    Le GR de Pays Penne – Cordes-sur-Ciel passe à deux pas des maisons,
+                    et le GR 46 passe tout près. À vélo, petites routes tranquilles
+                    et paysages vallonnés vous mènent vers la Grésigne
+                    et les gorges de l'Aveyron.
+                </p>
+
+                <a href="alentours.html" class="button">
+                    Randonnées et circuits vélo
+                </a>
+
+            </div>
+
+            <figure class="credit">
+                <img
+                    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gorges_de_l%27Aveyron_vers_Penne_%28Tarn%29_-_01.jpg/960px-Gorges_de_l%27Aveyron_vers_Penne_%28Tarn%29_-_01.jpg"
+                    alt="Les gorges de l'Aveyron vers Penne" loading="lazy">
+                <figcaption>Gorges de l'Aveyron · Photo : <a href="https://commons.wikimedia.org/wiki/File:Gorges_de_l%27Aveyron_vers_Penne_(Tarn)_-_01.jpg" target="_blank" rel="noopener">Thérèse Gaigé</a>, CC BY-SA 4.0</figcaption>
+            </figure>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>MAISONS RASCOL · DEUX MAISONS DE CARACTÈRE · TARN · OCCITANIE</p>
+
+        <p style="margin-top:15px;">
+            © 2026 Maisons Rascol · Tarn · site de démonstration
+        </p>
+
+    </footer>
+
+</body>
+</html>

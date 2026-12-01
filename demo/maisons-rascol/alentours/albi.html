@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Albi - Aux alentours - Maisons Rascol</title>
+    <meta name="description" content="La cité épiscopale classée par l&#39;UNESCO, à 45 minutes de la maison">
+    <link rel="stylesheet" href="../style-build-1be2e33cfb9b457d1677b6af782bcac2.css">
+    <link rel="stylesheet" href="../css/pages-6ba0b8fb7f42864b9753f24d248e201b.css">
+    <link rel="stylesheet" href="../vendor/leaflet/leaflet-c02c12fe5e21d2493070649584ca38b7.css">
+    <link rel="stylesheet" href="../css/lieu-47298b9629387109faaf989b50056eaf.css">
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="../demo.css">
+</head>
+<body class="page-interieure">
+<div class="demo-bandeau" role="note">
+    <strong>Démonstration</strong>
+    <span>Site de portfolio : réservations simulées dans votre navigateur, aucune donnée envoyée, aucun e-mail, aucun paiement.
+    Lieu et photos donnés à titre d'illustration.</span>
+</div>
+
+<header class="absolute inset-x-0 top-0 z-30 border-b border-white/25 text-white">
+
+    <div class="mx-auto flex h-24 max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
+
+
+        <!-- LOGO -->
+        <a href="../index.html"
+           class="flex items-center gap-3"
+           aria-label="Maisons Rascol, accueil">
+
+            <svg class="h-10 w-10"
+                 viewBox="0 0 42 42"
+                 fill="none"
+                 aria-hidden="true">
+                <path d="M21 36V12M21 22c-6-1-10-5-11-11 6 0 10 3 11 8M21 27c6-1 10-5 11-11-6 0-10 3-11 8"
+                      stroke="#F3EDE2"
+                      stroke-width="1.35"
+                      stroke-linecap="round"/>
+                <circle cx="21" cy="21" r="19"
+                        stroke="#F3EDE2"
+                        stroke-width=".8"/>
+            </svg>
+
+            <span>
+                <span class="block font-serif text-[22px] leading-none tracking-wide">
+                    Maisons Rascol
+                </span>
+                <span class="mt-1 block text-[8px] uppercase tracking-[.28em] text-white/75">
+                    Maisons d'hôtes · Tarn
+                </span>
+            </span>
+        </a>
+
+        <!-- NAVIGATION DESKTOP : liens vers les vraies pages du site -->
+        <nav class="hidden items-center gap-7 xl:flex"
+             aria-label="Navigation principale">
+
+            <a href="../index.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Accueil
+            </a>
+
+            <a href="../maison.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Nos maisons
+            </a>
+
+            <a href="../tarifs.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Tarifs
+            </a>
+
+            <a href="../alentours.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Aux alentours
+            </a>
+
+            <a href="../galerie.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Galerie
+            </a>
+
+            <!-- Visible uniquement quand le propriétaire est connecté -->
+            
+
+        </nav>
+
+        <!-- BOUTON RÉSERVATION DESKTOP -->
+        <a href="../reservation.html"
+           class="hidden border border-white/70 px-5 py-3 text-[11px] uppercase tracking-[.18em] transition hover:bg-white hover:text-[#344A3C] sm:block">
+            Préparer mon séjour
+        </a>
+
+        <!-- MENU MOBILE -->
+        <details class="relative xl:hidden">
+
+            <summary class="list-none cursor-pointer p-2"
+                     aria-label="Ouvrir le menu">
+
+                <svg class="h-7 w-7"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5">
+                    <path d="M3 8h18M3 16h18"
+                          stroke-linecap="round"/>
+                </svg>
+
+            </summary>
+
+            <nav class="absolute right-0 top-14 flex w-[min(85vw,320px)] flex-col bg-[#344A3C] p-6 shadow-2xl"
+                 aria-label="Navigation mobile">
+
+                <a href="../index.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Accueil
+                </a>
+
+                <a href="../maison.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Nos maisons
+                </a>
+
+                <a href="../tarifs.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Tarifs
+                </a>
+
+                <a href="../alentours.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Aux alentours
+                </a>
+
+                <a href="../galerie.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Galerie
+                </a>
+
+                <!-- Visible uniquement quand le propriétaire est connecté -->
+                
+
+                <a href="../reservation.html"
+                   class="mt-5 bg-[#F3EDE2] px-4 py-3 text-center text-xs uppercase tracking-widest text-[#344A3C]">
+                    Préparer mon séjour
+                </a>
+
+            </nav>
+
+        </details>
+
+    </div>
+</header>
+<main class="lieu">
+
+    <!-- ---- En-tête : photo, titre, fiche pratique ---- -->
+    <section class="lieu-entete">
+        <p class="lieu-retour"><a href="../alentours.html">← Aux alentours</a></p>
+        <p class="eyebrow">À visiter</p>
+        <h1>Albi</h1>
+        <p class="lieu-accroche">La cité épiscopale classée par l&#39;UNESCO, à 45 minutes de la maison</p>
+        <ul class="fiche lieu-fiche">
+            <li>🚗 45 min · 39 km depuis la maison</li>
+            <li>🕐 1 journée</li>
+            <li>☔ Par temps de pluie</li>
+            <li>🏛 UNESCO</li>
+        </ul>
+    </section>
+
+    <figure class="photo-credit lieu-photo">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Albi_-_le_Pont_Vieux_et_la_cath%C3%A9drale_Sainte-C%C3%A9cile.JPG/1280px-Albi_-_le_Pont_Vieux_et_la_cath%C3%A9drale_Sainte-C%C3%A9cile.JPG" alt="Albi : le Pont-Vieux et la cathédrale Sainte-Cécile">
+        <figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:Albi_-_le_Pont_Vieux_et_la_cath%C3%A9drale_Sainte-C%C3%A9cile.JPG" target="_blank" rel="noopener">Jimidelyon</a>
+            · <span>CC BY-SA 3.0</span></figcaption>
+    </figure>
+
+    <div class="lieu-colonnes">
+
+        <!-- ---- Texte ---- -->
+        <div class="lieu-texte">
+            <p>Albi « la rouge » doit son surnom à la brique de ses monuments. Sa cité épiscopale, au bord du Tarn, est inscrite au patrimoine mondial de l&#39;UNESCO depuis 2010.</p>
+            <p>Une journée de visite facile à organiser, même par temps de pluie : cathédrale, musée et vieux quartiers sont tout proches les uns des autres.</p>
+
+            <section>
+                <h2>À voir</h2>
+                <ul class="a-voir">
+                    <li>
+                        <h3>La cathédrale Sainte-Cécile</h3>
+                        <span class="pour tous">Pour tous</span>
+                        <p>La plus grande cathédrale de brique au monde, construite du XIIIe au XVe siècle. À l&#39;intérieur : voûtes entièrement peintes, grand orgue et le chœur des chanoines sculpté comme une dentelle de pierre.</p>
+                    </li>
+                    <li>
+                        <h3>Le musée Toulouse-Lautrec</h3>
+                        <span class="pour adultes">Plutôt pour les adultes</span>
+                        <p>Dans le palais de la Berbie, ancienne forteresse des évêques : la plus importante collection au monde d&#39;œuvres du peintre, né à Albi.</p>
+                    </li>
+                    <li>
+                        <h3>Les jardins de la Berbie</h3>
+                        <span class="pour tous">Pour tous</span>
+                        <p>Jardins à la française classés « Jardin remarquable », en terrasse au-dessus du Tarn : la plus belle vue sur le Pont-Vieux.</p>
+                    </li>
+                    <li>
+                        <h3>Le Pont-Vieux et le quartier du Castelviel</h3>
+                        <span class="pour tous">Pour tous</span>
+                        <p>Traverser le Pont-Vieux pour voir la cité depuis l&#39;autre rive, puis flâner dans les ruelles autour de la maison natale de Toulouse-Lautrec.</p>
+                    </li>
+                    <li>
+                        <h3>⭐ Notre coup de cœur : les hauteurs de la cathédrale et ses gargouilles (sur réservation)</h3>
+                        <span class="pour tous">Pour tous</span>
+                        <p>L&#39;office de tourisme d&#39;Albi propose des visites guidées des hauteurs de la cathédrale, notamment pour découvrir de près ses gargouilles. Une expérience passionnante pour les grands comme pour les enfants. N&#39;hésitez pas à consulter l&#39;office de tourisme pour les dates et la réservation : les places sont limitées.</p>
+                    </li>
+                    <li>
+                        <h3>Les quais du Tarn, en contrebas</h3>
+                        <span class="pour tous">Pour tous</span>
+                        <p>Au pied de la cathédrale et du palais de la Berbie, descendez sur les quais : un espace vert au bord de l&#39;eau, idéal pour se détendre, pique-niquer ou laisser les enfants se dépenser, avec la vue sur le Pont-Vieux.</p>
+                    </li>
+                    <li>
+                        <h3>Un petit tour en bateau sur le Tarn</h3>
+                        <span class="pour enfants">Idéal avec des enfants</span>
+                        <p>Depuis les quais, des promenades en bateau (gabarres, bateaux traditionnels) font découvrir la cité épiscopale depuis la rivière. Une balade courte et reposante, appréciée des enfants. En saison : horaires auprès de l&#39;office de tourisme.</p>
+                    </li>
+                </ul>
+            </section>
+
+            <div class="lieu-publics">
+                <section class="lieu-public enfants">
+                    <h2>👨‍👩‍👧 Avec des enfants</h2>
+                    <ul><li>La visite des hauteurs de la cathédrale : les gargouilles, monstres et animaux sculptés dans la pierre, vus de tout près (sur réservation à l&#39;office de tourisme).</li><li>Une pause sur les quais du Tarn, en contrebas : de l&#39;herbe, de l&#39;espace et la rivière, pour souffler entre deux visites.</li><li>Un petit tour en bateau sur le Tarn, pour voir la ville depuis l&#39;eau.</li><li>En saison, un petit train permet aussi de découvrir la ville sans trop marcher.</li><li>Dans la cathédrale, jouer à repérer les personnages peints sur les voûtes et les murs.</li></ul>
+                </section>
+                <section class="lieu-public adultes">
+                    <h2>🍷 Pour les adultes</h2>
+                    <ul><li>Le musée Toulouse-Lautrec, à prévoir sur au moins 1 h 30.</li><li>Le chœur des chanoines de la cathédrale, l&#39;un des chefs-d&#39;œuvre du gothique flamboyant.</li><li>Une pause gourmande dans les rues piétonnes autour de la cathédrale.</li></ul>
+                </section>
+            </div>
+        </div>
+
+        <!-- ---- Carte et infos pratiques ---- -->
+        <aside class="lieu-cote">
+            <div id="carte" class="lieu-carte" role="img" aria-label="Carte : trajet de la maison à Albi" data-carte="{&quot;maison&quot;:[44.05,1.86],&quot;maisonNom&quot;:&quot;Maisons Rascol (emplacement approximatif)&quot;,&quot;lieu&quot;:[43.92776,2.1479],&quot;lieuNom&quot;:&quot;Albi&quot;,&quot;trajet&quot;:[],&quot;trace&quot;:[],&quot;traceIndicative&quot;:false,&quot;reperes&quot;:[]}"></div>
+            <p class="lieu-carte-legende">
+                <span class="point maison"></span> Maisons Rascol
+                
+                
+                    <span class="point destination"></span>
+                    <span>Albi</span>
+                
+                <span><span class="ligne"></span>
+                    <span>trajet en voiture</span></span>
+                
+                
+            </p>
+            <a class="button lieu-itineraire" href="https://www.google.com/maps/dir/?api=1&amp;origin=44.05,1.86&amp;destination=Albi%2C+France" target="_blank" rel="noopener">
+                Itinéraire depuis la maison (Google Maps)
+            </a>
+
+            <section class="lieu-pratique">
+                <h2>Bon à savoir</h2>
+                <ul><li>Visites des hauteurs de la cathédrale (gargouilles) et autres visites guidées : n&#39;hésitez pas à consulter l&#39;office de tourisme d&#39;Albi pour les dates et la réservation.</li><li>Promenades en bateau sur le Tarn : en saison, au départ des quais.</li><li>L&#39;entrée de la cathédrale est libre ; le grand chœur et le musée sont payants (un pass groupe les deux).</li><li>Garez-vous dans l&#39;un des parkings proches de la cité épiscopale, puis visitez à pied.</li><li>Horaires du musée : variables selon la saison, à vérifier avant de partir.</li></ul>
+            </section>
+
+            <section class="lieu-pratique">
+                <h2>Pour préparer la sortie</h2>
+                <ul class="liens-utiles">
+                    <li>
+                        <a href="https://www.albi-tourisme.fr/" target="_blank" rel="noopener">Albi Tourisme : visites guidées et réservation</a>
+                    </li>
+                    <li>
+                        <a href="https://www.tourisme-occitanie.com/destinations/incontournables/albi/albi-la-rouge-cite-episcopale-classee-unesco/" target="_blank" rel="noopener">Albi, cité épiscopale (Tourisme Occitanie)</a>
+                    </li>
+                </ul>
+            </section>
+        </aside>
+    </div>
+
+    <section class="lieu-fin">
+        <a class="button" href="../reservation.html">Réserver votre séjour</a>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Maisons Rascol · Tarn · site de démonstration</p>
+</footer>
+
+<script src="../vendor/leaflet/leaflet-35b48eb991f383702f153452506e07b2.js"></script>
+<script src="../js/carte-98eee131998b1665643aab1ad49444af.js"></script>
+</body>
+</html>

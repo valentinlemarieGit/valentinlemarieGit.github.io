@@ -1,0 +1,533 @@
+/* ========================================
+   PAGES INTÉRIEURES (Nos maisons, Tarifs, Galerie, Alentours)
+   Chargé après style-build.css, sur les pages dont le <body>
+   a la classe "page-interieure".
+   ======================================== */
+
+
+/* ---- En-tête ----
+   Sur l'accueil, l'en-tête est transparent et posé sur la grande photo.
+   Ici, il n'y a pas de photo : on lui donne un fond et on le remet dans le flux
+   (sinon il recouvre le titre et son texte blanc est invisible sur le fond crème). */
+
+.page-interieure header {
+    position: relative !important;
+    background-color: #344a3c;
+    color: #f3ede2;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+
+/* ---- Titre de page ---- */
+
+.page-heading {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 70px 20px 30px;
+    text-align: center;
+}
+
+.page-heading .eyebrow {
+    justify-content: center;
+    margin-bottom: 18px;
+}
+
+.page-heading h1 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(2.8rem, 5vw, 4rem);
+    font-weight: 400;
+    color: #344a3c;
+    margin-bottom: 15px;
+}
+
+.page-heading > p:not(.eyebrow) {
+    color: #6e6a60;
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+
+/* ---- Texte + photo côte à côte ---- */
+
+.split-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.section-content p {
+    color: #6e6a60;
+    line-height: 1.9;
+    margin-bottom: 16px;
+}
+
+.section-content strong {
+    color: #344a3c;
+    font-weight: 500;
+}
+
+.section-content .button {
+    margin-top: 10px;
+}
+
+/* Photo principale (fond neutre tant que la photo n'est pas disponible) */
+.large-photo {
+    display: block;
+    width: 100%;
+    min-height: 320px;
+    max-height: 520px;
+    object-fit: cover;
+    background: #e9e4d8;
+    color: #8a8478;
+    font-size: 0.85rem;
+}
+
+.section-title {
+    margin-bottom: 30px;
+}
+
+.feature-card img {
+    background: #e9e4d8;
+    color: #8a8478;
+    font-size: 0.85rem;
+}
+
+
+/* Grille de cartes : autant de colonnes que la largeur le permet (min. 260 px) */
+.feature-grid {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.feature-card h3 {
+    font-size: 1.7rem;
+    line-height: 1.15;
+}
+
+/* Photo avec crédit (licences Creative Commons : l'auteur doit être cité) */
+.photo-credit {
+    position: relative;
+    margin: 0;
+}
+
+.photo-credit img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.photo-credit figcaption {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    padding: 3px 8px;
+    background: rgba(20, 30, 23, 0.55);
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.65rem;
+    line-height: 1.4;
+}
+
+.feature-card .photo-credit figcaption a {
+    margin: 0;
+    color: inherit;
+    text-decoration: underline;
+}
+
+/* Carte sans photo (page Alentours) */
+.feature-card.sans-photo {
+    padding-top: 5px;
+    border-top: 3px solid #a75e45;
+}
+
+.feature-card p {
+    color: #6e6a60;
+}
+
+/* Fiche pratique sous le titre d'une carte (page Alentours) : trajet, durée, niveau... */
+.fiche {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0 25px 14px;
+    padding: 0;
+    list-style: none;
+}
+
+.fiche li {
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: #ece8dd;
+    color: #344a3c;
+    font-size: 0.78rem;
+    line-height: 1.5;
+}
+
+/* Lien « Itinéraire depuis la maison » en bas de carte */
+.feature-card a.itineraire {
+    display: inline-block;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.feature-card a.itineraire:hover {
+    text-decoration: underline;
+}
+
+.note-trajets {
+    margin-top: 10px;
+    font-size: 0.8rem;
+    opacity: 0.75;
+}
+
+.note-pratique {
+    margin-top: 25px;
+    color: #6e6a60;
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+.liens-utiles {
+    margin: 0 0 25px;
+    padding-left: 18px;
+    list-style: disc;
+    line-height: 2;
+}
+
+.liens-utiles a {
+    color: #a75e45;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+
+/* ---- Page Nos maisons ---- */
+
+/* Raccourcis vers chaque maison, sous le titre */
+.sommaire-maisons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin: 25px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.sommaire-maisons a {
+    display: block;
+    padding: 12px 20px;
+    border: 1px solid #d9d2c3;
+    background: #ffffff;
+    color: #344a3c;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 1.25rem;
+    text-decoration: none;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.sommaire-maisons a:hover {
+    border-color: #a75e45;
+    background: #faf6ee;
+}
+
+.sommaire-maisons small {
+    display: block;
+    color: #a75e45;
+    font-family: "Inter", sans-serif;
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+}
+
+.note-illustration {
+    margin-top: 18px;
+    color: #8a8478 !important;
+    font-size: 0.8rem !important;
+    font-style: italic;
+}
+
+/* Grande photo avec crédit, à côté du texte */
+.photo-credit.grande img {
+    height: clamp(320px, 42vw, 520px);
+}
+
+/* Liste « en bref » : équipements avec pictogrammes */
+.en-bref {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 18px;
+    margin: 10px 0 28px;
+    padding: 18px 20px;
+    list-style: none;
+    background: #ffffff;
+    border-left: 3px solid #a75e45;
+    color: #4b4840;
+    font-size: 0.92rem;
+}
+
+/* Pictogramme dans la marge : le texte (avec ses <strong>) reste d'un seul tenant */
+.en-bref li {
+    position: relative;
+    padding-left: 28px;
+    line-height: 1.5;
+}
+
+.en-bref li > span[aria-hidden] {
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.en-bref strong {
+    color: #344a3c;
+    font-weight: 600;
+}
+
+/* Cartes des espaces : photo de même hauteur que les autres cartes */
+.feature-card .photo-credit img {
+    height: 300px;
+}
+
+.section-espaces {
+    padding-top: 0;
+}
+
+/* Règles de la maison */
+/* 4 colonnes, puis 2, puis 1 (jamais de règle isolée sur une ligne) */
+.regles {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+@media (max-width: 1100px) {
+    .regles {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 560px) {
+    .regles {
+        grid-template-columns: 1fr;
+    }
+}
+
+.regle {
+    padding: 26px 24px;
+    background: #ffffff;
+    border-top: 3px solid #344a3c;
+}
+
+.regle-icone {
+    font-size: 1.6rem;
+}
+
+.regle h3 {
+    margin: 10px 0 8px;
+    color: #344a3c;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.regle p {
+    color: #6e6a60;
+    font-size: 0.92rem;
+    line-height: 1.7;
+}
+
+.regle strong {
+    color: #344a3c;
+}
+
+.regles-actions {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.regles-actions .button {
+    margin: 6px;
+}
+
+.button-contour {
+    background: transparent;
+    color: #344a3c;
+    border: 1px solid #344a3c;
+}
+
+.button-contour:hover {
+    border-color: #a75e45;
+}
+
+
+/* ---- Questions fréquentes (page Tarifs) ---- */
+
+.faq {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.faq details {
+    border-bottom: 1px solid #e0d9ca;
+    background: #ffffff;
+}
+
+.faq details + details {
+    margin-top: 8px;
+}
+
+.faq summary {
+    position: relative;
+    padding: 18px 50px 18px 22px;
+    color: #344a3c;
+    font-weight: 500;
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq summary::after {
+    content: "+";
+    position: absolute;
+    right: 22px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #a75e45;
+    font-size: 1.4rem;
+    line-height: 1;
+}
+
+.faq details[open] summary::after {
+    content: "–";
+}
+
+.faq details p {
+    padding: 0 22px 20px;
+    color: #6e6a60;
+    line-height: 1.8;
+}
+
+.faq details a {
+    color: #a75e45;
+    text-decoration: underline;
+}
+
+
+/* ---- Tarifs ---- */
+
+.pricing-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    align-items: start;
+}
+
+.pricing-card,
+.pricing-info {
+    padding: 35px;
+    background: #ffffff;
+    border: 1px solid #ebe8df;
+}
+
+.pricing-card h2,
+.pricing-info h2 {
+    margin: 12px 0 8px;
+    font-size: clamp(2rem, 3vw, 2.6rem);
+}
+
+.pricing-card .price {
+    color: #344a3c;
+    font-size: 1.05rem;
+}
+
+.pricing-info ul {
+    margin: 0;
+    padding-left: 18px;
+    list-style: disc;
+    color: #6e6a60;
+    line-height: 1.8;
+}
+
+.pricing-info li {
+    margin-bottom: 8px;
+}
+
+
+/* ---- Galerie ---- */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery + .galerie-titre {
+    margin-top: 60px;
+}
+
+.section h2.galerie-titre {
+    margin: 0 0 20px;
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+}
+
+.gallery img,
+.gallery .photo-credit img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    background: #e9e4d8;
+    color: #8a8478;
+    font-size: 0.85rem;
+}
+
+
+/* ---- Petits écrans ---- */
+
+@media (max-width: 900px) {
+
+    .split-section {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* Sur mobile, la photo passe toujours au-dessus du texte */
+    .split-section.inverse > .photo-credit {
+        order: -1;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+
+    .page-heading {
+        padding-top: 45px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .en-bref {
+        grid-template-columns: 1fr;
+    }
+
+    .sommaire-maisons a {
+        width: 100%;
+    }
+
+    .feature-card .photo-credit img {
+        height: 240px;
+    }
+
+    .pricing-card,
+    .pricing-info {
+        padding: 24px;
+    }
+}

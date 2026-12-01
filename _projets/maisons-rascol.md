@@ -14,7 +14,7 @@ ordre: 2            # ordre d'affichage (1 = en premier)
 vedette: true       # true = affiché sur la page d'accueil
 technologies: [Java 21, Spring Boot, Spring Data JPA, Spring Security, Thymeleaf, H2, Maven, JUnit / MockMvc, HTML / CSS / JavaScript, Leaflet / OpenStreetMap]
 depot: ""           # lien du dépôt GitHub, ex. https://github.com/valentinlemarieGit/maisons-rascol
-demo: ""            # lien d'une démonstration en ligne (vide = bouton masqué)
+demo: "/demo/maisons-rascol/"   # démo statique (simulation dans le navigateur), dossier demo/ du portfolio
 couverture: /assets/img/projets/maisons-rascol/accueil.jpg
 image: /assets/img/og-image.png
 

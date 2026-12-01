@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nos maisons - Maisons Rascol</title>
+    <meta name="description"
+          content="Deux maisons à louer dans le nord du Tarn : une maison avec trois chambres et une maison de chasse avec cheminée.">
+    <link rel="stylesheet" href="style-build-1be2e33cfb9b457d1677b6af782bcac2.css">
+    <link rel="stylesheet" href="css/pages-6ba0b8fb7f42864b9753f24d248e201b.css">
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="demo.css">
+</head>
+<body class="page-interieure">
+<div class="demo-bandeau" role="note">
+    <strong>Démonstration</strong>
+    <span>Site de portfolio : réservations simulées dans votre navigateur, aucune donnée envoyée, aucun e-mail, aucun paiement.
+    Lieu et photos donnés à titre d'illustration.</span>
+</div>
+
+<header class="absolute inset-x-0 top-0 z-30 border-b border-white/25 text-white">
+
+    <div class="mx-auto flex h-24 max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
+
+
+        <!-- LOGO -->
+        <a href="index.html"
+           class="flex items-center gap-3"
+           aria-label="Maisons Rascol, accueil">
+
+            <svg class="h-10 w-10"
+                 viewBox="0 0 42 42"
+                 fill="none"
+                 aria-hidden="true">
+                <path d="M21 36V12M21 22c-6-1-10-5-11-11 6 0 10 3 11 8M21 27c6-1 10-5 11-11-6 0-10 3-11 8"
+                      stroke="#F3EDE2"
+                      stroke-width="1.35"
+                      stroke-linecap="round"/>
+                <circle cx="21" cy="21" r="19"
+                        stroke="#F3EDE2"
+                        stroke-width=".8"/>
+            </svg>
+
+            <span>
+                <span class="block font-serif text-[22px] leading-none tracking-wide">
+                    Maisons Rascol
+                </span>
+                <span class="mt-1 block text-[8px] uppercase tracking-[.28em] text-white/75">
+                    Maisons d'hôtes · Tarn
+                </span>
+            </span>
+        </a>
+
+        <!-- NAVIGATION DESKTOP : liens vers les vraies pages du site -->
+        <nav class="hidden items-center gap-7 xl:flex"
+             aria-label="Navigation principale">
+
+            <a href="index.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Accueil
+            </a>
+
+            <a href="maison.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Nos maisons
+            </a>
+
+            <a href="tarifs.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Tarifs
+            </a>
+
+            <a href="alentours.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Aux alentours
+            </a>
+
+            <a href="galerie.html"
+               class="text-xs tracking-wide text-white/90 transition hover:text-[#C49A62]">
+                Galerie
+            </a>
+
+            <!-- Visible uniquement quand le propriétaire est connecté -->
+            
+
+        </nav>
+
+        <!-- BOUTON RÉSERVATION DESKTOP -->
+        <a href="reservation.html"
+           class="hidden border border-white/70 px-5 py-3 text-[11px] uppercase tracking-[.18em] transition hover:bg-white hover:text-[#344A3C] sm:block">
+            Préparer mon séjour
+        </a>
+
+        <!-- MENU MOBILE -->
+        <details class="relative xl:hidden">
+
+            <summary class="list-none cursor-pointer p-2"
+                     aria-label="Ouvrir le menu">
+
+                <svg class="h-7 w-7"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5">
+                    <path d="M3 8h18M3 16h18"
+                          stroke-linecap="round"/>
+                </svg>
+
+            </summary>
+
+            <nav class="absolute right-0 top-14 flex w-[min(85vw,320px)] flex-col bg-[#344A3C] p-6 shadow-2xl"
+                 aria-label="Navigation mobile">
+
+                <a href="index.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Accueil
+                </a>
+
+                <a href="maison.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Nos maisons
+                </a>
+
+                <a href="tarifs.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Tarifs
+                </a>
+
+                <a href="alentours.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Aux alentours
+                </a>
+
+                <a href="galerie.html"
+                   class="border-b border-white/15 py-3 font-serif text-xl">
+                    Galerie
+                </a>
+
+                <!-- Visible uniquement quand le propriétaire est connecté -->
+                
+
+                <a href="reservation.html"
+                   class="mt-5 bg-[#F3EDE2] px-4 py-3 text-center text-xs uppercase tracking-widest text-[#344A3C]">
+                    Préparer mon séjour
+                </a>
+
+            </nav>
+
+        </details>
+
+    </div>
+</header>
+<main>
+    <section class="page-heading">
+        <p class="eyebrow">Nord du Tarn · près de Cordes-sur-Ciel</p>
+        <h1>Nos maisons</h1>
+        <p>Deux maisons voisines au cœur de la campagne tarnaise, près de Cordes-sur-Ciel.
+            Louez-en une, ou les deux pour une grande tablée.</p>
+        <ul class="sommaire-maisons">
+            <li><a href="#maison-principale">La maison principale <small>jusqu'à 6 adultes</small></a></li>
+            <li><a href="#maison-de-chasse">La maison de chasse <small>couple + 2 enfants · chien accepté</small></a></li>
+        </ul>
+        <!-- Photos libres (Wikimedia Commons) en attendant celles des maisons après travaux.
+             Pour les remplacer : déposer vos photos dans static/images avec le même nom de fichier. -->
+        <p class="note-illustration">Photos d'illustration : les photos des maisons arriveront après les travaux de rénovation.</p>
+    </section>
+
+    <!-- ========================================
+         MAISON PRINCIPALE (code : maison1) - 6 adultes max
+         ======================================== -->
+    <section class="section split-section" id="maison-principale">
+        <figure class="photo-credit grande">
+            <img class="large-photo"
+                 src="images/maison-principale-exterieur.jpg"
+                 alt="Photo d'illustration : une maison en pierre du Quercy avec son escalier couvert">
+            <figcaption>Illustration · <a href="https://commons.wikimedia.org/wiki/File:Maison_Quercynoise_%C3%A0_bolet.jpg" target="_blank" rel="noopener">Sornin87</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+
+        <div class="section-content">
+            <p class="eyebrow">La maison principale</p>
+            <h2>Une maison à l'étage, autour de sa cour</h2>
+            <p>
+                Située à l'arrière de la propriété, la maison s'organise
+                autour d'une cour. Le logement se trouve au premier étage :
+                trois chambres, une salle de douche et une cuisine.
+                Le jardin s'ouvre sur la campagne.
+            </p>
+            <ul class="en-bref">
+                <li><span aria-hidden="true">👥</span> Jusqu'à <strong>6 adultes</strong></li>
+                <li><span aria-hidden="true">🛏️</span> 3 chambres, <strong>3 lits doubles</strong></li>
+                <li><span aria-hidden="true">🍳</span> Cuisine équipée</li>
+                <li><span aria-hidden="true">🚿</span> Salle de douche</li>
+                <li><span aria-hidden="true">🌳</span> Cour et jardin ouvert</li>
+                <li><span aria-hidden="true">🐾</span> Pas d'animaux</li>
+            </ul>
+            <a class="button" href="reservation.html?logement=maison1">Voir les disponibilités</a>
+        </div>
+    </section>
+
+    <section class="section section-espaces">
+        <div class="section-title">
+            <p class="eyebrow">Les espaces</p>
+            <h2>La maison principale en un coup d'œil</h2>
+        </div>
+
+        <div class="feature-grid">
+            <article class="feature-card">
+                <figure class="photo-credit">
+                    <img src="images/maison-principale-chambre.jpg" alt="Photo d'illustration : une chambre avec un lit double" loading="lazy">
+                    <figcaption>Illustration · <a href="https://commons.wikimedia.org/wiki/File:G%C3%AEte_-_chambre_(1).jpg" target="_blank" rel="noopener">Gzen92</a>, CC BY-SA 4.0</figcaption>
+                </figure>
+                <h3>Trois chambres</h3>
+                <p>À l'étage. 3 lits doubles (2 personnes par lit), jusqu'à 6 adultes.</p>
+            </article>
+
+            <article class="feature-card">
+                <figure class="photo-credit">
+                    <img src="images/maison-principale-cuisine.jpg" alt="Photo d'illustration : une cuisine avec une table en bois" loading="lazy">
+                    <figcaption>Illustration · <a href="https://commons.wikimedia.org/wiki/File:Cuisine_%C3%A0_Telgruc-sur-Mer.jpg" target="_blank" rel="noopener">Gzen92</a>, CC BY-SA 4.0</figcaption>
+                </figure>
+                <h3>Cuisine et douche</h3>
+                <p>Une cuisine pour cuisiner les produits du marché, et une salle de douche.</p>
+            </article>
+
+            <article class="feature-card">
+                <figure class="photo-credit">
+                    <img src="images/maison-principale-cour.jpg" alt="Photo d'illustration : une cour devant une grange en pierre" loading="lazy">
+                    <figcaption>Illustration · <a href="https://commons.wikimedia.org/wiki/File:G%C3%AEte_De_Luzec_01.jpg" target="_blank" rel="noopener">Freshokinesta</a>, CC0</figcaption>
+                </figure>
+                <h3>Cour et jardin</h3>
+                <p>Une cour pour les repas dehors et un jardin ouvert sur la campagne (non clôturé).</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- ========================================
+         MAISON DE CHASSE (code : maison2) - 1 couple + 2 enfants max
+         ======================================== -->
+    <section class="section split-section inverse" id="maison-de-chasse">
+        <div class="section-content">
+            <p class="eyebrow">La maison de chasse</p>
+            <h2>Une grande pièce de vie autour de la cheminée</h2>
+            <p>
+                La maison de chasse s'articule autour d'une grande salle
+                avec cheminée, canapé et grande table, ainsi qu'un petit
+                coin cuisine. À l'arrière, une pièce accueille le couchage.
+                Sa cour fermée permet de venir avec votre chien.
+            </p>
+            <ul class="en-bref">
+                <li><span aria-hidden="true">👨‍👩‍👧‍👦</span> <strong>Un couple et 2 enfants</strong></li>
+                <li><span aria-hidden="true">🔥</span> Grande salle avec <strong>cheminée</strong></li>
+                <li><span aria-hidden="true">🍳</span> Coin cuisine</li>
+                <li><span aria-hidden="true">🚿</span> Douche et toilettes</li>
+                <li><span aria-hidden="true">🧱</span> Cour fermée</li>
+                <li><span aria-hidden="true">🐕</span> <strong>Chien accepté</strong> dans la cour</li>
+            </ul>
+            <a class="button" href="reservation.html?logement=maison2">Voir les disponibilités</a>
+        </div>
+
+        <figure class="photo-credit grande">
+            <img class="large-photo"
+                 src="images/maison-de-chasse-exterieur.jpg"
+                 alt="Photo d'illustration : une petite maison en pierre dans un jardin">
+            <figcaption>Illustration · <a href="https://commons.wikimedia.org/wiki/File:Maison_quercynoise_au_bourg_de_Mayrac.jpg" target="_blank" rel="noopener">GrandBout</a>, CC BY-SA 4.0</figcaption>
+        </figure>
+    </section>
+
+    <section class="section section-espaces">
+        <div class="section-title">
+            <p class="eyebrow">Les espaces</p>
+            <h2>La maison de chasse en un coup d'œil</h2>
+        </div>
+
+        <div class="feature-grid">
+            <article class="feature-card">
+                <figure class="photo-credit">
+                    <img src="images/maison-de-chasse-salle.jpg" alt="Photo d'illustration : une salle à manger avec une cheminée en pierre" loading="lazy">
+                    <figcaption>Illustration · <a href="https://commons.wikimedia.org/wiki/File:Eetkeuken_gitesdelacascade.JPG" target="_blank" rel="noopener">Gitesdelacascade</a>, CC BY-SA 3.0</figcaption>
+                </figure>
+                <h3>La grande salle</h3>
+                <p>Cheminée, canapé, grande table et petit coin cuisine.</p>
+            </article>
+
+            <article class="feature-card">
+                <figure class="photo-credit">
+                    <img src="images/maison-de-chasse-chambre.jpg" alt="Photo d'illustration : une chambre avec un lit double" loading="lazy">
+                    <figcaption>Illustration · <a href="https://commons.wikimedia.org/wiki/File:G%C3%AEte_-_chambre_(2).jpg" target="_blank" rel="noopener">Gzen92</a>, CC BY-SA 4.0</figcaption>
+                </figure>
+                <h3>Le coin nuit</h3>
+                <p>À l'arrière de la maison. Pour un couple et 2 enfants maximum.</p>
+            </article>
+
+            <article class="feature-card">
+                <figure class="photo-credit">
+                    <img src="images/maison-de-chasse-cour.jpg" alt="Photo d'illustration : une maison de campagne avec sa cour" loading="lazy">
+                    <figcaption>Illustration · <a href="https://commons.wikimedia.org/wiki/File:Maison_quercynoise_typique.jpg" target="_blank" rel="noopener">Jean-Claude Mellin</a>, CC BY-SA 4.0</figcaption>
+                </figure>
+                <h3>Cour fermée</h3>
+                <p>Douche et toilettes. Une cour fermée, où votre chien peut rester.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- ========================================
+         BON À SAVOIR : règles communes
+         ======================================== -->
+    <section class="section">
+        <div class="section-title">
+            <p class="eyebrow">Bon à savoir</p>
+            <h2>Les règles de la maison</h2>
+        </div>
+        <div class="regles">
+            <div class="regle">
+                <span class="regle-icone" aria-hidden="true">🕓</span>
+                <h3>Arrivée et départ</h3>
+                <p>Arrivée à partir de <strong>16 h</strong>, départ avant <strong>10 h</strong>.</p>
+            </div>
+            <div class="regle">
+                <span class="regle-icone" aria-hidden="true">🐕</span>
+                <h3>Les animaux</h3>
+                <p>Interdits à l'intérieur des maisons. Un chien est le bienvenu dans la cour fermée
+                    de la maison de chasse : merci de le préciser à la réservation.</p>
+            </div>
+            <div class="regle">
+                <span class="regle-icone" aria-hidden="true">👥</span>
+                <h3>La capacité</h3>
+                <p>6 adultes à la maison principale, un couple et 2 enfants à la maison de chasse.
+                    Les deux maisons se louent séparément ou ensemble.</p>
+            </div>
+            <div class="regle">
+                <span class="regle-icone" aria-hidden="true">🤝</span>
+                <h3>La salle de réunion</h3>
+                <p>L'ancienne bergerie se loue à la journée, avec ou sans hébergement.</p>
+            </div>
+        </div>
+        <p class="regles-actions">
+            <a class="button" href="reservation.html">Réserver un séjour</a>
+            <a class="button button-contour" href="tarifs.html#questions">Questions fréquentes</a>
+        </p>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Maisons Rascol · Tarn · site de démonstration</p>
+</footer>
+
+</body>
+</html>
