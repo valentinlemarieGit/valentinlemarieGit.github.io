@@ -1,7 +1,7 @@
 # Menu principal (ordre d'affichage)
 - titre: Accueil
   url: /
-- titre: À propos
+- titre: Mon parcours
   url: /a-propos/
 - titre: Compétences
   url: /competences/

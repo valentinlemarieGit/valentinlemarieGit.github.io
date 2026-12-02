@@ -10,10 +10,16 @@ presentation:
     réseaux et sécurité en alternance, j'ai construit mon parcours au sein du Groupe Orange
     sur des postes de support, d'administration applicative et de pilotage d'activité.
   - >-
-    Ce double parcours me permet de comprendre un système d'information à la fois du côté
-    de l'exploitation (incidents, accès, qualité de service) et du côté de l'application.
-    Je continue à développer sur mon temps personnel, notamment avec Network Manager, un outil
-    d'inventaire et de découverte réseau, et l'application de réservation Maisons Rascol.
+    Ce parcours m'a permis de comprendre un système d'information à la fois du côté de
+    l'exploitation (incidents, accès, qualité de service) et du côté des applications.
+    J'ai pu observer, à plusieurs niveaux, le fonctionnement d'une entreprise qui maintient
+    une grande partie du réseau en France.
+  - >-
+    J'ai récemment repris le développement sur mon temps personnel : d'abord à la demande
+    de mon frère, avec un site de réservation pour un projet de maisons d'hôtes
+    (Maisons Rascol), puis avec Network Manager, un outil d'inventaire et de découverte
+    réseau. Ce dernier réunit des technologies abordées pendant mes études de développement
+    et les notions réseau acquises pendant mon alternance.
 
 # Encadré « En bref » de la page d'accueil
 en_bref:
