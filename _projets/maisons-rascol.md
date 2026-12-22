@@ -122,7 +122,6 @@ ce qui rend le code plus lisible et plus facile à faire évoluer.
 
 - Élargir la couverture des tests automatisés.
 - Passer à un serveur de base de données pour la mise en production.
-- Mise en ligne d'une version de démonstration.
 
 ## Captures d'écran
 

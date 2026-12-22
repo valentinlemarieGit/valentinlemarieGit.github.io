@@ -137,7 +137,7 @@ L'exécutable n'est pas signé : Windows peut afficher un avertissement au premi
 - **SNMP en lecture seule** : la communauté est demandée à chaque recherche et n'est jamais enregistrée.
 - **Restauration sûre** : la sauvegarde est contrôlée et mise à jour sur une copie temporaire ; la
   base en cours n'est remplacée qu'à la fin, en une seule transaction.
-- **Qualité** : 277 tests automatisés (pytest). Le scan est testé sur un réseau simulé, et le client
+- **Qualité** : 279 tests automatisés (pytest). Le scan est testé sur un réseau simulé, et le client
   SNMP face à un agent SNMP local.
 - **Distribution** : exécutable Windows autonome généré avec PyInstaller.
 
