@@ -8,7 +8,7 @@ statut: Version 0.2 disponible
 contexte: Projet personnel
 ordre: 1            # ordre d'affichage (1 = en premier)
 vedette: true       # true = affiché sur la page d'accueil
-technologies: [Python 3.13, PySide6 / Qt, SQLite, ARP / TCP-IP, SNMP / LLDP, pytest, PyInstaller, Git]
+technologies: [Python 3.13, PySide6 / Qt, SQLite, ARP / TCP-IP, SNMP / LLDP, pytest, PyInstaller, Git, GitHub Actions]
 depot: "https://github.com/valentinlemarieGit/NETWORK-MANAGER"
 demo: ""
 couverture: /assets/img/projets/network-manager/dashboard.png
@@ -137,9 +137,10 @@ L'exécutable n'est pas signé : Windows peut afficher un avertissement au premi
 - **SNMP en lecture seule** : la communauté est demandée à chaque recherche et n'est jamais enregistrée.
 - **Restauration sûre** : la sauvegarde est contrôlée et mise à jour sur une copie temporaire ; la
   base en cours n'est remplacée qu'à la fin, en une seule transaction.
-- **Qualité** : 279 tests automatisés (pytest). Le scan est testé sur un réseau simulé, et le client
-  SNMP face à un agent SNMP local.
-- **Distribution** : exécutable Windows autonome généré avec PyInstaller.
+- **Qualité** : 289 tests automatisés (pytest), relancés sur un Windows neuf à
+  chaque envoi sur GitHub. Le scan est testé sur un réseau simulé, et le client SNMP face à un agent SNMP local.
+- **Distribution** : exécutable Windows autonome généré avec PyInstaller. À chaque nouvelle version,
+  GitHub Actions le construit, vérifie qu'il démarre, puis le publie avec son empreinte SHA-256.
 
 ## Limites assumées
 
@@ -152,7 +153,6 @@ demande des équipements administrables avec SNMP activé ; elle a été validé
 
 ## Prochaines évolutions
 
-- Tests et publication automatiques des versions avec GitHub Actions.
 - SNMP v3 (échanges authentifiés et chiffrés) et lecture des VLAN des ports de switch.
 - Réseaux IPv6 déclarés par site, et noms d'appareils via mDNS.
 - Surveillance en arrière-plan, avec notification Windows.
